@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.11
 // 	protoc        (unknown)
-// source: openfga/v1/errors_ignore.proto
+// source: fga/v1/errors_ignore.proto
 
 package fgav1
 
@@ -74,11 +74,11 @@ func (x AuthErrorCode) String() string {
 }
 
 func (AuthErrorCode) Descriptor() protoreflect.EnumDescriptor {
-	return file_openfga_v1_errors_ignore_proto_enumTypes[0].Descriptor()
+	return file_fga_v1_errors_ignore_proto_enumTypes[0].Descriptor()
 }
 
 func (AuthErrorCode) Type() protoreflect.EnumType {
-	return &file_openfga_v1_errors_ignore_proto_enumTypes[0]
+	return &file_fga_v1_errors_ignore_proto_enumTypes[0]
 }
 
 func (x AuthErrorCode) Number() protoreflect.EnumNumber {
@@ -87,7 +87,7 @@ func (x AuthErrorCode) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use AuthErrorCode.Descriptor instead.
 func (AuthErrorCode) EnumDescriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{0}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{0}
 }
 
 type ErrorCode int32
@@ -264,11 +264,11 @@ func (x ErrorCode) String() string {
 }
 
 func (ErrorCode) Descriptor() protoreflect.EnumDescriptor {
-	return file_openfga_v1_errors_ignore_proto_enumTypes[1].Descriptor()
+	return file_fga_v1_errors_ignore_proto_enumTypes[1].Descriptor()
 }
 
 func (ErrorCode) Type() protoreflect.EnumType {
-	return &file_openfga_v1_errors_ignore_proto_enumTypes[1]
+	return &file_fga_v1_errors_ignore_proto_enumTypes[1]
 }
 
 func (x ErrorCode) Number() protoreflect.EnumNumber {
@@ -277,7 +277,7 @@ func (x ErrorCode) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use ErrorCode.Descriptor instead.
 func (ErrorCode) EnumDescriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{1}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{1}
 }
 
 type UnprocessableContentErrorCode int32
@@ -310,11 +310,11 @@ func (x UnprocessableContentErrorCode) String() string {
 }
 
 func (UnprocessableContentErrorCode) Descriptor() protoreflect.EnumDescriptor {
-	return file_openfga_v1_errors_ignore_proto_enumTypes[2].Descriptor()
+	return file_fga_v1_errors_ignore_proto_enumTypes[2].Descriptor()
 }
 
 func (UnprocessableContentErrorCode) Type() protoreflect.EnumType {
-	return &file_openfga_v1_errors_ignore_proto_enumTypes[2]
+	return &file_fga_v1_errors_ignore_proto_enumTypes[2]
 }
 
 func (x UnprocessableContentErrorCode) Number() protoreflect.EnumNumber {
@@ -323,7 +323,7 @@ func (x UnprocessableContentErrorCode) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use UnprocessableContentErrorCode.Descriptor instead.
 func (UnprocessableContentErrorCode) EnumDescriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{2}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{2}
 }
 
 type InternalErrorCode int32
@@ -380,11 +380,11 @@ func (x InternalErrorCode) String() string {
 }
 
 func (InternalErrorCode) Descriptor() protoreflect.EnumDescriptor {
-	return file_openfga_v1_errors_ignore_proto_enumTypes[3].Descriptor()
+	return file_fga_v1_errors_ignore_proto_enumTypes[3].Descriptor()
 }
 
 func (InternalErrorCode) Type() protoreflect.EnumType {
-	return &file_openfga_v1_errors_ignore_proto_enumTypes[3]
+	return &file_fga_v1_errors_ignore_proto_enumTypes[3]
 }
 
 func (x InternalErrorCode) Number() protoreflect.EnumNumber {
@@ -393,7 +393,7 @@ func (x InternalErrorCode) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use InternalErrorCode.Descriptor instead.
 func (InternalErrorCode) EnumDescriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{3}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{3}
 }
 
 type NotFoundErrorCode int32
@@ -432,11 +432,11 @@ func (x NotFoundErrorCode) String() string {
 }
 
 func (NotFoundErrorCode) Descriptor() protoreflect.EnumDescriptor {
-	return file_openfga_v1_errors_ignore_proto_enumTypes[4].Descriptor()
+	return file_fga_v1_errors_ignore_proto_enumTypes[4].Descriptor()
 }
 
 func (NotFoundErrorCode) Type() protoreflect.EnumType {
-	return &file_openfga_v1_errors_ignore_proto_enumTypes[4]
+	return &file_fga_v1_errors_ignore_proto_enumTypes[4]
 }
 
 func (x NotFoundErrorCode) Number() protoreflect.EnumNumber {
@@ -445,12 +445,12 @@ func (x NotFoundErrorCode) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use NotFoundErrorCode.Descriptor instead.
 func (NotFoundErrorCode) EnumDescriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{4}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{4}
 }
 
 type ValidationErrorMessageResponse struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Code          ErrorCode              `protobuf:"varint,1,opt,name=code,proto3,enum=openfga.v1.ErrorCode" json:"code,omitempty"`
+	Code          ErrorCode              `protobuf:"varint,1,opt,name=code,proto3,enum=fga.v1.ErrorCode" json:"code,omitempty"`
 	Message       string                 `protobuf:"bytes,2,opt,name=message,proto3" json:"message,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -458,7 +458,7 @@ type ValidationErrorMessageResponse struct {
 
 func (x *ValidationErrorMessageResponse) Reset() {
 	*x = ValidationErrorMessageResponse{}
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[0]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -470,7 +470,7 @@ func (x *ValidationErrorMessageResponse) String() string {
 func (*ValidationErrorMessageResponse) ProtoMessage() {}
 
 func (x *ValidationErrorMessageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[0]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -483,7 +483,7 @@ func (x *ValidationErrorMessageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ValidationErrorMessageResponse.ProtoReflect.Descriptor instead.
 func (*ValidationErrorMessageResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{0}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *ValidationErrorMessageResponse) GetCode() ErrorCode {
@@ -502,7 +502,7 @@ func (x *ValidationErrorMessageResponse) GetMessage() string {
 
 type UnauthenticatedResponse struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Code          ErrorCode              `protobuf:"varint,1,opt,name=code,proto3,enum=openfga.v1.ErrorCode" json:"code,omitempty"`
+	Code          ErrorCode              `protobuf:"varint,1,opt,name=code,proto3,enum=fga.v1.ErrorCode" json:"code,omitempty"`
 	Message       string                 `protobuf:"bytes,2,opt,name=message,proto3" json:"message,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -510,7 +510,7 @@ type UnauthenticatedResponse struct {
 
 func (x *UnauthenticatedResponse) Reset() {
 	*x = UnauthenticatedResponse{}
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[1]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -522,7 +522,7 @@ func (x *UnauthenticatedResponse) String() string {
 func (*UnauthenticatedResponse) ProtoMessage() {}
 
 func (x *UnauthenticatedResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[1]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -535,7 +535,7 @@ func (x *UnauthenticatedResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UnauthenticatedResponse.ProtoReflect.Descriptor instead.
 func (*UnauthenticatedResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{1}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *UnauthenticatedResponse) GetCode() ErrorCode {
@@ -554,7 +554,7 @@ func (x *UnauthenticatedResponse) GetMessage() string {
 
 type UnprocessableContentMessageResponse struct {
 	state         protoimpl.MessageState        `protogen:"open.v1"`
-	Code          UnprocessableContentErrorCode `protobuf:"varint,1,opt,name=code,proto3,enum=openfga.v1.UnprocessableContentErrorCode" json:"code,omitempty"`
+	Code          UnprocessableContentErrorCode `protobuf:"varint,1,opt,name=code,proto3,enum=fga.v1.UnprocessableContentErrorCode" json:"code,omitempty"`
 	Message       string                        `protobuf:"bytes,2,opt,name=message,proto3" json:"message,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -562,7 +562,7 @@ type UnprocessableContentMessageResponse struct {
 
 func (x *UnprocessableContentMessageResponse) Reset() {
 	*x = UnprocessableContentMessageResponse{}
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[2]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -574,7 +574,7 @@ func (x *UnprocessableContentMessageResponse) String() string {
 func (*UnprocessableContentMessageResponse) ProtoMessage() {}
 
 func (x *UnprocessableContentMessageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[2]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -587,7 +587,7 @@ func (x *UnprocessableContentMessageResponse) ProtoReflect() protoreflect.Messag
 
 // Deprecated: Use UnprocessableContentMessageResponse.ProtoReflect.Descriptor instead.
 func (*UnprocessableContentMessageResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{2}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *UnprocessableContentMessageResponse) GetCode() UnprocessableContentErrorCode {
@@ -606,7 +606,7 @@ func (x *UnprocessableContentMessageResponse) GetMessage() string {
 
 type InternalErrorMessageResponse struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Code          InternalErrorCode      `protobuf:"varint,1,opt,name=code,proto3,enum=openfga.v1.InternalErrorCode" json:"code,omitempty"`
+	Code          InternalErrorCode      `protobuf:"varint,1,opt,name=code,proto3,enum=fga.v1.InternalErrorCode" json:"code,omitempty"`
 	Message       string                 `protobuf:"bytes,2,opt,name=message,proto3" json:"message,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -614,7 +614,7 @@ type InternalErrorMessageResponse struct {
 
 func (x *InternalErrorMessageResponse) Reset() {
 	*x = InternalErrorMessageResponse{}
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[3]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -626,7 +626,7 @@ func (x *InternalErrorMessageResponse) String() string {
 func (*InternalErrorMessageResponse) ProtoMessage() {}
 
 func (x *InternalErrorMessageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[3]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -639,7 +639,7 @@ func (x *InternalErrorMessageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use InternalErrorMessageResponse.ProtoReflect.Descriptor instead.
 func (*InternalErrorMessageResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{3}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *InternalErrorMessageResponse) GetCode() InternalErrorCode {
@@ -658,7 +658,7 @@ func (x *InternalErrorMessageResponse) GetMessage() string {
 
 type PathUnknownErrorMessageResponse struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Code          NotFoundErrorCode      `protobuf:"varint,1,opt,name=code,proto3,enum=openfga.v1.NotFoundErrorCode" json:"code,omitempty"`
+	Code          NotFoundErrorCode      `protobuf:"varint,1,opt,name=code,proto3,enum=fga.v1.NotFoundErrorCode" json:"code,omitempty"`
 	Message       string                 `protobuf:"bytes,2,opt,name=message,proto3" json:"message,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -666,7 +666,7 @@ type PathUnknownErrorMessageResponse struct {
 
 func (x *PathUnknownErrorMessageResponse) Reset() {
 	*x = PathUnknownErrorMessageResponse{}
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[4]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -678,7 +678,7 @@ func (x *PathUnknownErrorMessageResponse) String() string {
 func (*PathUnknownErrorMessageResponse) ProtoMessage() {}
 
 func (x *PathUnknownErrorMessageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[4]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -691,7 +691,7 @@ func (x *PathUnknownErrorMessageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use PathUnknownErrorMessageResponse.ProtoReflect.Descriptor instead.
 func (*PathUnknownErrorMessageResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{4}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *PathUnknownErrorMessageResponse) GetCode() NotFoundErrorCode {
@@ -718,7 +718,7 @@ type AbortedMessageResponse struct {
 
 func (x *AbortedMessageResponse) Reset() {
 	*x = AbortedMessageResponse{}
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[5]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -730,7 +730,7 @@ func (x *AbortedMessageResponse) String() string {
 func (*AbortedMessageResponse) ProtoMessage() {}
 
 func (x *AbortedMessageResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[5]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -743,7 +743,7 @@ func (x *AbortedMessageResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AbortedMessageResponse.ProtoReflect.Descriptor instead.
 func (*AbortedMessageResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{5}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *AbortedMessageResponse) GetCode() string {
@@ -768,7 +768,7 @@ type ErrorMessageRequest struct {
 
 func (x *ErrorMessageRequest) Reset() {
 	*x = ErrorMessageRequest{}
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[6]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -780,7 +780,7 @@ func (x *ErrorMessageRequest) String() string {
 func (*ErrorMessageRequest) ProtoMessage() {}
 
 func (x *ErrorMessageRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[6]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -793,12 +793,12 @@ func (x *ErrorMessageRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ErrorMessageRequest.ProtoReflect.Descriptor instead.
 func (*ErrorMessageRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{6}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{6}
 }
 
 type ForbiddenResponse struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
-	Code          AuthErrorCode          `protobuf:"varint,1,opt,name=code,proto3,enum=openfga.v1.AuthErrorCode" json:"code,omitempty"`
+	Code          AuthErrorCode          `protobuf:"varint,1,opt,name=code,proto3,enum=fga.v1.AuthErrorCode" json:"code,omitempty"`
 	Message       string                 `protobuf:"bytes,2,opt,name=message,proto3" json:"message,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -806,7 +806,7 @@ type ForbiddenResponse struct {
 
 func (x *ForbiddenResponse) Reset() {
 	*x = ForbiddenResponse{}
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[7]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -818,7 +818,7 @@ func (x *ForbiddenResponse) String() string {
 func (*ForbiddenResponse) ProtoMessage() {}
 
 func (x *ForbiddenResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_errors_ignore_proto_msgTypes[7]
+	mi := &file_fga_v1_errors_ignore_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -831,7 +831,7 @@ func (x *ForbiddenResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ForbiddenResponse.ProtoReflect.Descriptor instead.
 func (*ForbiddenResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_errors_ignore_proto_rawDescGZIP(), []int{7}
+	return file_fga_v1_errors_ignore_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *ForbiddenResponse) GetCode() AuthErrorCode {
@@ -848,33 +848,33 @@ func (x *ForbiddenResponse) GetMessage() string {
 	return ""
 }
 
-var File_openfga_v1_errors_ignore_proto protoreflect.FileDescriptor
+var File_fga_v1_errors_ignore_proto protoreflect.FileDescriptor
 
-const file_openfga_v1_errors_ignore_proto_rawDesc = "" +
+const file_fga_v1_errors_ignore_proto_rawDesc = "" +
 	"\n" +
-	"\x1eopenfga/v1/errors_ignore.proto\x12\n" +
-	"openfga.v1\x1a.protoc-gen-openapiv2/options/annotations.proto\"\xad\x01\n" +
+	"\x1efga/v1/errors_ignore.proto\x12\n" +
+	"fga.v1\x1a.protoc-gen-openapiv2/options/annotations.proto\"\xad\x01\n" +
 	"\x1eValidationErrorMessageResponse\x12)\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x15.openfga.v1.ErrorCodeR\x04code\x12\x18\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x15.fga.v1.ErrorCodeR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:F\x92AC2A{\"code\":\"validation_error\", \"message\":\"Generic validation error\"}\"\x9c\x01\n" +
 	"\x17UnauthenticatedResponse\x12)\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x15.openfga.v1.ErrorCodeR\x04code\x12\x18\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x15.fga.v1.ErrorCodeR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:<\x92A927{\"code\":\"unauthenticated\", \"message\":\"unauthenticated\"}\"\xe1\x01\n" +
 	"#UnprocessableContentMessageResponse\x12=\n" +
-	"\x04code\x18\x01 \x01(\x0e2).openfga.v1.UnprocessableContentErrorCodeR\x04code\x12\x18\n" +
+	"\x04code\x18\x01 \x01(\x0e2).fga.v1.UnprocessableContentErrorCodeR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:a\x92A^2\\{\"code\":\"throttled_timeout_error\", \"message\":\"timeout due to throttling on complex request\"}\"\xae\x01\n" +
 	"\x1cInternalErrorMessageResponse\x121\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x1d.openfga.v1.InternalErrorCodeR\x04code\x12\x18\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x1d.fga.v1.InternalErrorCodeR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:A\x92A>2<{\"code\":\"internal_error\", \"message\":\"Internal Server Error\"}\"\xb4\x01\n" +
 	"\x1fPathUnknownErrorMessageResponse\x121\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x1d.openfga.v1.NotFoundErrorCodeR\x04code\x12\x18\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x1d.fga.v1.NotFoundErrorCodeR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:D\x92AA2?{\"code\":\"undefined_endpoint\", \"message\":\"Endpoint not enabled\"}\"|\n" +
 	"\x16AbortedMessageResponse\x12\x12\n" +
 	"\x04code\x18\x01 \x01(\tR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:4\x92A12/{\"code\":\"10\", \"message\":\"transaction conflict\"}\"\x15\n" +
 	"\x13ErrorMessageRequest\"\xba\x01\n" +
 	"\x11ForbiddenResponse\x12-\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x19.openfga.v1.AuthErrorCodeR\x04code\x12\x18\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x19.fga.v1.AuthErrorCodeR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:\\\x92AY2W{\"code\":\"forbidden\", \"message\":\"the principal is not authorized to perform the action\"}*\x85\x02\n" +
 	"\rAuthErrorCode\x12\x11\n" +
 	"\rno_auth_error\x10\x00\x12 \n" +
@@ -956,46 +956,46 @@ const file_openfga_v1_errors_ignore_proto_rawDesc = "" +
 	"\x12undefined_endpoint\x10\x88'\x12\x17\n" +
 	"\x12store_id_not_found\x10\x8a'\x12\x12\n" +
 	"\runimplemented\x10\x8c'B\x9f\x01\n" +
-	"\x0ecom.openfga.v1B\x11ErrorsIgnoreProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.fga.v1B\x11ErrorsIgnoreProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 
 var (
-	file_openfga_v1_errors_ignore_proto_rawDescOnce sync.Once
-	file_openfga_v1_errors_ignore_proto_rawDescData []byte
+	file_fga_v1_errors_ignore_proto_rawDescOnce sync.Once
+	file_fga_v1_errors_ignore_proto_rawDescData []byte
 )
 
-func file_openfga_v1_errors_ignore_proto_rawDescGZIP() []byte {
-	file_openfga_v1_errors_ignore_proto_rawDescOnce.Do(func() {
-		file_openfga_v1_errors_ignore_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_openfga_v1_errors_ignore_proto_rawDesc), len(file_openfga_v1_errors_ignore_proto_rawDesc)))
+func file_fga_v1_errors_ignore_proto_rawDescGZIP() []byte {
+	file_fga_v1_errors_ignore_proto_rawDescOnce.Do(func() {
+		file_fga_v1_errors_ignore_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_fga_v1_errors_ignore_proto_rawDesc), len(file_fga_v1_errors_ignore_proto_rawDesc)))
 	})
-	return file_openfga_v1_errors_ignore_proto_rawDescData
+	return file_fga_v1_errors_ignore_proto_rawDescData
 }
 
-var file_openfga_v1_errors_ignore_proto_enumTypes = make([]protoimpl.EnumInfo, 5)
-var file_openfga_v1_errors_ignore_proto_msgTypes = make([]protoimpl.MessageInfo, 8)
-var file_openfga_v1_errors_ignore_proto_goTypes = []any{
-	(AuthErrorCode)(0),                          // 0: openfga.v1.AuthErrorCode
-	(ErrorCode)(0),                              // 1: openfga.v1.ErrorCode
-	(UnprocessableContentErrorCode)(0),          // 2: openfga.v1.UnprocessableContentErrorCode
-	(InternalErrorCode)(0),                      // 3: openfga.v1.InternalErrorCode
-	(NotFoundErrorCode)(0),                      // 4: openfga.v1.NotFoundErrorCode
-	(*ValidationErrorMessageResponse)(nil),      // 5: openfga.v1.ValidationErrorMessageResponse
-	(*UnauthenticatedResponse)(nil),             // 6: openfga.v1.UnauthenticatedResponse
-	(*UnprocessableContentMessageResponse)(nil), // 7: openfga.v1.UnprocessableContentMessageResponse
-	(*InternalErrorMessageResponse)(nil),        // 8: openfga.v1.InternalErrorMessageResponse
-	(*PathUnknownErrorMessageResponse)(nil),     // 9: openfga.v1.PathUnknownErrorMessageResponse
-	(*AbortedMessageResponse)(nil),              // 10: openfga.v1.AbortedMessageResponse
-	(*ErrorMessageRequest)(nil),                 // 11: openfga.v1.ErrorMessageRequest
-	(*ForbiddenResponse)(nil),                   // 12: openfga.v1.ForbiddenResponse
+var file_fga_v1_errors_ignore_proto_enumTypes = make([]protoimpl.EnumInfo, 5)
+var file_fga_v1_errors_ignore_proto_msgTypes = make([]protoimpl.MessageInfo, 8)
+var file_fga_v1_errors_ignore_proto_goTypes = []any{
+	(AuthErrorCode)(0),                          // 0: fga.v1.AuthErrorCode
+	(ErrorCode)(0),                              // 1: fga.v1.ErrorCode
+	(UnprocessableContentErrorCode)(0),          // 2: fga.v1.UnprocessableContentErrorCode
+	(InternalErrorCode)(0),                      // 3: fga.v1.InternalErrorCode
+	(NotFoundErrorCode)(0),                      // 4: fga.v1.NotFoundErrorCode
+	(*ValidationErrorMessageResponse)(nil),      // 5: fga.v1.ValidationErrorMessageResponse
+	(*UnauthenticatedResponse)(nil),             // 6: fga.v1.UnauthenticatedResponse
+	(*UnprocessableContentMessageResponse)(nil), // 7: fga.v1.UnprocessableContentMessageResponse
+	(*InternalErrorMessageResponse)(nil),        // 8: fga.v1.InternalErrorMessageResponse
+	(*PathUnknownErrorMessageResponse)(nil),     // 9: fga.v1.PathUnknownErrorMessageResponse
+	(*AbortedMessageResponse)(nil),              // 10: fga.v1.AbortedMessageResponse
+	(*ErrorMessageRequest)(nil),                 // 11: fga.v1.ErrorMessageRequest
+	(*ForbiddenResponse)(nil),                   // 12: fga.v1.ForbiddenResponse
 }
-var file_openfga_v1_errors_ignore_proto_depIdxs = []int32{
-	1, // 0: openfga.v1.ValidationErrorMessageResponse.code:type_name -> openfga.v1.ErrorCode
-	1, // 1: openfga.v1.UnauthenticatedResponse.code:type_name -> openfga.v1.ErrorCode
-	2, // 2: openfga.v1.UnprocessableContentMessageResponse.code:type_name -> openfga.v1.UnprocessableContentErrorCode
-	3, // 3: openfga.v1.InternalErrorMessageResponse.code:type_name -> openfga.v1.InternalErrorCode
-	4, // 4: openfga.v1.PathUnknownErrorMessageResponse.code:type_name -> openfga.v1.NotFoundErrorCode
-	0, // 5: openfga.v1.ForbiddenResponse.code:type_name -> openfga.v1.AuthErrorCode
+var file_fga_v1_errors_ignore_proto_depIdxs = []int32{
+	1, // 0: fga.v1.ValidationErrorMessageResponse.code:type_name -> fga.v1.ErrorCode
+	1, // 1: fga.v1.UnauthenticatedResponse.code:type_name -> fga.v1.ErrorCode
+	2, // 2: fga.v1.UnprocessableContentMessageResponse.code:type_name -> fga.v1.UnprocessableContentErrorCode
+	3, // 3: fga.v1.InternalErrorMessageResponse.code:type_name -> fga.v1.InternalErrorCode
+	4, // 4: fga.v1.PathUnknownErrorMessageResponse.code:type_name -> fga.v1.NotFoundErrorCode
+	0, // 5: fga.v1.ForbiddenResponse.code:type_name -> fga.v1.AuthErrorCode
 	6, // [6:6] is the sub-list for method output_type
 	6, // [6:6] is the sub-list for method input_type
 	6, // [6:6] is the sub-list for extension type_name
@@ -1003,27 +1003,27 @@ var file_openfga_v1_errors_ignore_proto_depIdxs = []int32{
 	0, // [0:6] is the sub-list for field type_name
 }
 
-func init() { file_openfga_v1_errors_ignore_proto_init() }
-func file_openfga_v1_errors_ignore_proto_init() {
-	if File_openfga_v1_errors_ignore_proto != nil {
+func init() { file_fga_v1_errors_ignore_proto_init() }
+func file_fga_v1_errors_ignore_proto_init() {
+	if File_fga_v1_errors_ignore_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_openfga_v1_errors_ignore_proto_rawDesc), len(file_openfga_v1_errors_ignore_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_fga_v1_errors_ignore_proto_rawDesc), len(file_fga_v1_errors_ignore_proto_rawDesc)),
 			NumEnums:      5,
 			NumMessages:   8,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_openfga_v1_errors_ignore_proto_goTypes,
-		DependencyIndexes: file_openfga_v1_errors_ignore_proto_depIdxs,
-		EnumInfos:         file_openfga_v1_errors_ignore_proto_enumTypes,
-		MessageInfos:      file_openfga_v1_errors_ignore_proto_msgTypes,
+		GoTypes:           file_fga_v1_errors_ignore_proto_goTypes,
+		DependencyIndexes: file_fga_v1_errors_ignore_proto_depIdxs,
+		EnumInfos:         file_fga_v1_errors_ignore_proto_enumTypes,
+		MessageInfos:      file_fga_v1_errors_ignore_proto_msgTypes,
 	}.Build()
-	File_openfga_v1_errors_ignore_proto = out.File
-	file_openfga_v1_errors_ignore_proto_goTypes = nil
-	file_openfga_v1_errors_ignore_proto_depIdxs = nil
+	File_fga_v1_errors_ignore_proto = out.File
+	file_fga_v1_errors_ignore_proto_goTypes = nil
+	file_fga_v1_errors_ignore_proto_depIdxs = nil
 }

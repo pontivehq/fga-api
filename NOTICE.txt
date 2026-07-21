@@ -1,4 +1,4 @@
-OpenFGA API
+FGA API
 github.com/revotech-group/fga-api
 Copyright 2022 Okta, Inc.
 

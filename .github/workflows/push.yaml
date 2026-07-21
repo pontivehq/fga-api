@@ -4,7 +4,7 @@ on:
     branches:
       - main
     paths:
-      - openfga/**/*.proto
+      - fga/**/*.proto
       - buf.md
       - buf.lock
       - README.md
@@ -30,4 +30,4 @@ jobs:
         uses: miparnisari/action-pagerduty-alert@a6a738b712efa0e1a45b1b796c62f60fc30b5d99 # v0.3.2
         with:
           pagerduty-integration-key: ${{ secrets.PAGERDUTY_INTEGRATION_KEY }}
-          incident-summary: "Problem pushing OpenFGA Buf module to Buf Registry"
+          incident-summary: "Problem pushing FGA Buf module to Buf Registry"

@@ -1,5 +1,5 @@
 version: v1
-name: buf.build/openfga/api
+name: buf.build/fga/api
 deps:
   - buf.build/envoyproxy/protoc-gen-validate
   - buf.build/grpc-ecosystem/grpc-gateway
@@ -11,13 +11,13 @@ lint:
   allow_comment_ignores: true
   ignore_only:
     ENUM_VALUE_UPPER_SNAKE_CASE:
-      - openfga/v1/errors_ignore.proto
+      - fga/v1/errors_ignore.proto
       - authzen/v1/authzen_service.proto
     ENUM_VALUE_PREFIX:
-      - openfga/v1/errors_ignore.proto
-      - openfga/v1/openfga_service_consistency.proto
+      - fga/v1/errors_ignore.proto
+      - fga/v1/fga_service_consistency.proto
       - authzen/v1/authzen_service.proto
     ENUM_ZERO_VALUE_SUFFIX:
-      - openfga/v1/errors_ignore.proto
-      - openfga/v1/openfga_service_consistency.proto
+      - fga/v1/errors_ignore.proto
+      - fga/v1/fga_service_consistency.proto
       - authzen/v1/authzen_service.proto

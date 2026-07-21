@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package openfga.v1;
+package fga.v1;
 
 import "google/api/annotations.proto";
 import "google/api/field_behavior.proto";
@@ -8,14 +8,14 @@ import "google/api/visibility.proto";
 import "google/protobuf/struct.proto";
 import "google/protobuf/timestamp.proto";
 import "google/protobuf/wrappers.proto";
-import "openfga/v1/authzmodel.proto";
-import "openfga/v1/errors_ignore.proto";
-import "openfga/v1/openfga.proto";
-import "openfga/v1/openfga_service_consistency.proto";
+import "fga/v1/authzmodel.proto";
+import "fga/v1/errors_ignore.proto";
+import "fga/v1/fga.proto";
+import "fga/v1/fga_service_consistency.proto";
 import "protoc-gen-openapiv2/options/annotations.proto";
 import "validate/validate.proto";
 
-service OpenFGAService {
+service FGAService {
   rpc Read(ReadRequest) returns (ReadResponse) {
     option (google.api.http) = {
       post: "/stores/{store_id}/read"
@@ -151,7 +151,7 @@ service OpenFGAService {
       operation_id: "Write"
       description:
         "The Write API will transactionally update the tuples for a certain store. Tuples and "
-        "type definitions allow OpenFGA to determine whether a "
+        "type definitions allow FGA to determine whether a "
         "relationship exists between an object and an user.\n"
         "In the body, `writes` adds new tuples and `deletes` removes existing tuples. When deleting a tuple, any `condition` specified with it is ignored.\n"
         "The API is not idempotent by default: if, later on, you try to add the same tuple key (even if the `condition` is different), or if you try to delete a non-existing tuple, it will throw an error.\n"
@@ -352,7 +352,7 @@ service OpenFGAService {
         "of each check to the item which was checked, so it must be unique for each item in the batch. "
         "We recommend using a UUID or ULID as the `correlation_id`, but you can use whatever unique identifier you need as long "
         " as it matches this regex pattern: `^[\\w\\d-]{1,36}$`\n\n"
-        "NOTE: The maximum number of checks that can be passed in the `BatchCheck` API is configurable via the [OPENFGA_MAX_CHECKS_PER_BATCH_CHECK](https://openfga.dev/docs/getting-started/setup-openfga/configuration#OPENFGA_MAX_CHECKS_PER_BATCH_CHECK) environment variable. If `BatchCheck` is called using the SDK, the SDK can split the batch check requests for you.\n\n"
+        "NOTE: The maximum number of checks that can be passed in the `BatchCheck` API is configurable via the [FGA_MAX_CHECKS_PER_BATCH_CHECK](https://fga.dev/docs/getting-started/setup-fga/configuration#FGA_MAX_CHECKS_PER_BATCH_CHECK) environment variable. If `BatchCheck` is called using the SDK, the SDK can split the batch check requests for you.\n\n"
         "For more details on how `Check` functions, see the docs for `/check`.\n\n"
         "### Examples\n"
         "#### A BatchCheckRequest\n"
@@ -430,7 +430,7 @@ service OpenFGAService {
         "  \"authorization_model_id\": \"01G50QVV17PECNVAHX1GG4Y5NC\"\n"
         "}\n"
         "```\n"
-        "OpenFGA's response will be a userset tree of the users and usersets that have "
+        "FGA's response will be a userset tree of the users and usersets that have "
         "read access to the document.\n"
         "```json\n"
         "{\n"
@@ -584,7 +584,7 @@ service OpenFGAService {
       operation_id: "ReadAuthorizationModels"
       description:
         "The ReadAuthorizationModels API will return all the authorization models for a certain store.\n"
-        "OpenFGA's response will contain an array of all authorization models, sorted in descending order of creation.\n\n"
+        "FGA's response will contain an array of all authorization models, sorted in descending order of creation.\n\n"
         "## Example\n"
         "Assume that a store's authorization model has been configured twice. To get all the authorization models that have been created in this store, call GET authorization-models. The API will return a response that looks like:\n"
         "```json\n"
@@ -727,7 +727,7 @@ service OpenFGAService {
         "  ]\n"
         "}\n"
         "```\n"
-        "OpenFGA's response will include the version id for this authorization model, "
+        "FGA's response will include the version id for this authorization model, "
         "which will look like \n"
         "```\n"
         "{\"authorization_model_id\": \"01G50QVV17PECNVAHX1GG4Y5NC\"}\n"
@@ -737,7 +737,7 @@ service OpenFGAService {
         value: {
           description: "A successful response."
           schema: {
-            json_schema: {ref: ".openfga.v1.WriteAuthorizationModelResponse"}
+            json_schema: {ref: ".fga.v1.WriteAuthorizationModelResponse"}
           }
         }
       }
@@ -764,7 +764,7 @@ service OpenFGAService {
         value: {
           description: "A successful response."
           schema: {
-            json_schema: {ref: ".openfga.v1.WriteAssertionsResponse"}
+            json_schema: {ref: ".fga.v1.WriteAssertionsResponse"}
           }
         }
       }
@@ -813,13 +813,13 @@ service OpenFGAService {
       summary: "Create a store"
       tags: ["Stores"]
       operation_id: "CreateStore"
-      description: "Create a unique OpenFGA store which will be used to store authorization models and relationship tuples."
+      description: "Create a unique FGA store which will be used to store authorization models and relationship tuples."
       responses: {
         key: "201"
         value: {
           description: "A successful response."
           schema: {
-            json_schema: {ref: ".openfga.v1.CreateStoreResponse"}
+            json_schema: {ref: ".fga.v1.CreateStoreResponse"}
           }
         }
       }
@@ -844,7 +844,7 @@ service OpenFGAService {
         value: {
           description: "A successful response."
           schema: {
-            json_schema: {ref: ".openfga.v1.UpdateStoreResponse"}
+            json_schema: {ref: ".fga.v1.UpdateStoreResponse"}
           }
         }
       }
@@ -858,13 +858,13 @@ service OpenFGAService {
       summary: "Delete a store"
       tags: ["Stores"]
       operation_id: "DeleteStore"
-      description: "Delete an OpenFGA store. This does not delete the data associated with the store, like tuples or authorization models."
+      description: "Delete an FGA store. This does not delete the data associated with the store, like tuples or authorization models."
       responses: {
         key: "204"
         value: {
           description: "A successful response."
           schema: {
-            json_schema: {ref: ".openfga.v1.DeleteStoreResponse"}
+            json_schema: {ref: ".fga.v1.DeleteStoreResponse"}
           }
         }
       }
@@ -878,7 +878,7 @@ service OpenFGAService {
       summary: "Get a store"
       tags: ["Stores"]
       operation_id: "GetStore"
-      description: "Returns an OpenFGA store by its identifier"
+      description: "Returns an FGA store by its identifier"
     };
   }
 
@@ -890,7 +890,7 @@ service OpenFGAService {
       tags: ["Stores"]
       operation_id: "ListStores"
       description:
-        "Returns a paginated list of OpenFGA stores and a continuation token to get additional stores.\n"
+        "Returns a paginated list of FGA stores and a continuation token to get additional stores.\n"
         "The continuation token will be empty if there are no more stores.\n"
     };
   }
@@ -908,7 +908,7 @@ service OpenFGAService {
       description:
         "The Streamed ListObjects API is very similar to the the ListObjects API, with two differences: \n"
         "1. Instead of collecting all objects before returning a response, it streams them to the client as they are collected. \n"
-        "2. The number of results returned is only limited by the execution timeout specified in the flag OPENFGA_LIST_OBJECTS_DEADLINE. \n"
+        "2. The number of results returned is only limited by the execution timeout specified in the flag FGA_LIST_OBJECTS_DEADLINE. \n"
     };
   }
 
@@ -933,8 +933,8 @@ service OpenFGAService {
         "By default, the Check API caches results for a short time to optimize performance. You may specify a value of `HIGHER_CONSISTENCY` for the optional `consistency` parameter in the body to inform the server that higher conisistency is preferred at the expense of increased latency. Consideration should be given to the increased latency if requesting higher consistency.\n"
         "The response will contain the related objects in an array in the \"objects\" field of the response and they will "
         "be strings in the object format `<type>:<id>` (e.g. \"document:roadmap\").\n"
-        "The number of objects in the response array will be limited by the execution timeout specified in the flag OPENFGA_LIST_OBJECTS_DEADLINE "
-        "and by the upper bound specified in the flag OPENFGA_LIST_OBJECTS_MAX_RESULTS, whichever is hit first.\n"
+        "The number of objects in the response array will be limited by the execution timeout specified in the flag FGA_LIST_OBJECTS_DEADLINE "
+        "and by the upper bound specified in the flag FGA_LIST_OBJECTS_MAX_RESULTS, whichever is hit first.\n"
         "The objects given will not be sorted, and therefore two identical calls can give a given different set of objects."
     };
   }
@@ -962,8 +962,8 @@ service OpenFGAService {
         "In cases where a type-bound public access result is returned (e.g. `user:*`), it cannot be inferred that all subjects\n"
         "of that type have a relation to the object; it is possible that negations exist and checks should still be queried\n"
         "on individual subjects to ensure access to that document."
-        "The number of users in the response array will be limited by the execution timeout specified in the flag OPENFGA_LIST_USERS_DEADLINE "
-        "and by the upper bound specified in the flag OPENFGA_LIST_USERS_MAX_RESULTS, whichever is hit first.\n"
+        "The number of users in the response array will be limited by the execution timeout specified in the flag FGA_LIST_USERS_DEADLINE "
+        "and by the upper bound specified in the flag FGA_LIST_USERS_MAX_RESULTS, whichever is hit first.\n"
         "The returned users will not be sorted, and therefore two identical calls may yield different sets of users."
     };
   }
@@ -1011,7 +1011,7 @@ message ListObjectsRequest {
     (google.api.field_behavior) = REQUIRED
   ];
 
-  openfga.v1.ContextualTupleKeys contextual_tuples = 6 [json_name = "contextual_tuples"];
+  fga.v1.ContextualTupleKeys contextual_tuples = 6 [json_name = "contextual_tuples"];
 
   // Additional request context that will be used to evaluate any ABAC conditions encountered
   // in the query evaluation.
@@ -1138,7 +1138,7 @@ message StreamedListObjectsRequest {
     (google.api.field_behavior) = REQUIRED
   ];
 
-  openfga.v1.ContextualTupleKeys contextual_tuples = 6 [json_name = "contextual_tuples"];
+  fga.v1.ContextualTupleKeys contextual_tuples = 6 [json_name = "contextual_tuples"];
 
   // Additional request context that will be used to evaluate any ABAC conditions encountered
   // in the query evaluation.
@@ -1232,7 +1232,7 @@ message ReadRequestTupleKey {
 }
 
 message ReadResponse {
-  repeated openfga.v1.Tuple tuples = 1 [(google.api.field_behavior) = REQUIRED];
+  repeated fga.v1.Tuple tuples = 1 [(google.api.field_behavior) = REQUIRED];
 
   string continuation_token = 2 [
     json_name = "continuation_token",
@@ -1328,7 +1328,7 @@ message CheckRequest {
     (google.api.field_behavior) = REQUIRED
   ];
 
-  openfga.v1.ContextualTupleKeys contextual_tuples = 3 [json_name = "contextual_tuples"];
+  fga.v1.ContextualTupleKeys contextual_tuples = 3 [json_name = "contextual_tuples"];
 
   string authorization_model_id = 4 [
     json_name = "authorization_model_id",
@@ -1421,7 +1421,7 @@ message BatchCheckItem {
     (validate.rules).message.required = true,
     (google.api.field_behavior) = REQUIRED
   ];
-  openfga.v1.ContextualTupleKeys contextual_tuples = 2 [json_name = "contextual_tuples"];
+  fga.v1.ContextualTupleKeys contextual_tuples = 2 [json_name = "contextual_tuples"];
   google.protobuf.Struct context = 3;
 
   string correlation_id = 4 [
@@ -1483,7 +1483,7 @@ message ExpandRequest {
   // Controls the consistency preference for this request. Default value is UNSPECIFIED, which will have the same behavior as MINIMIZE_LATENCY.
   ConsistencyPreference consistency = 4 [(validate.rules).enum.defined_only = true];
 
-  openfga.v1.ContextualTupleKeys contextual_tuples = 5 [json_name = "contextual_tuples"];
+  fga.v1.ContextualTupleKeys contextual_tuples = 5 [json_name = "contextual_tuples"];
 }
 
 message ExpandRequestTupleKey {
@@ -1512,7 +1512,7 @@ message ExpandRequestTupleKey {
 }
 
 message ExpandResponse {
-  openfga.v1.UsersetTree tree = 1;
+  fga.v1.UsersetTree tree = 1;
 }
 
 message ReadAuthorizationModelRequest {
@@ -1563,7 +1563,7 @@ message WriteAuthorizationModelRequest {
     }
   ];
 
-  map<string, openfga.v1.Condition> conditions = 4 [
+  map<string, fga.v1.Condition> conditions = 4 [
     json_name = "conditions",
     (validate.rules).map.max_pairs = 25,
     (validate.rules).map.keys.string = {pattern: "^[^:#@\\s]{1,50}$"}
@@ -1636,7 +1636,7 @@ message WriteAssertionsRequest {
     (grpc.gateway.protoc_gen_openapiv2.options.openapiv2_field) = {example: "\"01G5JAVJ41T49E9TT3SKVS7X1J\""}
   ];
 
-  repeated openfga.v1.Assertion assertions = 3 [
+  repeated fga.v1.Assertion assertions = 3 [
     json_name = "assertions",
     (google.api.field_behavior) = REQUIRED,
     (validate.rules).repeated = {
@@ -1676,7 +1676,7 @@ message ReadAssertionsResponse {
     (grpc.gateway.protoc_gen_openapiv2.options.openapiv2_field) = {example: "\"01G5JAVJ41T49E9TT3SKVS7X1J\""}
   ];
 
-  repeated openfga.v1.Assertion assertions = 2;
+  repeated fga.v1.Assertion assertions = 2;
 }
 
 message ReadChangesRequest {
@@ -1719,7 +1719,7 @@ message ReadChangesRequest {
 }
 
 message ReadChangesResponse {
-  repeated openfga.v1.TupleChange changes = 1 [(google.api.field_behavior) = REQUIRED];
+  repeated fga.v1.TupleChange changes = 1 [(google.api.field_behavior) = REQUIRED];
 
   string continuation_token = 2 [
     json_name = "continuation_token",
@@ -1855,7 +1855,7 @@ message ListStoresRequest {
 }
 
 message ListStoresResponse {
-  repeated openfga.v1.Store stores = 1 [(google.api.field_behavior) = REQUIRED];
+  repeated fga.v1.Store stores = 1 [(google.api.field_behavior) = REQUIRED];
   string continuation_token = 2 [
     json_name = "continuation_token",
     (google.api.field_behavior) = REQUIRED,

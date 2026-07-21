@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package openfga.v1;
+package fga.v1;
 
 // Controls the consistency preferences when calling the query APIs.
 enum ConsistencyPreference {

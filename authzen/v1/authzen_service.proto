@@ -345,7 +345,7 @@ service AuthZenService {
       description:
         "[Experimental] The GetConfiguration API returns metadata about the Policy Decision Point (PDP) including its name, version, "
         "supported endpoints, and capabilities. This endpoint follows the AuthZEN specification for PDP discovery.\n\n"
-        "Following the AuthZEN spec's multi-tenant pattern, OpenFGA provides a per-store discovery endpoint at "
+        "Following the AuthZEN spec's multi-tenant pattern, FGA provides a per-store discovery endpoint at "
         "`/.well-known/authzen-configuration/{store_id}`. This returns absolute endpoint URLs specific to that store.\n\n"
         "## Example Response\n"
         "```json\n"

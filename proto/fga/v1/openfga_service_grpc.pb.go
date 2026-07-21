@@ -2,7 +2,7 @@
 // versions:
 // - protoc-gen-go-grpc v1.6.2
 // - protoc             (unknown)
-// source: openfga/v1/openfga_service.proto
+// source: fga/v1/fga_service.proto
 
 package fgav1
 
@@ -20,31 +20,31 @@ import (
 const _ = grpc.SupportPackageIsVersion9
 
 const (
-	OpenFGAService_Read_FullMethodName                    = "/openfga.v1.OpenFGAService/Read"
-	OpenFGAService_Write_FullMethodName                   = "/openfga.v1.OpenFGAService/Write"
-	OpenFGAService_Check_FullMethodName                   = "/openfga.v1.OpenFGAService/Check"
-	OpenFGAService_BatchCheck_FullMethodName              = "/openfga.v1.OpenFGAService/BatchCheck"
-	OpenFGAService_Expand_FullMethodName                  = "/openfga.v1.OpenFGAService/Expand"
-	OpenFGAService_ReadAuthorizationModels_FullMethodName = "/openfga.v1.OpenFGAService/ReadAuthorizationModels"
-	OpenFGAService_ReadAuthorizationModel_FullMethodName  = "/openfga.v1.OpenFGAService/ReadAuthorizationModel"
-	OpenFGAService_WriteAuthorizationModel_FullMethodName = "/openfga.v1.OpenFGAService/WriteAuthorizationModel"
-	OpenFGAService_WriteAssertions_FullMethodName         = "/openfga.v1.OpenFGAService/WriteAssertions"
-	OpenFGAService_ReadAssertions_FullMethodName          = "/openfga.v1.OpenFGAService/ReadAssertions"
-	OpenFGAService_ReadChanges_FullMethodName             = "/openfga.v1.OpenFGAService/ReadChanges"
-	OpenFGAService_CreateStore_FullMethodName             = "/openfga.v1.OpenFGAService/CreateStore"
-	OpenFGAService_UpdateStore_FullMethodName             = "/openfga.v1.OpenFGAService/UpdateStore"
-	OpenFGAService_DeleteStore_FullMethodName             = "/openfga.v1.OpenFGAService/DeleteStore"
-	OpenFGAService_GetStore_FullMethodName                = "/openfga.v1.OpenFGAService/GetStore"
-	OpenFGAService_ListStores_FullMethodName              = "/openfga.v1.OpenFGAService/ListStores"
-	OpenFGAService_StreamedListObjects_FullMethodName     = "/openfga.v1.OpenFGAService/StreamedListObjects"
-	OpenFGAService_ListObjects_FullMethodName             = "/openfga.v1.OpenFGAService/ListObjects"
-	OpenFGAService_ListUsers_FullMethodName               = "/openfga.v1.OpenFGAService/ListUsers"
+	FGAService_Read_FullMethodName                    = "/fga.v1.FGAService/Read"
+	FGAService_Write_FullMethodName                   = "/fga.v1.FGAService/Write"
+	FGAService_Check_FullMethodName                   = "/fga.v1.FGAService/Check"
+	FGAService_BatchCheck_FullMethodName              = "/fga.v1.FGAService/BatchCheck"
+	FGAService_Expand_FullMethodName                  = "/fga.v1.FGAService/Expand"
+	FGAService_ReadAuthorizationModels_FullMethodName = "/fga.v1.FGAService/ReadAuthorizationModels"
+	FGAService_ReadAuthorizationModel_FullMethodName  = "/fga.v1.FGAService/ReadAuthorizationModel"
+	FGAService_WriteAuthorizationModel_FullMethodName = "/fga.v1.FGAService/WriteAuthorizationModel"
+	FGAService_WriteAssertions_FullMethodName         = "/fga.v1.FGAService/WriteAssertions"
+	FGAService_ReadAssertions_FullMethodName          = "/fga.v1.FGAService/ReadAssertions"
+	FGAService_ReadChanges_FullMethodName             = "/fga.v1.FGAService/ReadChanges"
+	FGAService_CreateStore_FullMethodName             = "/fga.v1.FGAService/CreateStore"
+	FGAService_UpdateStore_FullMethodName             = "/fga.v1.FGAService/UpdateStore"
+	FGAService_DeleteStore_FullMethodName             = "/fga.v1.FGAService/DeleteStore"
+	FGAService_GetStore_FullMethodName                = "/fga.v1.FGAService/GetStore"
+	FGAService_ListStores_FullMethodName              = "/fga.v1.FGAService/ListStores"
+	FGAService_StreamedListObjects_FullMethodName     = "/fga.v1.FGAService/StreamedListObjects"
+	FGAService_ListObjects_FullMethodName             = "/fga.v1.FGAService/ListObjects"
+	FGAService_ListUsers_FullMethodName               = "/fga.v1.FGAService/ListUsers"
 )
 
-// OpenFGAServiceClient is the client API for OpenFGAService service.
+// FGAServiceClient is the client API for FGAService service.
 //
 // For semantics around ctx use and closing/ending streaming RPCs, please refer to https://pkg.go.dev/google.golang.org/grpc/?tab=doc#ClientConn.NewStream.
-type OpenFGAServiceClient interface {
+type FGAServiceClient interface {
 	Read(ctx context.Context, in *ReadRequest, opts ...grpc.CallOption) (*ReadResponse, error)
 	Write(ctx context.Context, in *WriteRequest, opts ...grpc.CallOption) (*WriteResponse, error)
 	Check(ctx context.Context, in *CheckRequest, opts ...grpc.CallOption) (*CheckResponse, error)
@@ -70,14 +70,14 @@ type openFGAServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
-func NewOpenFGAServiceClient(cc grpc.ClientConnInterface) OpenFGAServiceClient {
+func NewFGAServiceClient(cc grpc.ClientConnInterface) FGAServiceClient {
 	return &openFGAServiceClient{cc}
 }
 
 func (c *openFGAServiceClient) Read(ctx context.Context, in *ReadRequest, opts ...grpc.CallOption) (*ReadResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_Read_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_Read_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -87,7 +87,7 @@ func (c *openFGAServiceClient) Read(ctx context.Context, in *ReadRequest, opts .
 func (c *openFGAServiceClient) Write(ctx context.Context, in *WriteRequest, opts ...grpc.CallOption) (*WriteResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(WriteResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_Write_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_Write_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -97,7 +97,7 @@ func (c *openFGAServiceClient) Write(ctx context.Context, in *WriteRequest, opts
 func (c *openFGAServiceClient) Check(ctx context.Context, in *CheckRequest, opts ...grpc.CallOption) (*CheckResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(CheckResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_Check_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_Check_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -107,7 +107,7 @@ func (c *openFGAServiceClient) Check(ctx context.Context, in *CheckRequest, opts
 func (c *openFGAServiceClient) BatchCheck(ctx context.Context, in *BatchCheckRequest, opts ...grpc.CallOption) (*BatchCheckResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(BatchCheckResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_BatchCheck_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_BatchCheck_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -117,7 +117,7 @@ func (c *openFGAServiceClient) BatchCheck(ctx context.Context, in *BatchCheckReq
 func (c *openFGAServiceClient) Expand(ctx context.Context, in *ExpandRequest, opts ...grpc.CallOption) (*ExpandResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ExpandResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_Expand_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_Expand_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -127,7 +127,7 @@ func (c *openFGAServiceClient) Expand(ctx context.Context, in *ExpandRequest, op
 func (c *openFGAServiceClient) ReadAuthorizationModels(ctx context.Context, in *ReadAuthorizationModelsRequest, opts ...grpc.CallOption) (*ReadAuthorizationModelsResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadAuthorizationModelsResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_ReadAuthorizationModels_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_ReadAuthorizationModels_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -137,7 +137,7 @@ func (c *openFGAServiceClient) ReadAuthorizationModels(ctx context.Context, in *
 func (c *openFGAServiceClient) ReadAuthorizationModel(ctx context.Context, in *ReadAuthorizationModelRequest, opts ...grpc.CallOption) (*ReadAuthorizationModelResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadAuthorizationModelResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_ReadAuthorizationModel_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_ReadAuthorizationModel_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -147,7 +147,7 @@ func (c *openFGAServiceClient) ReadAuthorizationModel(ctx context.Context, in *R
 func (c *openFGAServiceClient) WriteAuthorizationModel(ctx context.Context, in *WriteAuthorizationModelRequest, opts ...grpc.CallOption) (*WriteAuthorizationModelResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(WriteAuthorizationModelResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_WriteAuthorizationModel_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_WriteAuthorizationModel_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -157,7 +157,7 @@ func (c *openFGAServiceClient) WriteAuthorizationModel(ctx context.Context, in *
 func (c *openFGAServiceClient) WriteAssertions(ctx context.Context, in *WriteAssertionsRequest, opts ...grpc.CallOption) (*WriteAssertionsResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(WriteAssertionsResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_WriteAssertions_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_WriteAssertions_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -167,7 +167,7 @@ func (c *openFGAServiceClient) WriteAssertions(ctx context.Context, in *WriteAss
 func (c *openFGAServiceClient) ReadAssertions(ctx context.Context, in *ReadAssertionsRequest, opts ...grpc.CallOption) (*ReadAssertionsResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadAssertionsResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_ReadAssertions_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_ReadAssertions_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -177,7 +177,7 @@ func (c *openFGAServiceClient) ReadAssertions(ctx context.Context, in *ReadAsser
 func (c *openFGAServiceClient) ReadChanges(ctx context.Context, in *ReadChangesRequest, opts ...grpc.CallOption) (*ReadChangesResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadChangesResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_ReadChanges_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_ReadChanges_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -187,7 +187,7 @@ func (c *openFGAServiceClient) ReadChanges(ctx context.Context, in *ReadChangesR
 func (c *openFGAServiceClient) CreateStore(ctx context.Context, in *CreateStoreRequest, opts ...grpc.CallOption) (*CreateStoreResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(CreateStoreResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_CreateStore_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_CreateStore_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -197,7 +197,7 @@ func (c *openFGAServiceClient) CreateStore(ctx context.Context, in *CreateStoreR
 func (c *openFGAServiceClient) UpdateStore(ctx context.Context, in *UpdateStoreRequest, opts ...grpc.CallOption) (*UpdateStoreResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(UpdateStoreResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_UpdateStore_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_UpdateStore_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -207,7 +207,7 @@ func (c *openFGAServiceClient) UpdateStore(ctx context.Context, in *UpdateStoreR
 func (c *openFGAServiceClient) DeleteStore(ctx context.Context, in *DeleteStoreRequest, opts ...grpc.CallOption) (*DeleteStoreResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(DeleteStoreResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_DeleteStore_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_DeleteStore_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -217,7 +217,7 @@ func (c *openFGAServiceClient) DeleteStore(ctx context.Context, in *DeleteStoreR
 func (c *openFGAServiceClient) GetStore(ctx context.Context, in *GetStoreRequest, opts ...grpc.CallOption) (*GetStoreResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(GetStoreResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_GetStore_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_GetStore_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -227,7 +227,7 @@ func (c *openFGAServiceClient) GetStore(ctx context.Context, in *GetStoreRequest
 func (c *openFGAServiceClient) ListStores(ctx context.Context, in *ListStoresRequest, opts ...grpc.CallOption) (*ListStoresResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ListStoresResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_ListStores_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_ListStores_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -236,7 +236,7 @@ func (c *openFGAServiceClient) ListStores(ctx context.Context, in *ListStoresReq
 
 func (c *openFGAServiceClient) StreamedListObjects(ctx context.Context, in *StreamedListObjectsRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[StreamedListObjectsResponse], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
-	stream, err := c.cc.NewStream(ctx, &OpenFGAService_ServiceDesc.Streams[0], OpenFGAService_StreamedListObjects_FullMethodName, cOpts...)
+	stream, err := c.cc.NewStream(ctx, &FGAService_ServiceDesc.Streams[0], FGAService_StreamedListObjects_FullMethodName, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -251,12 +251,12 @@ func (c *openFGAServiceClient) StreamedListObjects(ctx context.Context, in *Stre
 }
 
 // This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
-type OpenFGAService_StreamedListObjectsClient = grpc.ServerStreamingClient[StreamedListObjectsResponse]
+type FGAService_StreamedListObjectsClient = grpc.ServerStreamingClient[StreamedListObjectsResponse]
 
 func (c *openFGAServiceClient) ListObjects(ctx context.Context, in *ListObjectsRequest, opts ...grpc.CallOption) (*ListObjectsResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ListObjectsResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_ListObjects_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_ListObjects_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
@@ -266,17 +266,17 @@ func (c *openFGAServiceClient) ListObjects(ctx context.Context, in *ListObjectsR
 func (c *openFGAServiceClient) ListUsers(ctx context.Context, in *ListUsersRequest, opts ...grpc.CallOption) (*ListUsersResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ListUsersResponse)
-	err := c.cc.Invoke(ctx, OpenFGAService_ListUsers_FullMethodName, in, out, cOpts...)
+	err := c.cc.Invoke(ctx, FGAService_ListUsers_FullMethodName, in, out, cOpts...)
 	if err != nil {
 		return nil, err
 	}
 	return out, nil
 }
 
-// OpenFGAServiceServer is the server API for OpenFGAService service.
-// All implementations must embed UnimplementedOpenFGAServiceServer
+// FGAServiceServer is the server API for FGAService service.
+// All implementations must embed UnimplementedFGAServiceServer
 // for forward compatibility.
-type OpenFGAServiceServer interface {
+type FGAServiceServer interface {
 	Read(context.Context, *ReadRequest) (*ReadResponse, error)
 	Write(context.Context, *WriteRequest) (*WriteResponse, error)
 	Check(context.Context, *CheckRequest) (*CheckResponse, error)
@@ -296,515 +296,515 @@ type OpenFGAServiceServer interface {
 	StreamedListObjects(*StreamedListObjectsRequest, grpc.ServerStreamingServer[StreamedListObjectsResponse]) error
 	ListObjects(context.Context, *ListObjectsRequest) (*ListObjectsResponse, error)
 	ListUsers(context.Context, *ListUsersRequest) (*ListUsersResponse, error)
-	mustEmbedUnimplementedOpenFGAServiceServer()
+	mustEmbedUnimplementedFGAServiceServer()
 }
 
-// UnimplementedOpenFGAServiceServer must be embedded to have
+// UnimplementedFGAServiceServer must be embedded to have
 // forward compatible implementations.
 //
 // NOTE: this should be embedded by value instead of pointer to avoid a nil
 // pointer dereference when methods are called.
-type UnimplementedOpenFGAServiceServer struct{}
+type UnimplementedFGAServiceServer struct{}
 
-func (UnimplementedOpenFGAServiceServer) Read(context.Context, *ReadRequest) (*ReadResponse, error) {
+func (UnimplementedFGAServiceServer) Read(context.Context, *ReadRequest) (*ReadResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method Read not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) Write(context.Context, *WriteRequest) (*WriteResponse, error) {
+func (UnimplementedFGAServiceServer) Write(context.Context, *WriteRequest) (*WriteResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method Write not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) Check(context.Context, *CheckRequest) (*CheckResponse, error) {
+func (UnimplementedFGAServiceServer) Check(context.Context, *CheckRequest) (*CheckResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method Check not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) BatchCheck(context.Context, *BatchCheckRequest) (*BatchCheckResponse, error) {
+func (UnimplementedFGAServiceServer) BatchCheck(context.Context, *BatchCheckRequest) (*BatchCheckResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method BatchCheck not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) Expand(context.Context, *ExpandRequest) (*ExpandResponse, error) {
+func (UnimplementedFGAServiceServer) Expand(context.Context, *ExpandRequest) (*ExpandResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method Expand not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) ReadAuthorizationModels(context.Context, *ReadAuthorizationModelsRequest) (*ReadAuthorizationModelsResponse, error) {
+func (UnimplementedFGAServiceServer) ReadAuthorizationModels(context.Context, *ReadAuthorizationModelsRequest) (*ReadAuthorizationModelsResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method ReadAuthorizationModels not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) ReadAuthorizationModel(context.Context, *ReadAuthorizationModelRequest) (*ReadAuthorizationModelResponse, error) {
+func (UnimplementedFGAServiceServer) ReadAuthorizationModel(context.Context, *ReadAuthorizationModelRequest) (*ReadAuthorizationModelResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method ReadAuthorizationModel not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) WriteAuthorizationModel(context.Context, *WriteAuthorizationModelRequest) (*WriteAuthorizationModelResponse, error) {
+func (UnimplementedFGAServiceServer) WriteAuthorizationModel(context.Context, *WriteAuthorizationModelRequest) (*WriteAuthorizationModelResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method WriteAuthorizationModel not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) WriteAssertions(context.Context, *WriteAssertionsRequest) (*WriteAssertionsResponse, error) {
+func (UnimplementedFGAServiceServer) WriteAssertions(context.Context, *WriteAssertionsRequest) (*WriteAssertionsResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method WriteAssertions not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) ReadAssertions(context.Context, *ReadAssertionsRequest) (*ReadAssertionsResponse, error) {
+func (UnimplementedFGAServiceServer) ReadAssertions(context.Context, *ReadAssertionsRequest) (*ReadAssertionsResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method ReadAssertions not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) ReadChanges(context.Context, *ReadChangesRequest) (*ReadChangesResponse, error) {
+func (UnimplementedFGAServiceServer) ReadChanges(context.Context, *ReadChangesRequest) (*ReadChangesResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method ReadChanges not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) CreateStore(context.Context, *CreateStoreRequest) (*CreateStoreResponse, error) {
+func (UnimplementedFGAServiceServer) CreateStore(context.Context, *CreateStoreRequest) (*CreateStoreResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method CreateStore not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) UpdateStore(context.Context, *UpdateStoreRequest) (*UpdateStoreResponse, error) {
+func (UnimplementedFGAServiceServer) UpdateStore(context.Context, *UpdateStoreRequest) (*UpdateStoreResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method UpdateStore not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) DeleteStore(context.Context, *DeleteStoreRequest) (*DeleteStoreResponse, error) {
+func (UnimplementedFGAServiceServer) DeleteStore(context.Context, *DeleteStoreRequest) (*DeleteStoreResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method DeleteStore not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) GetStore(context.Context, *GetStoreRequest) (*GetStoreResponse, error) {
+func (UnimplementedFGAServiceServer) GetStore(context.Context, *GetStoreRequest) (*GetStoreResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method GetStore not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) ListStores(context.Context, *ListStoresRequest) (*ListStoresResponse, error) {
+func (UnimplementedFGAServiceServer) ListStores(context.Context, *ListStoresRequest) (*ListStoresResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method ListStores not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) StreamedListObjects(*StreamedListObjectsRequest, grpc.ServerStreamingServer[StreamedListObjectsResponse]) error {
+func (UnimplementedFGAServiceServer) StreamedListObjects(*StreamedListObjectsRequest, grpc.ServerStreamingServer[StreamedListObjectsResponse]) error {
 	return status.Error(codes.Unimplemented, "method StreamedListObjects not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) ListObjects(context.Context, *ListObjectsRequest) (*ListObjectsResponse, error) {
+func (UnimplementedFGAServiceServer) ListObjects(context.Context, *ListObjectsRequest) (*ListObjectsResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method ListObjects not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) ListUsers(context.Context, *ListUsersRequest) (*ListUsersResponse, error) {
+func (UnimplementedFGAServiceServer) ListUsers(context.Context, *ListUsersRequest) (*ListUsersResponse, error) {
 	return nil, status.Error(codes.Unimplemented, "method ListUsers not implemented")
 }
-func (UnimplementedOpenFGAServiceServer) mustEmbedUnimplementedOpenFGAServiceServer() {}
-func (UnimplementedOpenFGAServiceServer) testEmbeddedByValue()                        {}
+func (UnimplementedFGAServiceServer) mustEmbedUnimplementedFGAServiceServer() {}
+func (UnimplementedFGAServiceServer) testEmbeddedByValue()                    {}
 
-// UnsafeOpenFGAServiceServer may be embedded to opt out of forward compatibility for this service.
-// Use of this interface is not recommended, as added methods to OpenFGAServiceServer will
+// UnsafeFGAServiceServer may be embedded to opt out of forward compatibility for this service.
+// Use of this interface is not recommended, as added methods to FGAServiceServer will
 // result in compilation errors.
-type UnsafeOpenFGAServiceServer interface {
-	mustEmbedUnimplementedOpenFGAServiceServer()
+type UnsafeFGAServiceServer interface {
+	mustEmbedUnimplementedFGAServiceServer()
 }
 
-func RegisterOpenFGAServiceServer(s grpc.ServiceRegistrar, srv OpenFGAServiceServer) {
-	// If the following call panics, it indicates UnimplementedOpenFGAServiceServer was
+func RegisterFGAServiceServer(s grpc.ServiceRegistrar, srv FGAServiceServer) {
+	// If the following call panics, it indicates UnimplementedFGAServiceServer was
 	// embedded by pointer and is nil.  This will cause panics if an
 	// unimplemented method is ever invoked, so we test this at initialization
 	// time to prevent it from happening at runtime later due to I/O.
 	if t, ok := srv.(interface{ testEmbeddedByValue() }); ok {
 		t.testEmbeddedByValue()
 	}
-	s.RegisterService(&OpenFGAService_ServiceDesc, srv)
+	s.RegisterService(&FGAService_ServiceDesc, srv)
 }
 
-func _OpenFGAService_Read_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_Read_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ReadRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).Read(ctx, in)
+		return srv.(FGAServiceServer).Read(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_Read_FullMethodName,
+		FullMethod: FGAService_Read_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).Read(ctx, req.(*ReadRequest))
+		return srv.(FGAServiceServer).Read(ctx, req.(*ReadRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_Write_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_Write_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(WriteRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).Write(ctx, in)
+		return srv.(FGAServiceServer).Write(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_Write_FullMethodName,
+		FullMethod: FGAService_Write_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).Write(ctx, req.(*WriteRequest))
+		return srv.(FGAServiceServer).Write(ctx, req.(*WriteRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_Check_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_Check_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(CheckRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).Check(ctx, in)
+		return srv.(FGAServiceServer).Check(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_Check_FullMethodName,
+		FullMethod: FGAService_Check_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).Check(ctx, req.(*CheckRequest))
+		return srv.(FGAServiceServer).Check(ctx, req.(*CheckRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_BatchCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_BatchCheck_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(BatchCheckRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).BatchCheck(ctx, in)
+		return srv.(FGAServiceServer).BatchCheck(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_BatchCheck_FullMethodName,
+		FullMethod: FGAService_BatchCheck_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).BatchCheck(ctx, req.(*BatchCheckRequest))
+		return srv.(FGAServiceServer).BatchCheck(ctx, req.(*BatchCheckRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_Expand_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_Expand_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ExpandRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).Expand(ctx, in)
+		return srv.(FGAServiceServer).Expand(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_Expand_FullMethodName,
+		FullMethod: FGAService_Expand_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).Expand(ctx, req.(*ExpandRequest))
+		return srv.(FGAServiceServer).Expand(ctx, req.(*ExpandRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_ReadAuthorizationModels_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_ReadAuthorizationModels_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ReadAuthorizationModelsRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).ReadAuthorizationModels(ctx, in)
+		return srv.(FGAServiceServer).ReadAuthorizationModels(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_ReadAuthorizationModels_FullMethodName,
+		FullMethod: FGAService_ReadAuthorizationModels_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).ReadAuthorizationModels(ctx, req.(*ReadAuthorizationModelsRequest))
+		return srv.(FGAServiceServer).ReadAuthorizationModels(ctx, req.(*ReadAuthorizationModelsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_ReadAuthorizationModel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_ReadAuthorizationModel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ReadAuthorizationModelRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).ReadAuthorizationModel(ctx, in)
+		return srv.(FGAServiceServer).ReadAuthorizationModel(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_ReadAuthorizationModel_FullMethodName,
+		FullMethod: FGAService_ReadAuthorizationModel_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).ReadAuthorizationModel(ctx, req.(*ReadAuthorizationModelRequest))
+		return srv.(FGAServiceServer).ReadAuthorizationModel(ctx, req.(*ReadAuthorizationModelRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_WriteAuthorizationModel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_WriteAuthorizationModel_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(WriteAuthorizationModelRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).WriteAuthorizationModel(ctx, in)
+		return srv.(FGAServiceServer).WriteAuthorizationModel(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_WriteAuthorizationModel_FullMethodName,
+		FullMethod: FGAService_WriteAuthorizationModel_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).WriteAuthorizationModel(ctx, req.(*WriteAuthorizationModelRequest))
+		return srv.(FGAServiceServer).WriteAuthorizationModel(ctx, req.(*WriteAuthorizationModelRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_WriteAssertions_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_WriteAssertions_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(WriteAssertionsRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).WriteAssertions(ctx, in)
+		return srv.(FGAServiceServer).WriteAssertions(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_WriteAssertions_FullMethodName,
+		FullMethod: FGAService_WriteAssertions_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).WriteAssertions(ctx, req.(*WriteAssertionsRequest))
+		return srv.(FGAServiceServer).WriteAssertions(ctx, req.(*WriteAssertionsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_ReadAssertions_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_ReadAssertions_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ReadAssertionsRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).ReadAssertions(ctx, in)
+		return srv.(FGAServiceServer).ReadAssertions(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_ReadAssertions_FullMethodName,
+		FullMethod: FGAService_ReadAssertions_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).ReadAssertions(ctx, req.(*ReadAssertionsRequest))
+		return srv.(FGAServiceServer).ReadAssertions(ctx, req.(*ReadAssertionsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_ReadChanges_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_ReadChanges_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ReadChangesRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).ReadChanges(ctx, in)
+		return srv.(FGAServiceServer).ReadChanges(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_ReadChanges_FullMethodName,
+		FullMethod: FGAService_ReadChanges_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).ReadChanges(ctx, req.(*ReadChangesRequest))
+		return srv.(FGAServiceServer).ReadChanges(ctx, req.(*ReadChangesRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_CreateStore_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_CreateStore_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(CreateStoreRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).CreateStore(ctx, in)
+		return srv.(FGAServiceServer).CreateStore(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_CreateStore_FullMethodName,
+		FullMethod: FGAService_CreateStore_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).CreateStore(ctx, req.(*CreateStoreRequest))
+		return srv.(FGAServiceServer).CreateStore(ctx, req.(*CreateStoreRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_UpdateStore_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_UpdateStore_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(UpdateStoreRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).UpdateStore(ctx, in)
+		return srv.(FGAServiceServer).UpdateStore(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_UpdateStore_FullMethodName,
+		FullMethod: FGAService_UpdateStore_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).UpdateStore(ctx, req.(*UpdateStoreRequest))
+		return srv.(FGAServiceServer).UpdateStore(ctx, req.(*UpdateStoreRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_DeleteStore_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_DeleteStore_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(DeleteStoreRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).DeleteStore(ctx, in)
+		return srv.(FGAServiceServer).DeleteStore(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_DeleteStore_FullMethodName,
+		FullMethod: FGAService_DeleteStore_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).DeleteStore(ctx, req.(*DeleteStoreRequest))
+		return srv.(FGAServiceServer).DeleteStore(ctx, req.(*DeleteStoreRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_GetStore_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_GetStore_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(GetStoreRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).GetStore(ctx, in)
+		return srv.(FGAServiceServer).GetStore(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_GetStore_FullMethodName,
+		FullMethod: FGAService_GetStore_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).GetStore(ctx, req.(*GetStoreRequest))
+		return srv.(FGAServiceServer).GetStore(ctx, req.(*GetStoreRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_ListStores_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_ListStores_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ListStoresRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).ListStores(ctx, in)
+		return srv.(FGAServiceServer).ListStores(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_ListStores_FullMethodName,
+		FullMethod: FGAService_ListStores_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).ListStores(ctx, req.(*ListStoresRequest))
+		return srv.(FGAServiceServer).ListStores(ctx, req.(*ListStoresRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_StreamedListObjects_Handler(srv interface{}, stream grpc.ServerStream) error {
+func _FGAService_StreamedListObjects_Handler(srv interface{}, stream grpc.ServerStream) error {
 	m := new(StreamedListObjectsRequest)
 	if err := stream.RecvMsg(m); err != nil {
 		return err
 	}
-	return srv.(OpenFGAServiceServer).StreamedListObjects(m, &grpc.GenericServerStream[StreamedListObjectsRequest, StreamedListObjectsResponse]{ServerStream: stream})
+	return srv.(FGAServiceServer).StreamedListObjects(m, &grpc.GenericServerStream[StreamedListObjectsRequest, StreamedListObjectsResponse]{ServerStream: stream})
 }
 
 // This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
-type OpenFGAService_StreamedListObjectsServer = grpc.ServerStreamingServer[StreamedListObjectsResponse]
+type FGAService_StreamedListObjectsServer = grpc.ServerStreamingServer[StreamedListObjectsResponse]
 
-func _OpenFGAService_ListObjects_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_ListObjects_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ListObjectsRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).ListObjects(ctx, in)
+		return srv.(FGAServiceServer).ListObjects(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_ListObjects_FullMethodName,
+		FullMethod: FGAService_ListObjects_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).ListObjects(ctx, req.(*ListObjectsRequest))
+		return srv.(FGAServiceServer).ListObjects(ctx, req.(*ListObjectsRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-func _OpenFGAService_ListUsers_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+func _FGAService_ListUsers_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(ListUsersRequest)
 	if err := dec(in); err != nil {
 		return nil, err
 	}
 	if interceptor == nil {
-		return srv.(OpenFGAServiceServer).ListUsers(ctx, in)
+		return srv.(FGAServiceServer).ListUsers(ctx, in)
 	}
 	info := &grpc.UnaryServerInfo{
 		Server:     srv,
-		FullMethod: OpenFGAService_ListUsers_FullMethodName,
+		FullMethod: FGAService_ListUsers_FullMethodName,
 	}
 	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
-		return srv.(OpenFGAServiceServer).ListUsers(ctx, req.(*ListUsersRequest))
+		return srv.(FGAServiceServer).ListUsers(ctx, req.(*ListUsersRequest))
 	}
 	return interceptor(ctx, in, info, handler)
 }
 
-// OpenFGAService_ServiceDesc is the grpc.ServiceDesc for OpenFGAService service.
+// FGAService_ServiceDesc is the grpc.ServiceDesc for FGAService service.
 // It's only intended for direct use with grpc.RegisterService,
 // and not to be introspected or modified (even as a copy)
-var OpenFGAService_ServiceDesc = grpc.ServiceDesc{
-	ServiceName: "openfga.v1.OpenFGAService",
-	HandlerType: (*OpenFGAServiceServer)(nil),
+var FGAService_ServiceDesc = grpc.ServiceDesc{
+	ServiceName: "fga.v1.FGAService",
+	HandlerType: (*FGAServiceServer)(nil),
 	Methods: []grpc.MethodDesc{
 		{
 			MethodName: "Read",
-			Handler:    _OpenFGAService_Read_Handler,
+			Handler:    _FGAService_Read_Handler,
 		},
 		{
 			MethodName: "Write",
-			Handler:    _OpenFGAService_Write_Handler,
+			Handler:    _FGAService_Write_Handler,
 		},
 		{
 			MethodName: "Check",
-			Handler:    _OpenFGAService_Check_Handler,
+			Handler:    _FGAService_Check_Handler,
 		},
 		{
 			MethodName: "BatchCheck",
-			Handler:    _OpenFGAService_BatchCheck_Handler,
+			Handler:    _FGAService_BatchCheck_Handler,
 		},
 		{
 			MethodName: "Expand",
-			Handler:    _OpenFGAService_Expand_Handler,
+			Handler:    _FGAService_Expand_Handler,
 		},
 		{
 			MethodName: "ReadAuthorizationModels",
-			Handler:    _OpenFGAService_ReadAuthorizationModels_Handler,
+			Handler:    _FGAService_ReadAuthorizationModels_Handler,
 		},
 		{
 			MethodName: "ReadAuthorizationModel",
-			Handler:    _OpenFGAService_ReadAuthorizationModel_Handler,
+			Handler:    _FGAService_ReadAuthorizationModel_Handler,
 		},
 		{
 			MethodName: "WriteAuthorizationModel",
-			Handler:    _OpenFGAService_WriteAuthorizationModel_Handler,
+			Handler:    _FGAService_WriteAuthorizationModel_Handler,
 		},
 		{
 			MethodName: "WriteAssertions",
-			Handler:    _OpenFGAService_WriteAssertions_Handler,
+			Handler:    _FGAService_WriteAssertions_Handler,
 		},
 		{
 			MethodName: "ReadAssertions",
-			Handler:    _OpenFGAService_ReadAssertions_Handler,
+			Handler:    _FGAService_ReadAssertions_Handler,
 		},
 		{
 			MethodName: "ReadChanges",
-			Handler:    _OpenFGAService_ReadChanges_Handler,
+			Handler:    _FGAService_ReadChanges_Handler,
 		},
 		{
 			MethodName: "CreateStore",
-			Handler:    _OpenFGAService_CreateStore_Handler,
+			Handler:    _FGAService_CreateStore_Handler,
 		},
 		{
 			MethodName: "UpdateStore",
-			Handler:    _OpenFGAService_UpdateStore_Handler,
+			Handler:    _FGAService_UpdateStore_Handler,
 		},
 		{
 			MethodName: "DeleteStore",
-			Handler:    _OpenFGAService_DeleteStore_Handler,
+			Handler:    _FGAService_DeleteStore_Handler,
 		},
 		{
 			MethodName: "GetStore",
-			Handler:    _OpenFGAService_GetStore_Handler,
+			Handler:    _FGAService_GetStore_Handler,
 		},
 		{
 			MethodName: "ListStores",
-			Handler:    _OpenFGAService_ListStores_Handler,
+			Handler:    _FGAService_ListStores_Handler,
 		},
 		{
 			MethodName: "ListObjects",
-			Handler:    _OpenFGAService_ListObjects_Handler,
+			Handler:    _FGAService_ListObjects_Handler,
 		},
 		{
 			MethodName: "ListUsers",
-			Handler:    _OpenFGAService_ListUsers_Handler,
+			Handler:    _FGAService_ListUsers_Handler,
 		},
 	},
 	Streams: []grpc.StreamDesc{
 		{
 			StreamName:    "StreamedListObjects",
-			Handler:       _OpenFGAService_StreamedListObjects_Handler,
+			Handler:       _FGAService_StreamedListObjects_Handler,
 			ServerStreams: true,
 		},
 	},
-	Metadata: "openfga/v1/openfga_service.proto",
+	Metadata: "fga/v1/fga_service.proto",
 }

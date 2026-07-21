@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.11
 // 	protoc        (unknown)
-// source: openfga/v1/openfga.proto
+// source: fga/v1/fga.proto
 
 package fgav1
 
@@ -58,11 +58,11 @@ func (x TupleOperation) String() string {
 }
 
 func (TupleOperation) Descriptor() protoreflect.EnumDescriptor {
-	return file_openfga_v1_openfga_proto_enumTypes[0].Descriptor()
+	return file_fga_v1_fga_proto_enumTypes[0].Descriptor()
 }
 
 func (TupleOperation) Type() protoreflect.EnumType {
-	return &file_openfga_v1_openfga_proto_enumTypes[0]
+	return &file_fga_v1_fga_proto_enumTypes[0]
 }
 
 func (x TupleOperation) Number() protoreflect.EnumNumber {
@@ -71,14 +71,14 @@ func (x TupleOperation) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use TupleOperation.Descriptor instead.
 func (TupleOperation) EnumDescriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{0}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{0}
 }
 
-// Object represents an OpenFGA Object.
+// Object represents an FGA Object.
 //
 // An Object is composed of a type and identifier (e.g. 'document:1')
 //
-// See https://openfga.dev/docs/concepts#what-is-an-object
+// See https://fga.dev/docs/concepts#what-is-an-object
 type Object struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Type          string                 `protobuf:"bytes,1,opt,name=type,proto3" json:"type,omitempty"`
@@ -89,7 +89,7 @@ type Object struct {
 
 func (x *Object) Reset() {
 	*x = Object{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[0]
+	mi := &file_fga_v1_fga_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -101,7 +101,7 @@ func (x *Object) String() string {
 func (*Object) ProtoMessage() {}
 
 func (x *Object) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[0]
+	mi := &file_fga_v1_fga_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -114,7 +114,7 @@ func (x *Object) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Object.ProtoReflect.Descriptor instead.
 func (*Object) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{0}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *Object) GetType() string {
@@ -138,7 +138,7 @@ func (x *Object) GetId() string {
 // - Specific userset (e.g. 'group:engineering#member')
 // - Public-typed wildcard (e.g. 'user:*')
 //
-// See https://openfga.dev/docs/concepts#what-is-a-user
+// See https://fga.dev/docs/concepts#what-is-a-user
 type User struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
 	// Types that are valid to be assigned to User:
@@ -153,7 +153,7 @@ type User struct {
 
 func (x *User) Reset() {
 	*x = User{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[1]
+	mi := &file_fga_v1_fga_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -165,7 +165,7 @@ func (x *User) String() string {
 func (*User) ProtoMessage() {}
 
 func (x *User) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[1]
+	mi := &file_fga_v1_fga_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -178,7 +178,7 @@ func (x *User) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use User.ProtoReflect.Descriptor instead.
 func (*User) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{1}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *User) GetUser() isUser_User {
@@ -243,7 +243,7 @@ func (*User_Wildcard) isUser_User() {}
 //
 // `group:fga#member` represents all members of group FGA, not to be confused by `group:fga` which represents the group itself as a specific object.
 //
-// See: https://openfga.dev/docs/modeling/building-blocks/usersets#what-is-a-userset
+// See: https://fga.dev/docs/modeling/building-blocks/usersets#what-is-a-userset
 type UsersetUser struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Type          string                 `protobuf:"bytes,1,opt,name=type,proto3" json:"type,omitempty"`
@@ -255,7 +255,7 @@ type UsersetUser struct {
 
 func (x *UsersetUser) Reset() {
 	*x = UsersetUser{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[2]
+	mi := &file_fga_v1_fga_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -267,7 +267,7 @@ func (x *UsersetUser) String() string {
 func (*UsersetUser) ProtoMessage() {}
 
 func (x *UsersetUser) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[2]
+	mi := &file_fga_v1_fga_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -280,7 +280,7 @@ func (x *UsersetUser) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetUser.ProtoReflect.Descriptor instead.
 func (*UsersetUser) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{2}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *UsersetUser) GetType() string {
@@ -318,7 +318,7 @@ type RelationshipCondition struct {
 
 func (x *RelationshipCondition) Reset() {
 	*x = RelationshipCondition{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[3]
+	mi := &file_fga_v1_fga_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -330,7 +330,7 @@ func (x *RelationshipCondition) String() string {
 func (*RelationshipCondition) ProtoMessage() {}
 
 func (x *RelationshipCondition) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[3]
+	mi := &file_fga_v1_fga_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -343,7 +343,7 @@ func (x *RelationshipCondition) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RelationshipCondition.ProtoReflect.Descriptor instead.
 func (*RelationshipCondition) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{3}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *RelationshipCondition) GetName() string {
@@ -371,7 +371,7 @@ type TupleKeyWithoutCondition struct {
 
 func (x *TupleKeyWithoutCondition) Reset() {
 	*x = TupleKeyWithoutCondition{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[4]
+	mi := &file_fga_v1_fga_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -383,7 +383,7 @@ func (x *TupleKeyWithoutCondition) String() string {
 func (*TupleKeyWithoutCondition) ProtoMessage() {}
 
 func (x *TupleKeyWithoutCondition) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[4]
+	mi := &file_fga_v1_fga_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -396,7 +396,7 @@ func (x *TupleKeyWithoutCondition) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TupleKeyWithoutCondition.ProtoReflect.Descriptor instead.
 func (*TupleKeyWithoutCondition) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{4}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *TupleKeyWithoutCondition) GetUser() string {
@@ -426,7 +426,7 @@ func (x *TupleKeyWithoutCondition) GetObject() string {
 //
 // `employee:*` represents every object of type `employee`, including those not currently present in the system
 //
-// See https://openfga.dev/docs/concepts#what-is-type-bound-public-access
+// See https://fga.dev/docs/concepts#what-is-type-bound-public-access
 type TypedWildcard struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	Type          string                 `protobuf:"bytes,1,opt,name=type,proto3" json:"type,omitempty"`
@@ -436,7 +436,7 @@ type TypedWildcard struct {
 
 func (x *TypedWildcard) Reset() {
 	*x = TypedWildcard{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[5]
+	mi := &file_fga_v1_fga_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -448,7 +448,7 @@ func (x *TypedWildcard) String() string {
 func (*TypedWildcard) ProtoMessage() {}
 
 func (x *TypedWildcard) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[5]
+	mi := &file_fga_v1_fga_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -461,7 +461,7 @@ func (x *TypedWildcard) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TypedWildcard.ProtoReflect.Descriptor instead.
 func (*TypedWildcard) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{5}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *TypedWildcard) GetType() string {
@@ -483,7 +483,7 @@ type TupleKey struct {
 
 func (x *TupleKey) Reset() {
 	*x = TupleKey{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[6]
+	mi := &file_fga_v1_fga_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -495,7 +495,7 @@ func (x *TupleKey) String() string {
 func (*TupleKey) ProtoMessage() {}
 
 func (x *TupleKey) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[6]
+	mi := &file_fga_v1_fga_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -508,7 +508,7 @@ func (x *TupleKey) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TupleKey.ProtoReflect.Descriptor instead.
 func (*TupleKey) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{6}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *TupleKey) GetUser() string {
@@ -549,7 +549,7 @@ type Tuple struct {
 
 func (x *Tuple) Reset() {
 	*x = Tuple{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[7]
+	mi := &file_fga_v1_fga_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -561,7 +561,7 @@ func (x *Tuple) String() string {
 func (*Tuple) ProtoMessage() {}
 
 func (x *Tuple) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[7]
+	mi := &file_fga_v1_fga_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -574,7 +574,7 @@ func (x *Tuple) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Tuple.ProtoReflect.Descriptor instead.
 func (*Tuple) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{7}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *Tuple) GetKey() *TupleKey {
@@ -600,7 +600,7 @@ type TupleKeys struct {
 
 func (x *TupleKeys) Reset() {
 	*x = TupleKeys{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[8]
+	mi := &file_fga_v1_fga_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -612,7 +612,7 @@ func (x *TupleKeys) String() string {
 func (*TupleKeys) ProtoMessage() {}
 
 func (x *TupleKeys) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[8]
+	mi := &file_fga_v1_fga_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -625,7 +625,7 @@ func (x *TupleKeys) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TupleKeys.ProtoReflect.Descriptor instead.
 func (*TupleKeys) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{8}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *TupleKeys) GetTupleKeys() []*TupleKey {
@@ -644,7 +644,7 @@ type ContextualTupleKeys struct {
 
 func (x *ContextualTupleKeys) Reset() {
 	*x = ContextualTupleKeys{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[9]
+	mi := &file_fga_v1_fga_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -656,7 +656,7 @@ func (x *ContextualTupleKeys) String() string {
 func (*ContextualTupleKeys) ProtoMessage() {}
 
 func (x *ContextualTupleKeys) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[9]
+	mi := &file_fga_v1_fga_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -669,7 +669,7 @@ func (x *ContextualTupleKeys) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ContextualTupleKeys.ProtoReflect.Descriptor instead.
 func (*ContextualTupleKeys) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{9}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *ContextualTupleKeys) GetTupleKeys() []*TupleKey {
@@ -689,7 +689,7 @@ type UsersetTree struct {
 
 func (x *UsersetTree) Reset() {
 	*x = UsersetTree{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[10]
+	mi := &file_fga_v1_fga_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -701,7 +701,7 @@ func (x *UsersetTree) String() string {
 func (*UsersetTree) ProtoMessage() {}
 
 func (x *UsersetTree) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[10]
+	mi := &file_fga_v1_fga_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -714,7 +714,7 @@ func (x *UsersetTree) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetTree.ProtoReflect.Descriptor instead.
 func (*UsersetTree) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{10}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *UsersetTree) GetRoot() *UsersetTree_Node {
@@ -727,7 +727,7 @@ func (x *UsersetTree) GetRoot() *UsersetTree_Node {
 type TupleChange struct {
 	state         protoimpl.MessageState `protogen:"open.v1"`
 	TupleKey      *TupleKey              `protobuf:"bytes,1,opt,name=tuple_key,proto3" json:"tuple_key,omitempty"`
-	Operation     TupleOperation         `protobuf:"varint,2,opt,name=operation,proto3,enum=openfga.v1.TupleOperation" json:"operation,omitempty"`
+	Operation     TupleOperation         `protobuf:"varint,2,opt,name=operation,proto3,enum=fga.v1.TupleOperation" json:"operation,omitempty"`
 	Timestamp     *timestamppb.Timestamp `protobuf:"bytes,3,opt,name=timestamp,proto3" json:"timestamp,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -735,7 +735,7 @@ type TupleChange struct {
 
 func (x *TupleChange) Reset() {
 	*x = TupleChange{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[11]
+	mi := &file_fga_v1_fga_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -747,7 +747,7 @@ func (x *TupleChange) String() string {
 func (*TupleChange) ProtoMessage() {}
 
 func (x *TupleChange) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[11]
+	mi := &file_fga_v1_fga_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -760,7 +760,7 @@ func (x *TupleChange) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TupleChange.ProtoReflect.Descriptor instead.
 func (*TupleChange) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{11}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *TupleChange) GetTupleKey() *TupleKey {
@@ -797,7 +797,7 @@ type Store struct {
 
 func (x *Store) Reset() {
 	*x = Store{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[12]
+	mi := &file_fga_v1_fga_proto_msgTypes[12]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -809,7 +809,7 @@ func (x *Store) String() string {
 func (*Store) ProtoMessage() {}
 
 func (x *Store) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[12]
+	mi := &file_fga_v1_fga_proto_msgTypes[12]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -822,7 +822,7 @@ func (x *Store) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Store.ProtoReflect.Descriptor instead.
 func (*Store) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{12}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{12}
 }
 
 func (x *Store) GetId() string {
@@ -870,7 +870,7 @@ type UserTypeFilter struct {
 
 func (x *UserTypeFilter) Reset() {
 	*x = UserTypeFilter{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[13]
+	mi := &file_fga_v1_fga_proto_msgTypes[13]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -882,7 +882,7 @@ func (x *UserTypeFilter) String() string {
 func (*UserTypeFilter) ProtoMessage() {}
 
 func (x *UserTypeFilter) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[13]
+	mi := &file_fga_v1_fga_proto_msgTypes[13]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -895,7 +895,7 @@ func (x *UserTypeFilter) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UserTypeFilter.ProtoReflect.Descriptor instead.
 func (*UserTypeFilter) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{13}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *UserTypeFilter) GetType() string {
@@ -933,7 +933,7 @@ type UsersetTree_Leaf struct {
 
 func (x *UsersetTree_Leaf) Reset() {
 	*x = UsersetTree_Leaf{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[14]
+	mi := &file_fga_v1_fga_proto_msgTypes[14]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -945,7 +945,7 @@ func (x *UsersetTree_Leaf) String() string {
 func (*UsersetTree_Leaf) ProtoMessage() {}
 
 func (x *UsersetTree_Leaf) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[14]
+	mi := &file_fga_v1_fga_proto_msgTypes[14]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -958,7 +958,7 @@ func (x *UsersetTree_Leaf) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetTree_Leaf.ProtoReflect.Descriptor instead.
 func (*UsersetTree_Leaf) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{10, 0}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{10, 0}
 }
 
 func (x *UsersetTree_Leaf) GetValue() isUsersetTree_Leaf_Value {
@@ -1026,7 +1026,7 @@ type UsersetTree_Nodes struct {
 
 func (x *UsersetTree_Nodes) Reset() {
 	*x = UsersetTree_Nodes{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[15]
+	mi := &file_fga_v1_fga_proto_msgTypes[15]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1038,7 +1038,7 @@ func (x *UsersetTree_Nodes) String() string {
 func (*UsersetTree_Nodes) ProtoMessage() {}
 
 func (x *UsersetTree_Nodes) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[15]
+	mi := &file_fga_v1_fga_proto_msgTypes[15]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1051,7 +1051,7 @@ func (x *UsersetTree_Nodes) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetTree_Nodes.ProtoReflect.Descriptor instead.
 func (*UsersetTree_Nodes) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{10, 1}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{10, 1}
 }
 
 func (x *UsersetTree_Nodes) GetNodes() []*UsersetTree_Node {
@@ -1070,7 +1070,7 @@ type UsersetTree_Users struct {
 
 func (x *UsersetTree_Users) Reset() {
 	*x = UsersetTree_Users{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[16]
+	mi := &file_fga_v1_fga_proto_msgTypes[16]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1082,7 +1082,7 @@ func (x *UsersetTree_Users) String() string {
 func (*UsersetTree_Users) ProtoMessage() {}
 
 func (x *UsersetTree_Users) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[16]
+	mi := &file_fga_v1_fga_proto_msgTypes[16]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1095,7 +1095,7 @@ func (x *UsersetTree_Users) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetTree_Users.ProtoReflect.Descriptor instead.
 func (*UsersetTree_Users) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{10, 2}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{10, 2}
 }
 
 func (x *UsersetTree_Users) GetUsers() []string {
@@ -1114,7 +1114,7 @@ type UsersetTree_Computed struct {
 
 func (x *UsersetTree_Computed) Reset() {
 	*x = UsersetTree_Computed{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[17]
+	mi := &file_fga_v1_fga_proto_msgTypes[17]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1126,7 +1126,7 @@ func (x *UsersetTree_Computed) String() string {
 func (*UsersetTree_Computed) ProtoMessage() {}
 
 func (x *UsersetTree_Computed) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[17]
+	mi := &file_fga_v1_fga_proto_msgTypes[17]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1139,7 +1139,7 @@ func (x *UsersetTree_Computed) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetTree_Computed.ProtoReflect.Descriptor instead.
 func (*UsersetTree_Computed) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{10, 3}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{10, 3}
 }
 
 func (x *UsersetTree_Computed) GetUserset() string {
@@ -1159,7 +1159,7 @@ type UsersetTree_TupleToUserset struct {
 
 func (x *UsersetTree_TupleToUserset) Reset() {
 	*x = UsersetTree_TupleToUserset{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[18]
+	mi := &file_fga_v1_fga_proto_msgTypes[18]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1171,7 +1171,7 @@ func (x *UsersetTree_TupleToUserset) String() string {
 func (*UsersetTree_TupleToUserset) ProtoMessage() {}
 
 func (x *UsersetTree_TupleToUserset) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[18]
+	mi := &file_fga_v1_fga_proto_msgTypes[18]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1184,7 +1184,7 @@ func (x *UsersetTree_TupleToUserset) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetTree_TupleToUserset.ProtoReflect.Descriptor instead.
 func (*UsersetTree_TupleToUserset) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{10, 4}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{10, 4}
 }
 
 func (x *UsersetTree_TupleToUserset) GetTupleset() string {
@@ -1211,7 +1211,7 @@ type UsersetTree_Difference struct {
 
 func (x *UsersetTree_Difference) Reset() {
 	*x = UsersetTree_Difference{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[19]
+	mi := &file_fga_v1_fga_proto_msgTypes[19]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1223,7 +1223,7 @@ func (x *UsersetTree_Difference) String() string {
 func (*UsersetTree_Difference) ProtoMessage() {}
 
 func (x *UsersetTree_Difference) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[19]
+	mi := &file_fga_v1_fga_proto_msgTypes[19]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1236,7 +1236,7 @@ func (x *UsersetTree_Difference) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetTree_Difference.ProtoReflect.Descriptor instead.
 func (*UsersetTree_Difference) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{10, 5}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{10, 5}
 }
 
 func (x *UsersetTree_Difference) GetBase() *UsersetTree_Node {
@@ -1269,7 +1269,7 @@ type UsersetTree_Node struct {
 
 func (x *UsersetTree_Node) Reset() {
 	*x = UsersetTree_Node{}
-	mi := &file_openfga_v1_openfga_proto_msgTypes[20]
+	mi := &file_fga_v1_fga_proto_msgTypes[20]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1281,7 +1281,7 @@ func (x *UsersetTree_Node) String() string {
 func (*UsersetTree_Node) ProtoMessage() {}
 
 func (x *UsersetTree_Node) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_proto_msgTypes[20]
+	mi := &file_fga_v1_fga_proto_msgTypes[20]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1294,7 +1294,7 @@ func (x *UsersetTree_Node) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UsersetTree_Node.ProtoReflect.Descriptor instead.
 func (*UsersetTree_Node) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_proto_rawDescGZIP(), []int{10, 6}
+	return file_fga_v1_fga_proto_rawDescGZIP(), []int{10, 6}
 }
 
 func (x *UsersetTree_Node) GetName() string {
@@ -1375,20 +1375,20 @@ func (*UsersetTree_Node_Union) isUsersetTree_Node_Value() {}
 
 func (*UsersetTree_Node_Intersection) isUsersetTree_Node_Value() {}
 
-var File_openfga_v1_openfga_proto protoreflect.FileDescriptor
+var File_fga_v1_fga_proto protoreflect.FileDescriptor
 
-const file_openfga_v1_openfga_proto_rawDesc = "" +
+const file_fga_v1_fga_proto_rawDesc = "" +
 	"\n" +
-	"\x18openfga/v1/openfga.proto\x12\n" +
-	"openfga.v1\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1cgoogle/protobuf/struct.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x9e\x01\n" +
+	"\x18fga/v1/fga.proto\x12\n" +
+	"fga.v1\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1cgoogle/protobuf/struct.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x9e\x01\n" +
 	"\x06Object\x12A\n" +
 	"\x04type\x18\x01 \x01(\tB-\x92A\fJ\n" +
 	"\"document\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x12Q\n" +
 	"\x02id\x18\x02 \x01(\tBA\x92A(J&\"0bcdf6fa-a6aa-4730-a8eb-9cf172ff16d9\"\xe0A\x02\xfaB\x10r\x0e2\t[^#:\\s]+$\xd0\x01\x00R\x02id\"\xaa\x01\n" +
 	"\x04User\x12,\n" +
-	"\x06object\x18\x01 \x01(\v2\x12.openfga.v1.ObjectH\x00R\x06object\x123\n" +
-	"\auserset\x18\x02 \x01(\v2\x17.openfga.v1.UsersetUserH\x00R\auserset\x127\n" +
-	"\bwildcard\x18\x03 \x01(\v2\x19.openfga.v1.TypedWildcardH\x00R\bwildcardB\x06\n" +
+	"\x06object\x18\x01 \x01(\v2\x12.fga.v1.ObjectH\x00R\x06object\x123\n" +
+	"\auserset\x18\x02 \x01(\v2\x17.fga.v1.UsersetUserH\x00R\auserset\x127\n" +
+	"\bwildcard\x18\x03 \x01(\v2\x19.fga.v1.TypedWildcardH\x00R\bwildcardB\x06\n" +
 	"\x04user\"\xc7\x01\n" +
 	"\vUsersetUser\x12>\n" +
 	"\x04type\x18\x01 \x01(\tB*\x92A\tJ\a\"group\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x120\n" +
@@ -1409,50 +1409,50 @@ const file_openfga_v1_openfga_proto_rawDesc = "" +
 	"\x04user\x18\x01 \x01(\tB!\x92A\x10J\v\"user:anne\"x\x80\x04\xe0A\x02\xfaB\br\x06(\x80\x04\xd0\x01\x00R\x04user\x12H\n" +
 	"\brelation\x18\x02 \x01(\tB,\x92A\fJ\b\"reader\"x2\xe0A\x02\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\brelation\x12Q\n" +
 	"\x06object\x18\x03 \x01(\tB9\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\x12?\n" +
-	"\tcondition\x18\x04 \x01(\v2!.openfga.v1.RelationshipConditionR\tcondition\"{\n" +
+	"\tcondition\x18\x04 \x01(\v2!.fga.v1.RelationshipConditionR\tcondition\"{\n" +
 	"\x05Tuple\x123\n" +
-	"\x03key\x18\x01 \x01(\v2\x14.openfga.v1.TupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x03key\x12=\n" +
+	"\x03key\x18\x01 \x01(\v2\x14.fga.v1.TupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x03key\x12=\n" +
 	"\ttimestamp\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampB\x03\xe0A\x02R\ttimestamp\"T\n" +
 	"\tTupleKeys\x12G\n" +
 	"\n" +
-	"tuple_keys\x18\x01 \x03(\v2\x14.openfga.v1.TupleKeyB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
+	"tuple_keys\x18\x01 \x03(\v2\x14.fga.v1.TupleKeyB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
 	"tuple_keys\"^\n" +
 	"\x13ContextualTupleKeys\x12G\n" +
 	"\n" +
-	"tuple_keys\x18\x01 \x03(\v2\x14.openfga.v1.TupleKeyB\x11\x92A\x03\xa0\x01d\xe0A\x02\xfaB\x05\x92\x01\x02\x10dR\n" +
+	"tuple_keys\x18\x01 \x03(\v2\x14.fga.v1.TupleKeyB\x11\x92A\x03\xa0\x01d\xe0A\x02\xfaB\x05\x92\x01\x02\x10dR\n" +
 	"tuple_keys\"\xe9\a\n" +
 	"\vUsersetTree\x120\n" +
-	"\x04root\x18\x01 \x01(\v2\x1c.openfga.v1.UsersetTree.NodeR\x04root\x1a\xda\x01\n" +
+	"\x04root\x18\x01 \x01(\v2\x1c.fga.v1.UsersetTree.NodeR\x04root\x1a\xda\x01\n" +
 	"\x04Leaf\x125\n" +
-	"\x05users\x18\x01 \x01(\v2\x1d.openfga.v1.UsersetTree.UsersH\x00R\x05users\x12>\n" +
-	"\bcomputed\x18\x02 \x01(\v2 .openfga.v1.UsersetTree.ComputedH\x00R\bcomputed\x12R\n" +
-	"\x10tuple_to_userset\x18\x03 \x01(\v2&.openfga.v1.UsersetTree.TupleToUsersetH\x00R\x0etupleToUsersetB\a\n" +
+	"\x05users\x18\x01 \x01(\v2\x1d.fga.v1.UsersetTree.UsersH\x00R\x05users\x12>\n" +
+	"\bcomputed\x18\x02 \x01(\v2 .fga.v1.UsersetTree.ComputedH\x00R\bcomputed\x12R\n" +
+	"\x10tuple_to_userset\x18\x03 \x01(\v2&.fga.v1.UsersetTree.TupleToUsersetH\x00R\x0etupleToUsersetB\a\n" +
 	"\x05value\x1a@\n" +
 	"\x05Nodes\x127\n" +
-	"\x05nodes\x18\x01 \x03(\v2\x1c.openfga.v1.UsersetTree.NodeB\x03\xe0A\x02R\x05nodes\x1a\"\n" +
+	"\x05nodes\x18\x01 \x03(\v2\x1c.fga.v1.UsersetTree.NodeB\x03\xe0A\x02R\x05nodes\x1a\"\n" +
 	"\x05Users\x12\x19\n" +
 	"\x05users\x18\x01 \x03(\tB\x03\xe0A\x02R\x05users\x1a1\n" +
 	"\bComputed\x12%\n" +
 	"\auserset\x18\x01 \x01(\tB\v\xe0A\x02\xfaB\x05r\x03\xd0\x01\x00R\auserset\x1a|\n" +
 	"\x0eTupleToUserset\x12'\n" +
 	"\btupleset\x18\x01 \x01(\tB\v\xe0A\x02\xfaB\x05r\x03\xd0\x01\x00R\btupleset\x12A\n" +
-	"\bcomputed\x18\x02 \x03(\v2 .openfga.v1.UsersetTree.ComputedB\x03\xe0A\x02R\bcomputed\x1a\x92\x01\n" +
+	"\bcomputed\x18\x02 \x03(\v2 .fga.v1.UsersetTree.ComputedB\x03\xe0A\x02R\bcomputed\x1a\x92\x01\n" +
 	"\n" +
 	"Difference\x12=\n" +
-	"\x04base\x18\x01 \x01(\v2\x1c.openfga.v1.UsersetTree.NodeB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x04base\x12E\n" +
-	"\bsubtract\x18\x02 \x01(\v2\x1c.openfga.v1.UsersetTree.NodeB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\bsubtract\x1a\x9e\x02\n" +
+	"\x04base\x18\x01 \x01(\v2\x1c.fga.v1.UsersetTree.NodeB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x04base\x12E\n" +
+	"\bsubtract\x18\x02 \x01(\v2\x1c.fga.v1.UsersetTree.NodeB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\bsubtract\x1a\x9e\x02\n" +
 	"\x04Node\x12\x17\n" +
 	"\x04name\x18\x01 \x01(\tB\x03\xe0A\x02R\x04name\x122\n" +
-	"\x04leaf\x18\x02 \x01(\v2\x1c.openfga.v1.UsersetTree.LeafH\x00R\x04leaf\x12D\n" +
+	"\x04leaf\x18\x02 \x01(\v2\x1c.fga.v1.UsersetTree.LeafH\x00R\x04leaf\x12D\n" +
 	"\n" +
-	"difference\x18\x05 \x01(\v2\".openfga.v1.UsersetTree.DifferenceH\x00R\n" +
+	"difference\x18\x05 \x01(\v2\".fga.v1.UsersetTree.DifferenceH\x00R\n" +
 	"difference\x125\n" +
-	"\x05union\x18\x06 \x01(\v2\x1d.openfga.v1.UsersetTree.NodesH\x00R\x05union\x12C\n" +
-	"\fintersection\x18\a \x01(\v2\x1d.openfga.v1.UsersetTree.NodesH\x00R\fintersectionB\a\n" +
+	"\x05union\x18\x06 \x01(\v2\x1d.fga.v1.UsersetTree.NodesH\x00R\x05union\x12C\n" +
+	"\fintersection\x18\a \x01(\v2\x1d.fga.v1.UsersetTree.NodesH\x00R\fintersectionB\a\n" +
 	"\x05value\"\xd4\x01\n" +
 	"\vTupleChange\x12?\n" +
-	"\ttuple_key\x18\x01 \x01(\v2\x14.openfga.v1.TupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12E\n" +
-	"\toperation\x18\x02 \x01(\x0e2\x1a.openfga.v1.TupleOperationB\v\xe0A\x02\xfaB\x05\x82\x01\x02\x10\x01R\toperation\x12=\n" +
+	"\ttuple_key\x18\x01 \x01(\v2\x14.fga.v1.TupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12E\n" +
+	"\toperation\x18\x02 \x01(\x0e2\x1a.fga.v1.TupleOperationB\v\xe0A\x02\xfaB\x05\x82\x01\x02\x10\x01R\toperation\x12=\n" +
 	"\ttimestamp\x18\x03 \x01(\v2\x1a.google.protobuf.TimestampB\x03\xe0A\x02R\ttimestamp\"\x83\x02\n" +
 	"\x05Store\x12\x1b\n" +
 	"\x02id\x18\x01 \x01(\tB\v\xe0A\x02\xfaB\x05r\x03\xd0\x01\x00R\x02id\x12\x1f\n" +
@@ -1473,78 +1473,78 @@ const file_openfga_v1_openfga_proto_rawDesc = "" +
 	"\x0eTupleOperation\x12\x19\n" +
 	"\x15TUPLE_OPERATION_WRITE\x10\x00\x12\x1a\n" +
 	"\x16TUPLE_OPERATION_DELETE\x10\x01B\x9a\x01\n" +
-	"\x0ecom.openfga.v1B\fOpenfgaProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.fga.v1B\fOpenfgaProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 
 var (
-	file_openfga_v1_openfga_proto_rawDescOnce sync.Once
-	file_openfga_v1_openfga_proto_rawDescData []byte
+	file_fga_v1_fga_proto_rawDescOnce sync.Once
+	file_fga_v1_fga_proto_rawDescData []byte
 )
 
-func file_openfga_v1_openfga_proto_rawDescGZIP() []byte {
-	file_openfga_v1_openfga_proto_rawDescOnce.Do(func() {
-		file_openfga_v1_openfga_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_openfga_v1_openfga_proto_rawDesc), len(file_openfga_v1_openfga_proto_rawDesc)))
+func file_fga_v1_fga_proto_rawDescGZIP() []byte {
+	file_fga_v1_fga_proto_rawDescOnce.Do(func() {
+		file_fga_v1_fga_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_fga_v1_fga_proto_rawDesc), len(file_fga_v1_fga_proto_rawDesc)))
 	})
-	return file_openfga_v1_openfga_proto_rawDescData
+	return file_fga_v1_fga_proto_rawDescData
 }
 
-var file_openfga_v1_openfga_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_openfga_v1_openfga_proto_msgTypes = make([]protoimpl.MessageInfo, 21)
-var file_openfga_v1_openfga_proto_goTypes = []any{
-	(TupleOperation)(0),                // 0: openfga.v1.TupleOperation
-	(*Object)(nil),                     // 1: openfga.v1.Object
-	(*User)(nil),                       // 2: openfga.v1.User
-	(*UsersetUser)(nil),                // 3: openfga.v1.UsersetUser
-	(*RelationshipCondition)(nil),      // 4: openfga.v1.RelationshipCondition
-	(*TupleKeyWithoutCondition)(nil),   // 5: openfga.v1.TupleKeyWithoutCondition
-	(*TypedWildcard)(nil),              // 6: openfga.v1.TypedWildcard
-	(*TupleKey)(nil),                   // 7: openfga.v1.TupleKey
-	(*Tuple)(nil),                      // 8: openfga.v1.Tuple
-	(*TupleKeys)(nil),                  // 9: openfga.v1.TupleKeys
-	(*ContextualTupleKeys)(nil),        // 10: openfga.v1.ContextualTupleKeys
-	(*UsersetTree)(nil),                // 11: openfga.v1.UsersetTree
-	(*TupleChange)(nil),                // 12: openfga.v1.TupleChange
-	(*Store)(nil),                      // 13: openfga.v1.Store
-	(*UserTypeFilter)(nil),             // 14: openfga.v1.UserTypeFilter
-	(*UsersetTree_Leaf)(nil),           // 15: openfga.v1.UsersetTree.Leaf
-	(*UsersetTree_Nodes)(nil),          // 16: openfga.v1.UsersetTree.Nodes
-	(*UsersetTree_Users)(nil),          // 17: openfga.v1.UsersetTree.Users
-	(*UsersetTree_Computed)(nil),       // 18: openfga.v1.UsersetTree.Computed
-	(*UsersetTree_TupleToUserset)(nil), // 19: openfga.v1.UsersetTree.TupleToUserset
-	(*UsersetTree_Difference)(nil),     // 20: openfga.v1.UsersetTree.Difference
-	(*UsersetTree_Node)(nil),           // 21: openfga.v1.UsersetTree.Node
+var file_fga_v1_fga_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
+var file_fga_v1_fga_proto_msgTypes = make([]protoimpl.MessageInfo, 21)
+var file_fga_v1_fga_proto_goTypes = []any{
+	(TupleOperation)(0),                // 0: fga.v1.TupleOperation
+	(*Object)(nil),                     // 1: fga.v1.Object
+	(*User)(nil),                       // 2: fga.v1.User
+	(*UsersetUser)(nil),                // 3: fga.v1.UsersetUser
+	(*RelationshipCondition)(nil),      // 4: fga.v1.RelationshipCondition
+	(*TupleKeyWithoutCondition)(nil),   // 5: fga.v1.TupleKeyWithoutCondition
+	(*TypedWildcard)(nil),              // 6: fga.v1.TypedWildcard
+	(*TupleKey)(nil),                   // 7: fga.v1.TupleKey
+	(*Tuple)(nil),                      // 8: fga.v1.Tuple
+	(*TupleKeys)(nil),                  // 9: fga.v1.TupleKeys
+	(*ContextualTupleKeys)(nil),        // 10: fga.v1.ContextualTupleKeys
+	(*UsersetTree)(nil),                // 11: fga.v1.UsersetTree
+	(*TupleChange)(nil),                // 12: fga.v1.TupleChange
+	(*Store)(nil),                      // 13: fga.v1.Store
+	(*UserTypeFilter)(nil),             // 14: fga.v1.UserTypeFilter
+	(*UsersetTree_Leaf)(nil),           // 15: fga.v1.UsersetTree.Leaf
+	(*UsersetTree_Nodes)(nil),          // 16: fga.v1.UsersetTree.Nodes
+	(*UsersetTree_Users)(nil),          // 17: fga.v1.UsersetTree.Users
+	(*UsersetTree_Computed)(nil),       // 18: fga.v1.UsersetTree.Computed
+	(*UsersetTree_TupleToUserset)(nil), // 19: fga.v1.UsersetTree.TupleToUserset
+	(*UsersetTree_Difference)(nil),     // 20: fga.v1.UsersetTree.Difference
+	(*UsersetTree_Node)(nil),           // 21: fga.v1.UsersetTree.Node
 	(*structpb.Struct)(nil),            // 22: google.protobuf.Struct
 	(*timestamppb.Timestamp)(nil),      // 23: google.protobuf.Timestamp
 }
-var file_openfga_v1_openfga_proto_depIdxs = []int32{
-	1,  // 0: openfga.v1.User.object:type_name -> openfga.v1.Object
-	3,  // 1: openfga.v1.User.userset:type_name -> openfga.v1.UsersetUser
-	6,  // 2: openfga.v1.User.wildcard:type_name -> openfga.v1.TypedWildcard
-	22, // 3: openfga.v1.RelationshipCondition.context:type_name -> google.protobuf.Struct
-	4,  // 4: openfga.v1.TupleKey.condition:type_name -> openfga.v1.RelationshipCondition
-	7,  // 5: openfga.v1.Tuple.key:type_name -> openfga.v1.TupleKey
-	23, // 6: openfga.v1.Tuple.timestamp:type_name -> google.protobuf.Timestamp
-	7,  // 7: openfga.v1.TupleKeys.tuple_keys:type_name -> openfga.v1.TupleKey
-	7,  // 8: openfga.v1.ContextualTupleKeys.tuple_keys:type_name -> openfga.v1.TupleKey
-	21, // 9: openfga.v1.UsersetTree.root:type_name -> openfga.v1.UsersetTree.Node
-	7,  // 10: openfga.v1.TupleChange.tuple_key:type_name -> openfga.v1.TupleKey
-	0,  // 11: openfga.v1.TupleChange.operation:type_name -> openfga.v1.TupleOperation
-	23, // 12: openfga.v1.TupleChange.timestamp:type_name -> google.protobuf.Timestamp
-	23, // 13: openfga.v1.Store.created_at:type_name -> google.protobuf.Timestamp
-	23, // 14: openfga.v1.Store.updated_at:type_name -> google.protobuf.Timestamp
-	23, // 15: openfga.v1.Store.deleted_at:type_name -> google.protobuf.Timestamp
-	17, // 16: openfga.v1.UsersetTree.Leaf.users:type_name -> openfga.v1.UsersetTree.Users
-	18, // 17: openfga.v1.UsersetTree.Leaf.computed:type_name -> openfga.v1.UsersetTree.Computed
-	19, // 18: openfga.v1.UsersetTree.Leaf.tuple_to_userset:type_name -> openfga.v1.UsersetTree.TupleToUserset
-	21, // 19: openfga.v1.UsersetTree.Nodes.nodes:type_name -> openfga.v1.UsersetTree.Node
-	18, // 20: openfga.v1.UsersetTree.TupleToUserset.computed:type_name -> openfga.v1.UsersetTree.Computed
-	21, // 21: openfga.v1.UsersetTree.Difference.base:type_name -> openfga.v1.UsersetTree.Node
-	21, // 22: openfga.v1.UsersetTree.Difference.subtract:type_name -> openfga.v1.UsersetTree.Node
-	15, // 23: openfga.v1.UsersetTree.Node.leaf:type_name -> openfga.v1.UsersetTree.Leaf
-	20, // 24: openfga.v1.UsersetTree.Node.difference:type_name -> openfga.v1.UsersetTree.Difference
-	16, // 25: openfga.v1.UsersetTree.Node.union:type_name -> openfga.v1.UsersetTree.Nodes
-	16, // 26: openfga.v1.UsersetTree.Node.intersection:type_name -> openfga.v1.UsersetTree.Nodes
+var file_fga_v1_fga_proto_depIdxs = []int32{
+	1,  // 0: fga.v1.User.object:type_name -> fga.v1.Object
+	3,  // 1: fga.v1.User.userset:type_name -> fga.v1.UsersetUser
+	6,  // 2: fga.v1.User.wildcard:type_name -> fga.v1.TypedWildcard
+	22, // 3: fga.v1.RelationshipCondition.context:type_name -> google.protobuf.Struct
+	4,  // 4: fga.v1.TupleKey.condition:type_name -> fga.v1.RelationshipCondition
+	7,  // 5: fga.v1.Tuple.key:type_name -> fga.v1.TupleKey
+	23, // 6: fga.v1.Tuple.timestamp:type_name -> google.protobuf.Timestamp
+	7,  // 7: fga.v1.TupleKeys.tuple_keys:type_name -> fga.v1.TupleKey
+	7,  // 8: fga.v1.ContextualTupleKeys.tuple_keys:type_name -> fga.v1.TupleKey
+	21, // 9: fga.v1.UsersetTree.root:type_name -> fga.v1.UsersetTree.Node
+	7,  // 10: fga.v1.TupleChange.tuple_key:type_name -> fga.v1.TupleKey
+	0,  // 11: fga.v1.TupleChange.operation:type_name -> fga.v1.TupleOperation
+	23, // 12: fga.v1.TupleChange.timestamp:type_name -> google.protobuf.Timestamp
+	23, // 13: fga.v1.Store.created_at:type_name -> google.protobuf.Timestamp
+	23, // 14: fga.v1.Store.updated_at:type_name -> google.protobuf.Timestamp
+	23, // 15: fga.v1.Store.deleted_at:type_name -> google.protobuf.Timestamp
+	17, // 16: fga.v1.UsersetTree.Leaf.users:type_name -> fga.v1.UsersetTree.Users
+	18, // 17: fga.v1.UsersetTree.Leaf.computed:type_name -> fga.v1.UsersetTree.Computed
+	19, // 18: fga.v1.UsersetTree.Leaf.tuple_to_userset:type_name -> fga.v1.UsersetTree.TupleToUserset
+	21, // 19: fga.v1.UsersetTree.Nodes.nodes:type_name -> fga.v1.UsersetTree.Node
+	18, // 20: fga.v1.UsersetTree.TupleToUserset.computed:type_name -> fga.v1.UsersetTree.Computed
+	21, // 21: fga.v1.UsersetTree.Difference.base:type_name -> fga.v1.UsersetTree.Node
+	21, // 22: fga.v1.UsersetTree.Difference.subtract:type_name -> fga.v1.UsersetTree.Node
+	15, // 23: fga.v1.UsersetTree.Node.leaf:type_name -> fga.v1.UsersetTree.Leaf
+	20, // 24: fga.v1.UsersetTree.Node.difference:type_name -> fga.v1.UsersetTree.Difference
+	16, // 25: fga.v1.UsersetTree.Node.union:type_name -> fga.v1.UsersetTree.Nodes
+	16, // 26: fga.v1.UsersetTree.Node.intersection:type_name -> fga.v1.UsersetTree.Nodes
 	27, // [27:27] is the sub-list for method output_type
 	27, // [27:27] is the sub-list for method input_type
 	27, // [27:27] is the sub-list for extension type_name
@@ -1552,22 +1552,22 @@ var file_openfga_v1_openfga_proto_depIdxs = []int32{
 	0,  // [0:27] is the sub-list for field type_name
 }
 
-func init() { file_openfga_v1_openfga_proto_init() }
-func file_openfga_v1_openfga_proto_init() {
-	if File_openfga_v1_openfga_proto != nil {
+func init() { file_fga_v1_fga_proto_init() }
+func file_fga_v1_fga_proto_init() {
+	if File_fga_v1_fga_proto != nil {
 		return
 	}
-	file_openfga_v1_openfga_proto_msgTypes[1].OneofWrappers = []any{
+	file_fga_v1_fga_proto_msgTypes[1].OneofWrappers = []any{
 		(*User_Object)(nil),
 		(*User_Userset)(nil),
 		(*User_Wildcard)(nil),
 	}
-	file_openfga_v1_openfga_proto_msgTypes[14].OneofWrappers = []any{
+	file_fga_v1_fga_proto_msgTypes[14].OneofWrappers = []any{
 		(*UsersetTree_Leaf_Users)(nil),
 		(*UsersetTree_Leaf_Computed)(nil),
 		(*UsersetTree_Leaf_TupleToUserset)(nil),
 	}
-	file_openfga_v1_openfga_proto_msgTypes[20].OneofWrappers = []any{
+	file_fga_v1_fga_proto_msgTypes[20].OneofWrappers = []any{
 		(*UsersetTree_Node_Leaf)(nil),
 		(*UsersetTree_Node_Difference)(nil),
 		(*UsersetTree_Node_Union)(nil),
@@ -1577,18 +1577,18 @@ func file_openfga_v1_openfga_proto_init() {
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_openfga_v1_openfga_proto_rawDesc), len(file_openfga_v1_openfga_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_fga_v1_fga_proto_rawDesc), len(file_fga_v1_fga_proto_rawDesc)),
 			NumEnums:      1,
 			NumMessages:   21,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_openfga_v1_openfga_proto_goTypes,
-		DependencyIndexes: file_openfga_v1_openfga_proto_depIdxs,
-		EnumInfos:         file_openfga_v1_openfga_proto_enumTypes,
-		MessageInfos:      file_openfga_v1_openfga_proto_msgTypes,
+		GoTypes:           file_fga_v1_fga_proto_goTypes,
+		DependencyIndexes: file_fga_v1_fga_proto_depIdxs,
+		EnumInfos:         file_fga_v1_fga_proto_enumTypes,
+		MessageInfos:      file_fga_v1_fga_proto_msgTypes,
 	}.Build()
-	File_openfga_v1_openfga_proto = out.File
-	file_openfga_v1_openfga_proto_goTypes = nil
-	file_openfga_v1_openfga_proto_depIdxs = nil
+	File_fga_v1_fga_proto = out.File
+	file_fga_v1_fga_proto_goTypes = nil
+	file_fga_v1_fga_proto_depIdxs = nil
 }

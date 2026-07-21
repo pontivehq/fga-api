@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.11
 // 	protoc        (unknown)
-// source: openfga/v1/openfga_service.proto
+// source: fga/v1/fga_service.proto
 
 package fgav1
 
@@ -41,14 +41,14 @@ type ListObjectsRequest struct {
 	// in the query evaluation.
 	Context *structpb.Struct `protobuf:"bytes,7,opt,name=context,proto3" json:"context,omitempty"`
 	// Controls the consistency preference for this request. Default value is UNSPECIFIED, which will have the same behavior as MINIMIZE_LATENCY.
-	Consistency   ConsistencyPreference `protobuf:"varint,8,opt,name=consistency,proto3,enum=openfga.v1.ConsistencyPreference" json:"consistency,omitempty"`
+	Consistency   ConsistencyPreference `protobuf:"varint,8,opt,name=consistency,proto3,enum=fga.v1.ConsistencyPreference" json:"consistency,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
 
 func (x *ListObjectsRequest) Reset() {
 	*x = ListObjectsRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[0]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -60,7 +60,7 @@ func (x *ListObjectsRequest) String() string {
 func (*ListObjectsRequest) ProtoMessage() {}
 
 func (x *ListObjectsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[0]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -73,7 +73,7 @@ func (x *ListObjectsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListObjectsRequest.ProtoReflect.Descriptor instead.
 func (*ListObjectsRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{0}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *ListObjectsRequest) GetStoreId() string {
@@ -141,7 +141,7 @@ type ListObjectsResponse struct {
 
 func (x *ListObjectsResponse) Reset() {
 	*x = ListObjectsResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[1]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -153,7 +153,7 @@ func (x *ListObjectsResponse) String() string {
 func (*ListObjectsResponse) ProtoMessage() {}
 
 func (x *ListObjectsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[1]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -166,7 +166,7 @@ func (x *ListObjectsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListObjectsResponse.ProtoReflect.Descriptor instead.
 func (*ListObjectsResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{1}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *ListObjectsResponse) GetObjects() []string {
@@ -188,14 +188,14 @@ type ListUsersRequest struct {
 	// in the query evaluation.
 	Context *structpb.Struct `protobuf:"bytes,7,opt,name=context,proto3" json:"context,omitempty"`
 	// Controls the consistency preference for this request. Default value is UNSPECIFIED, which will have the same behavior as MINIMIZE_LATENCY.
-	Consistency   ConsistencyPreference `protobuf:"varint,8,opt,name=consistency,proto3,enum=openfga.v1.ConsistencyPreference" json:"consistency,omitempty"`
+	Consistency   ConsistencyPreference `protobuf:"varint,8,opt,name=consistency,proto3,enum=fga.v1.ConsistencyPreference" json:"consistency,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
 
 func (x *ListUsersRequest) Reset() {
 	*x = ListUsersRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[2]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -207,7 +207,7 @@ func (x *ListUsersRequest) String() string {
 func (*ListUsersRequest) ProtoMessage() {}
 
 func (x *ListUsersRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[2]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -220,7 +220,7 @@ func (x *ListUsersRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListUsersRequest.ProtoReflect.Descriptor instead.
 func (*ListUsersRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{2}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *ListUsersRequest) GetStoreId() string {
@@ -288,7 +288,7 @@ type ListUsersResponse struct {
 
 func (x *ListUsersResponse) Reset() {
 	*x = ListUsersResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[3]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -300,7 +300,7 @@ func (x *ListUsersResponse) String() string {
 func (*ListUsersResponse) ProtoMessage() {}
 
 func (x *ListUsersResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[3]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -313,7 +313,7 @@ func (x *ListUsersResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListUsersResponse.ProtoReflect.Descriptor instead.
 func (*ListUsersResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{3}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *ListUsersResponse) GetUsers() []*User {
@@ -335,14 +335,14 @@ type StreamedListObjectsRequest struct {
 	// in the query evaluation.
 	Context *structpb.Struct `protobuf:"bytes,7,opt,name=context,proto3" json:"context,omitempty"`
 	// Controls the consistency preference for this request. Default value is UNSPECIFIED, which will have the same behavior as MINIMIZE_LATENCY.
-	Consistency   ConsistencyPreference `protobuf:"varint,8,opt,name=consistency,proto3,enum=openfga.v1.ConsistencyPreference" json:"consistency,omitempty"`
+	Consistency   ConsistencyPreference `protobuf:"varint,8,opt,name=consistency,proto3,enum=fga.v1.ConsistencyPreference" json:"consistency,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
 
 func (x *StreamedListObjectsRequest) Reset() {
 	*x = StreamedListObjectsRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[4]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -354,7 +354,7 @@ func (x *StreamedListObjectsRequest) String() string {
 func (*StreamedListObjectsRequest) ProtoMessage() {}
 
 func (x *StreamedListObjectsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[4]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -367,7 +367,7 @@ func (x *StreamedListObjectsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use StreamedListObjectsRequest.ProtoReflect.Descriptor instead.
 func (*StreamedListObjectsRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{4}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *StreamedListObjectsRequest) GetStoreId() string {
@@ -436,7 +436,7 @@ type StreamedListObjectsResponse struct {
 
 func (x *StreamedListObjectsResponse) Reset() {
 	*x = StreamedListObjectsResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[5]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -448,7 +448,7 @@ func (x *StreamedListObjectsResponse) String() string {
 func (*StreamedListObjectsResponse) ProtoMessage() {}
 
 func (x *StreamedListObjectsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[5]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -461,7 +461,7 @@ func (x *StreamedListObjectsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use StreamedListObjectsResponse.ProtoReflect.Descriptor instead.
 func (*StreamedListObjectsResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{5}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *StreamedListObjectsResponse) GetObject() string {
@@ -478,14 +478,14 @@ type ReadRequest struct {
 	PageSize          *wrapperspb.Int32Value `protobuf:"bytes,3,opt,name=page_size,proto3" json:"page_size,omitempty"`
 	ContinuationToken string                 `protobuf:"bytes,4,opt,name=continuation_token,proto3" json:"continuation_token,omitempty"`
 	// Controls the consistency preference for this request. Default value is UNSPECIFIED, which will have the same behavior as MINIMIZE_LATENCY.
-	Consistency   ConsistencyPreference `protobuf:"varint,5,opt,name=consistency,proto3,enum=openfga.v1.ConsistencyPreference" json:"consistency,omitempty"`
+	Consistency   ConsistencyPreference `protobuf:"varint,5,opt,name=consistency,proto3,enum=fga.v1.ConsistencyPreference" json:"consistency,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
 
 func (x *ReadRequest) Reset() {
 	*x = ReadRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[6]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -497,7 +497,7 @@ func (x *ReadRequest) String() string {
 func (*ReadRequest) ProtoMessage() {}
 
 func (x *ReadRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[6]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -510,7 +510,7 @@ func (x *ReadRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadRequest.ProtoReflect.Descriptor instead.
 func (*ReadRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{6}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *ReadRequest) GetStoreId() string {
@@ -559,7 +559,7 @@ type ReadRequestTupleKey struct {
 
 func (x *ReadRequestTupleKey) Reset() {
 	*x = ReadRequestTupleKey{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[7]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -571,7 +571,7 @@ func (x *ReadRequestTupleKey) String() string {
 func (*ReadRequestTupleKey) ProtoMessage() {}
 
 func (x *ReadRequestTupleKey) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[7]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -584,7 +584,7 @@ func (x *ReadRequestTupleKey) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadRequestTupleKey.ProtoReflect.Descriptor instead.
 func (*ReadRequestTupleKey) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{7}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *ReadRequestTupleKey) GetUser() string {
@@ -618,7 +618,7 @@ type ReadResponse struct {
 
 func (x *ReadResponse) Reset() {
 	*x = ReadResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[8]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -630,7 +630,7 @@ func (x *ReadResponse) String() string {
 func (*ReadResponse) ProtoMessage() {}
 
 func (x *ReadResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[8]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -643,7 +643,7 @@ func (x *ReadResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadResponse.ProtoReflect.Descriptor instead.
 func (*ReadResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{8}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{8}
 }
 
 func (x *ReadResponse) GetTuples() []*Tuple {
@@ -670,7 +670,7 @@ type WriteRequestWrites struct {
 
 func (x *WriteRequestWrites) Reset() {
 	*x = WriteRequestWrites{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[9]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -682,7 +682,7 @@ func (x *WriteRequestWrites) String() string {
 func (*WriteRequestWrites) ProtoMessage() {}
 
 func (x *WriteRequestWrites) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[9]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -695,7 +695,7 @@ func (x *WriteRequestWrites) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WriteRequestWrites.ProtoReflect.Descriptor instead.
 func (*WriteRequestWrites) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{9}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *WriteRequestWrites) GetTupleKeys() []*TupleKey {
@@ -722,7 +722,7 @@ type WriteRequestDeletes struct {
 
 func (x *WriteRequestDeletes) Reset() {
 	*x = WriteRequestDeletes{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[10]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -734,7 +734,7 @@ func (x *WriteRequestDeletes) String() string {
 func (*WriteRequestDeletes) ProtoMessage() {}
 
 func (x *WriteRequestDeletes) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[10]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -747,7 +747,7 @@ func (x *WriteRequestDeletes) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WriteRequestDeletes.ProtoReflect.Descriptor instead.
 func (*WriteRequestDeletes) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{10}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *WriteRequestDeletes) GetTupleKeys() []*TupleKeyWithoutCondition {
@@ -776,7 +776,7 @@ type WriteRequest struct {
 
 func (x *WriteRequest) Reset() {
 	*x = WriteRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[11]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -788,7 +788,7 @@ func (x *WriteRequest) String() string {
 func (*WriteRequest) ProtoMessage() {}
 
 func (x *WriteRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[11]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -801,7 +801,7 @@ func (x *WriteRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WriteRequest.ProtoReflect.Descriptor instead.
 func (*WriteRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{11}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *WriteRequest) GetStoreId() string {
@@ -840,7 +840,7 @@ type WriteResponse struct {
 
 func (x *WriteResponse) Reset() {
 	*x = WriteResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[12]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[12]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -852,7 +852,7 @@ func (x *WriteResponse) String() string {
 func (*WriteResponse) ProtoMessage() {}
 
 func (x *WriteResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[12]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[12]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -865,7 +865,7 @@ func (x *WriteResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WriteResponse.ProtoReflect.Descriptor instead.
 func (*WriteResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{12}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{12}
 }
 
 type CheckRequest struct {
@@ -880,14 +880,14 @@ type CheckRequest struct {
 	// in the query evaluation.
 	Context *structpb.Struct `protobuf:"bytes,6,opt,name=context,proto3" json:"context,omitempty"`
 	// Controls the consistency preference for this request. Default value is UNSPECIFIED, which will have the same behavior as MINIMIZE_LATENCY.
-	Consistency   ConsistencyPreference `protobuf:"varint,7,opt,name=consistency,proto3,enum=openfga.v1.ConsistencyPreference" json:"consistency,omitempty"`
+	Consistency   ConsistencyPreference `protobuf:"varint,7,opt,name=consistency,proto3,enum=fga.v1.ConsistencyPreference" json:"consistency,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
 
 func (x *CheckRequest) Reset() {
 	*x = CheckRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[13]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[13]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -899,7 +899,7 @@ func (x *CheckRequest) String() string {
 func (*CheckRequest) ProtoMessage() {}
 
 func (x *CheckRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[13]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[13]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -912,7 +912,7 @@ func (x *CheckRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckRequest.ProtoReflect.Descriptor instead.
 func (*CheckRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{13}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *CheckRequest) GetStoreId() string {
@@ -975,7 +975,7 @@ type CheckRequestTupleKey struct {
 
 func (x *CheckRequestTupleKey) Reset() {
 	*x = CheckRequestTupleKey{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[14]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[14]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -987,7 +987,7 @@ func (x *CheckRequestTupleKey) String() string {
 func (*CheckRequestTupleKey) ProtoMessage() {}
 
 func (x *CheckRequestTupleKey) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[14]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[14]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1000,7 +1000,7 @@ func (x *CheckRequestTupleKey) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckRequestTupleKey.ProtoReflect.Descriptor instead.
 func (*CheckRequestTupleKey) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{14}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{14}
 }
 
 func (x *CheckRequestTupleKey) GetUser() string {
@@ -1035,7 +1035,7 @@ type CheckResponse struct {
 
 func (x *CheckResponse) Reset() {
 	*x = CheckResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[15]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[15]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1047,7 +1047,7 @@ func (x *CheckResponse) String() string {
 func (*CheckResponse) ProtoMessage() {}
 
 func (x *CheckResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[15]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[15]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1060,7 +1060,7 @@ func (x *CheckResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckResponse.ProtoReflect.Descriptor instead.
 func (*CheckResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{15}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{15}
 }
 
 func (x *CheckResponse) GetAllowed() bool {
@@ -1082,14 +1082,14 @@ type BatchCheckRequest struct {
 	StoreId              string                 `protobuf:"bytes,1,opt,name=store_id,proto3" json:"store_id,omitempty"`
 	Checks               []*BatchCheckItem      `protobuf:"bytes,2,rep,name=checks,proto3" json:"checks,omitempty"`
 	AuthorizationModelId string                 `protobuf:"bytes,3,opt,name=authorization_model_id,proto3" json:"authorization_model_id,omitempty"`
-	Consistency          ConsistencyPreference  `protobuf:"varint,4,opt,name=consistency,proto3,enum=openfga.v1.ConsistencyPreference" json:"consistency,omitempty"`
+	Consistency          ConsistencyPreference  `protobuf:"varint,4,opt,name=consistency,proto3,enum=fga.v1.ConsistencyPreference" json:"consistency,omitempty"`
 	unknownFields        protoimpl.UnknownFields
 	sizeCache            protoimpl.SizeCache
 }
 
 func (x *BatchCheckRequest) Reset() {
 	*x = BatchCheckRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[16]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[16]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1101,7 +1101,7 @@ func (x *BatchCheckRequest) String() string {
 func (*BatchCheckRequest) ProtoMessage() {}
 
 func (x *BatchCheckRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[16]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[16]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1114,7 +1114,7 @@ func (x *BatchCheckRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use BatchCheckRequest.ProtoReflect.Descriptor instead.
 func (*BatchCheckRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{16}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{16}
 }
 
 func (x *BatchCheckRequest) GetStoreId() string {
@@ -1157,7 +1157,7 @@ type BatchCheckItem struct {
 
 func (x *BatchCheckItem) Reset() {
 	*x = BatchCheckItem{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[17]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[17]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1169,7 +1169,7 @@ func (x *BatchCheckItem) String() string {
 func (*BatchCheckItem) ProtoMessage() {}
 
 func (x *BatchCheckItem) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[17]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[17]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1182,7 +1182,7 @@ func (x *BatchCheckItem) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use BatchCheckItem.ProtoReflect.Descriptor instead.
 func (*BatchCheckItem) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{17}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{17}
 }
 
 func (x *BatchCheckItem) GetTupleKey() *CheckRequestTupleKey {
@@ -1222,7 +1222,7 @@ type BatchCheckResponse struct {
 
 func (x *BatchCheckResponse) Reset() {
 	*x = BatchCheckResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[18]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[18]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1234,7 +1234,7 @@ func (x *BatchCheckResponse) String() string {
 func (*BatchCheckResponse) ProtoMessage() {}
 
 func (x *BatchCheckResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[18]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[18]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1247,7 +1247,7 @@ func (x *BatchCheckResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use BatchCheckResponse.ProtoReflect.Descriptor instead.
 func (*BatchCheckResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{18}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{18}
 }
 
 func (x *BatchCheckResponse) GetResult() map[string]*BatchCheckSingleResult {
@@ -1270,7 +1270,7 @@ type BatchCheckSingleResult struct {
 
 func (x *BatchCheckSingleResult) Reset() {
 	*x = BatchCheckSingleResult{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[19]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[19]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1282,7 +1282,7 @@ func (x *BatchCheckSingleResult) String() string {
 func (*BatchCheckSingleResult) ProtoMessage() {}
 
 func (x *BatchCheckSingleResult) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[19]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[19]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1295,7 +1295,7 @@ func (x *BatchCheckSingleResult) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use BatchCheckSingleResult.ProtoReflect.Descriptor instead.
 func (*BatchCheckSingleResult) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{19}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{19}
 }
 
 func (x *BatchCheckSingleResult) GetCheckResult() isBatchCheckSingleResult_CheckResult {
@@ -1353,7 +1353,7 @@ type CheckError struct {
 
 func (x *CheckError) Reset() {
 	*x = CheckError{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[20]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[20]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1365,7 +1365,7 @@ func (x *CheckError) String() string {
 func (*CheckError) ProtoMessage() {}
 
 func (x *CheckError) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[20]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[20]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1378,7 +1378,7 @@ func (x *CheckError) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CheckError.ProtoReflect.Descriptor instead.
 func (*CheckError) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{20}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{20}
 }
 
 func (x *CheckError) GetCode() isCheckError_Code {
@@ -1418,11 +1418,11 @@ type isCheckError_Code interface {
 }
 
 type CheckError_InputError struct {
-	InputError ErrorCode `protobuf:"varint,1,opt,name=input_error,proto3,enum=openfga.v1.ErrorCode,oneof"`
+	InputError ErrorCode `protobuf:"varint,1,opt,name=input_error,proto3,enum=fga.v1.ErrorCode,oneof"`
 }
 
 type CheckError_InternalError struct {
-	InternalError InternalErrorCode `protobuf:"varint,2,opt,name=internal_error,proto3,enum=openfga.v1.InternalErrorCode,oneof"`
+	InternalError InternalErrorCode `protobuf:"varint,2,opt,name=internal_error,proto3,enum=fga.v1.InternalErrorCode,oneof"`
 }
 
 func (*CheckError_InputError) isCheckError_Code() {}
@@ -1435,7 +1435,7 @@ type ExpandRequest struct {
 	TupleKey             *ExpandRequestTupleKey `protobuf:"bytes,2,opt,name=tuple_key,proto3" json:"tuple_key,omitempty"`
 	AuthorizationModelId string                 `protobuf:"bytes,3,opt,name=authorization_model_id,proto3" json:"authorization_model_id,omitempty"`
 	// Controls the consistency preference for this request. Default value is UNSPECIFIED, which will have the same behavior as MINIMIZE_LATENCY.
-	Consistency      ConsistencyPreference `protobuf:"varint,4,opt,name=consistency,proto3,enum=openfga.v1.ConsistencyPreference" json:"consistency,omitempty"`
+	Consistency      ConsistencyPreference `protobuf:"varint,4,opt,name=consistency,proto3,enum=fga.v1.ConsistencyPreference" json:"consistency,omitempty"`
 	ContextualTuples *ContextualTupleKeys  `protobuf:"bytes,5,opt,name=contextual_tuples,proto3" json:"contextual_tuples,omitempty"`
 	unknownFields    protoimpl.UnknownFields
 	sizeCache        protoimpl.SizeCache
@@ -1443,7 +1443,7 @@ type ExpandRequest struct {
 
 func (x *ExpandRequest) Reset() {
 	*x = ExpandRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[21]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[21]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1455,7 +1455,7 @@ func (x *ExpandRequest) String() string {
 func (*ExpandRequest) ProtoMessage() {}
 
 func (x *ExpandRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[21]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[21]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1468,7 +1468,7 @@ func (x *ExpandRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ExpandRequest.ProtoReflect.Descriptor instead.
 func (*ExpandRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{21}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{21}
 }
 
 func (x *ExpandRequest) GetStoreId() string {
@@ -1516,7 +1516,7 @@ type ExpandRequestTupleKey struct {
 
 func (x *ExpandRequestTupleKey) Reset() {
 	*x = ExpandRequestTupleKey{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[22]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[22]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1528,7 +1528,7 @@ func (x *ExpandRequestTupleKey) String() string {
 func (*ExpandRequestTupleKey) ProtoMessage() {}
 
 func (x *ExpandRequestTupleKey) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[22]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[22]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1541,7 +1541,7 @@ func (x *ExpandRequestTupleKey) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ExpandRequestTupleKey.ProtoReflect.Descriptor instead.
 func (*ExpandRequestTupleKey) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{22}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{22}
 }
 
 func (x *ExpandRequestTupleKey) GetRelation() string {
@@ -1567,7 +1567,7 @@ type ExpandResponse struct {
 
 func (x *ExpandResponse) Reset() {
 	*x = ExpandResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[23]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[23]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1579,7 +1579,7 @@ func (x *ExpandResponse) String() string {
 func (*ExpandResponse) ProtoMessage() {}
 
 func (x *ExpandResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[23]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[23]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1592,7 +1592,7 @@ func (x *ExpandResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ExpandResponse.ProtoReflect.Descriptor instead.
 func (*ExpandResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{23}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{23}
 }
 
 func (x *ExpandResponse) GetTree() *UsersetTree {
@@ -1612,7 +1612,7 @@ type ReadAuthorizationModelRequest struct {
 
 func (x *ReadAuthorizationModelRequest) Reset() {
 	*x = ReadAuthorizationModelRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[24]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[24]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1624,7 +1624,7 @@ func (x *ReadAuthorizationModelRequest) String() string {
 func (*ReadAuthorizationModelRequest) ProtoMessage() {}
 
 func (x *ReadAuthorizationModelRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[24]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[24]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1637,7 +1637,7 @@ func (x *ReadAuthorizationModelRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadAuthorizationModelRequest.ProtoReflect.Descriptor instead.
 func (*ReadAuthorizationModelRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{24}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{24}
 }
 
 func (x *ReadAuthorizationModelRequest) GetStoreId() string {
@@ -1663,7 +1663,7 @@ type ReadAuthorizationModelResponse struct {
 
 func (x *ReadAuthorizationModelResponse) Reset() {
 	*x = ReadAuthorizationModelResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[25]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[25]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1675,7 +1675,7 @@ func (x *ReadAuthorizationModelResponse) String() string {
 func (*ReadAuthorizationModelResponse) ProtoMessage() {}
 
 func (x *ReadAuthorizationModelResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[25]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[25]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1688,7 +1688,7 @@ func (x *ReadAuthorizationModelResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadAuthorizationModelResponse.ProtoReflect.Descriptor instead.
 func (*ReadAuthorizationModelResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{25}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{25}
 }
 
 func (x *ReadAuthorizationModelResponse) GetAuthorizationModel() *AuthorizationModel {
@@ -1710,7 +1710,7 @@ type WriteAuthorizationModelRequest struct {
 
 func (x *WriteAuthorizationModelRequest) Reset() {
 	*x = WriteAuthorizationModelRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[26]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[26]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1722,7 +1722,7 @@ func (x *WriteAuthorizationModelRequest) String() string {
 func (*WriteAuthorizationModelRequest) ProtoMessage() {}
 
 func (x *WriteAuthorizationModelRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[26]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[26]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1735,7 +1735,7 @@ func (x *WriteAuthorizationModelRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WriteAuthorizationModelRequest.ProtoReflect.Descriptor instead.
 func (*WriteAuthorizationModelRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{26}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{26}
 }
 
 func (x *WriteAuthorizationModelRequest) GetStoreId() string {
@@ -1775,7 +1775,7 @@ type WriteAuthorizationModelResponse struct {
 
 func (x *WriteAuthorizationModelResponse) Reset() {
 	*x = WriteAuthorizationModelResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[27]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[27]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1787,7 +1787,7 @@ func (x *WriteAuthorizationModelResponse) String() string {
 func (*WriteAuthorizationModelResponse) ProtoMessage() {}
 
 func (x *WriteAuthorizationModelResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[27]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[27]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1800,7 +1800,7 @@ func (x *WriteAuthorizationModelResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WriteAuthorizationModelResponse.ProtoReflect.Descriptor instead.
 func (*WriteAuthorizationModelResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{27}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{27}
 }
 
 func (x *WriteAuthorizationModelResponse) GetAuthorizationModelId() string {
@@ -1821,7 +1821,7 @@ type ReadAuthorizationModelsRequest struct {
 
 func (x *ReadAuthorizationModelsRequest) Reset() {
 	*x = ReadAuthorizationModelsRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[28]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[28]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1833,7 +1833,7 @@ func (x *ReadAuthorizationModelsRequest) String() string {
 func (*ReadAuthorizationModelsRequest) ProtoMessage() {}
 
 func (x *ReadAuthorizationModelsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[28]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[28]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1846,7 +1846,7 @@ func (x *ReadAuthorizationModelsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadAuthorizationModelsRequest.ProtoReflect.Descriptor instead.
 func (*ReadAuthorizationModelsRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{28}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{28}
 }
 
 func (x *ReadAuthorizationModelsRequest) GetStoreId() string {
@@ -1880,7 +1880,7 @@ type ReadAuthorizationModelsResponse struct {
 
 func (x *ReadAuthorizationModelsResponse) Reset() {
 	*x = ReadAuthorizationModelsResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[29]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[29]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1892,7 +1892,7 @@ func (x *ReadAuthorizationModelsResponse) String() string {
 func (*ReadAuthorizationModelsResponse) ProtoMessage() {}
 
 func (x *ReadAuthorizationModelsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[29]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[29]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1905,7 +1905,7 @@ func (x *ReadAuthorizationModelsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadAuthorizationModelsResponse.ProtoReflect.Descriptor instead.
 func (*ReadAuthorizationModelsResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{29}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{29}
 }
 
 func (x *ReadAuthorizationModelsResponse) GetAuthorizationModels() []*AuthorizationModel {
@@ -1933,7 +1933,7 @@ type WriteAssertionsRequest struct {
 
 func (x *WriteAssertionsRequest) Reset() {
 	*x = WriteAssertionsRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[30]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[30]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1945,7 +1945,7 @@ func (x *WriteAssertionsRequest) String() string {
 func (*WriteAssertionsRequest) ProtoMessage() {}
 
 func (x *WriteAssertionsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[30]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[30]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1958,7 +1958,7 @@ func (x *WriteAssertionsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WriteAssertionsRequest.ProtoReflect.Descriptor instead.
 func (*WriteAssertionsRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{30}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{30}
 }
 
 func (x *WriteAssertionsRequest) GetStoreId() string {
@@ -1990,7 +1990,7 @@ type WriteAssertionsResponse struct {
 
 func (x *WriteAssertionsResponse) Reset() {
 	*x = WriteAssertionsResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[31]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[31]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2002,7 +2002,7 @@ func (x *WriteAssertionsResponse) String() string {
 func (*WriteAssertionsResponse) ProtoMessage() {}
 
 func (x *WriteAssertionsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[31]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[31]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2015,7 +2015,7 @@ func (x *WriteAssertionsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use WriteAssertionsResponse.ProtoReflect.Descriptor instead.
 func (*WriteAssertionsResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{31}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{31}
 }
 
 type ReadAssertionsRequest struct {
@@ -2028,7 +2028,7 @@ type ReadAssertionsRequest struct {
 
 func (x *ReadAssertionsRequest) Reset() {
 	*x = ReadAssertionsRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[32]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[32]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2040,7 +2040,7 @@ func (x *ReadAssertionsRequest) String() string {
 func (*ReadAssertionsRequest) ProtoMessage() {}
 
 func (x *ReadAssertionsRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[32]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[32]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2053,7 +2053,7 @@ func (x *ReadAssertionsRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadAssertionsRequest.ProtoReflect.Descriptor instead.
 func (*ReadAssertionsRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{32}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{32}
 }
 
 func (x *ReadAssertionsRequest) GetStoreId() string {
@@ -2080,7 +2080,7 @@ type ReadAssertionsResponse struct {
 
 func (x *ReadAssertionsResponse) Reset() {
 	*x = ReadAssertionsResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[33]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[33]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2092,7 +2092,7 @@ func (x *ReadAssertionsResponse) String() string {
 func (*ReadAssertionsResponse) ProtoMessage() {}
 
 func (x *ReadAssertionsResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[33]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[33]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2105,7 +2105,7 @@ func (x *ReadAssertionsResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadAssertionsResponse.ProtoReflect.Descriptor instead.
 func (*ReadAssertionsResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{33}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{33}
 }
 
 func (x *ReadAssertionsResponse) GetAuthorizationModelId() string {
@@ -2135,7 +2135,7 @@ type ReadChangesRequest struct {
 
 func (x *ReadChangesRequest) Reset() {
 	*x = ReadChangesRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[34]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[34]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2147,7 +2147,7 @@ func (x *ReadChangesRequest) String() string {
 func (*ReadChangesRequest) ProtoMessage() {}
 
 func (x *ReadChangesRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[34]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[34]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2160,7 +2160,7 @@ func (x *ReadChangesRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadChangesRequest.ProtoReflect.Descriptor instead.
 func (*ReadChangesRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{34}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{34}
 }
 
 func (x *ReadChangesRequest) GetStoreId() string {
@@ -2208,7 +2208,7 @@ type ReadChangesResponse struct {
 
 func (x *ReadChangesResponse) Reset() {
 	*x = ReadChangesResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[35]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[35]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2220,7 +2220,7 @@ func (x *ReadChangesResponse) String() string {
 func (*ReadChangesResponse) ProtoMessage() {}
 
 func (x *ReadChangesResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[35]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[35]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2233,7 +2233,7 @@ func (x *ReadChangesResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ReadChangesResponse.ProtoReflect.Descriptor instead.
 func (*ReadChangesResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{35}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{35}
 }
 
 func (x *ReadChangesResponse) GetChanges() []*TupleChange {
@@ -2259,7 +2259,7 @@ type CreateStoreRequest struct {
 
 func (x *CreateStoreRequest) Reset() {
 	*x = CreateStoreRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[36]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[36]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2271,7 +2271,7 @@ func (x *CreateStoreRequest) String() string {
 func (*CreateStoreRequest) ProtoMessage() {}
 
 func (x *CreateStoreRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[36]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[36]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2284,7 +2284,7 @@ func (x *CreateStoreRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateStoreRequest.ProtoReflect.Descriptor instead.
 func (*CreateStoreRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{36}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{36}
 }
 
 func (x *CreateStoreRequest) GetName() string {
@@ -2306,7 +2306,7 @@ type CreateStoreResponse struct {
 
 func (x *CreateStoreResponse) Reset() {
 	*x = CreateStoreResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[37]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[37]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2318,7 +2318,7 @@ func (x *CreateStoreResponse) String() string {
 func (*CreateStoreResponse) ProtoMessage() {}
 
 func (x *CreateStoreResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[37]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[37]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2331,7 +2331,7 @@ func (x *CreateStoreResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use CreateStoreResponse.ProtoReflect.Descriptor instead.
 func (*CreateStoreResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{37}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{37}
 }
 
 func (x *CreateStoreResponse) GetId() string {
@@ -2372,7 +2372,7 @@ type UpdateStoreRequest struct {
 
 func (x *UpdateStoreRequest) Reset() {
 	*x = UpdateStoreRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[38]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[38]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2384,7 +2384,7 @@ func (x *UpdateStoreRequest) String() string {
 func (*UpdateStoreRequest) ProtoMessage() {}
 
 func (x *UpdateStoreRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[38]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[38]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2397,7 +2397,7 @@ func (x *UpdateStoreRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateStoreRequest.ProtoReflect.Descriptor instead.
 func (*UpdateStoreRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{38}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{38}
 }
 
 func (x *UpdateStoreRequest) GetStoreId() string {
@@ -2426,7 +2426,7 @@ type UpdateStoreResponse struct {
 
 func (x *UpdateStoreResponse) Reset() {
 	*x = UpdateStoreResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[39]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[39]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2438,7 +2438,7 @@ func (x *UpdateStoreResponse) String() string {
 func (*UpdateStoreResponse) ProtoMessage() {}
 
 func (x *UpdateStoreResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[39]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[39]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2451,7 +2451,7 @@ func (x *UpdateStoreResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use UpdateStoreResponse.ProtoReflect.Descriptor instead.
 func (*UpdateStoreResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{39}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{39}
 }
 
 func (x *UpdateStoreResponse) GetId() string {
@@ -2491,7 +2491,7 @@ type DeleteStoreRequest struct {
 
 func (x *DeleteStoreRequest) Reset() {
 	*x = DeleteStoreRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[40]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[40]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2503,7 +2503,7 @@ func (x *DeleteStoreRequest) String() string {
 func (*DeleteStoreRequest) ProtoMessage() {}
 
 func (x *DeleteStoreRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[40]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[40]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2516,7 +2516,7 @@ func (x *DeleteStoreRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteStoreRequest.ProtoReflect.Descriptor instead.
 func (*DeleteStoreRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{40}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{40}
 }
 
 func (x *DeleteStoreRequest) GetStoreId() string {
@@ -2534,7 +2534,7 @@ type DeleteStoreResponse struct {
 
 func (x *DeleteStoreResponse) Reset() {
 	*x = DeleteStoreResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[41]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[41]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2546,7 +2546,7 @@ func (x *DeleteStoreResponse) String() string {
 func (*DeleteStoreResponse) ProtoMessage() {}
 
 func (x *DeleteStoreResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[41]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[41]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2559,7 +2559,7 @@ func (x *DeleteStoreResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DeleteStoreResponse.ProtoReflect.Descriptor instead.
 func (*DeleteStoreResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{41}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{41}
 }
 
 type GetStoreRequest struct {
@@ -2571,7 +2571,7 @@ type GetStoreRequest struct {
 
 func (x *GetStoreRequest) Reset() {
 	*x = GetStoreRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[42]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[42]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2583,7 +2583,7 @@ func (x *GetStoreRequest) String() string {
 func (*GetStoreRequest) ProtoMessage() {}
 
 func (x *GetStoreRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[42]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[42]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2596,7 +2596,7 @@ func (x *GetStoreRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetStoreRequest.ProtoReflect.Descriptor instead.
 func (*GetStoreRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{42}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{42}
 }
 
 func (x *GetStoreRequest) GetStoreId() string {
@@ -2619,7 +2619,7 @@ type GetStoreResponse struct {
 
 func (x *GetStoreResponse) Reset() {
 	*x = GetStoreResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[43]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[43]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2631,7 +2631,7 @@ func (x *GetStoreResponse) String() string {
 func (*GetStoreResponse) ProtoMessage() {}
 
 func (x *GetStoreResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[43]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[43]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2644,7 +2644,7 @@ func (x *GetStoreResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use GetStoreResponse.ProtoReflect.Descriptor instead.
 func (*GetStoreResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{43}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{43}
 }
 
 func (x *GetStoreResponse) GetId() string {
@@ -2693,7 +2693,7 @@ type ListStoresRequest struct {
 
 func (x *ListStoresRequest) Reset() {
 	*x = ListStoresRequest{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[44]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[44]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2705,7 +2705,7 @@ func (x *ListStoresRequest) String() string {
 func (*ListStoresRequest) ProtoMessage() {}
 
 func (x *ListStoresRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[44]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[44]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2718,7 +2718,7 @@ func (x *ListStoresRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListStoresRequest.ProtoReflect.Descriptor instead.
 func (*ListStoresRequest) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{44}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{44}
 }
 
 func (x *ListStoresRequest) GetPageSize() *wrapperspb.Int32Value {
@@ -2752,7 +2752,7 @@ type ListStoresResponse struct {
 
 func (x *ListStoresResponse) Reset() {
 	*x = ListStoresResponse{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[45]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[45]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2764,7 +2764,7 @@ func (x *ListStoresResponse) String() string {
 func (*ListStoresResponse) ProtoMessage() {}
 
 func (x *ListStoresResponse) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[45]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[45]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2777,7 +2777,7 @@ func (x *ListStoresResponse) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ListStoresResponse.ProtoReflect.Descriptor instead.
 func (*ListStoresResponse) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{45}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{45}
 }
 
 func (x *ListStoresResponse) GetStores() []*Store {
@@ -2805,7 +2805,7 @@ type AssertionTupleKey struct {
 
 func (x *AssertionTupleKey) Reset() {
 	*x = AssertionTupleKey{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[46]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[46]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2817,7 +2817,7 @@ func (x *AssertionTupleKey) String() string {
 func (*AssertionTupleKey) ProtoMessage() {}
 
 func (x *AssertionTupleKey) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[46]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[46]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2830,7 +2830,7 @@ func (x *AssertionTupleKey) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AssertionTupleKey.ProtoReflect.Descriptor instead.
 func (*AssertionTupleKey) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{46}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{46}
 }
 
 func (x *AssertionTupleKey) GetObject() string {
@@ -2868,7 +2868,7 @@ type Assertion struct {
 
 func (x *Assertion) Reset() {
 	*x = Assertion{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[47]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[47]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2880,7 +2880,7 @@ func (x *Assertion) String() string {
 func (*Assertion) ProtoMessage() {}
 
 func (x *Assertion) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[47]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[47]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2893,7 +2893,7 @@ func (x *Assertion) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Assertion.ProtoReflect.Descriptor instead.
 func (*Assertion) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{47}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{47}
 }
 
 func (x *Assertion) GetTupleKey() *AssertionTupleKey {
@@ -2933,7 +2933,7 @@ type Assertions struct {
 
 func (x *Assertions) Reset() {
 	*x = Assertions{}
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[48]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[48]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -2945,7 +2945,7 @@ func (x *Assertions) String() string {
 func (*Assertions) ProtoMessage() {}
 
 func (x *Assertions) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_openfga_service_proto_msgTypes[48]
+	mi := &file_fga_v1_fga_service_proto_msgTypes[48]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -2958,7 +2958,7 @@ func (x *Assertions) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Assertions.ProtoReflect.Descriptor instead.
 func (*Assertions) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_proto_rawDescGZIP(), []int{48}
+	return file_fga_v1_fga_service_proto_rawDescGZIP(), []int{48}
 }
 
 func (x *Assertions) GetAssertions() []*Assertion {
@@ -2968,12 +2968,12 @@ func (x *Assertions) GetAssertions() []*Assertion {
 	return nil
 }
 
-var File_openfga_v1_openfga_service_proto protoreflect.FileDescriptor
+var File_fga_v1_fga_service_proto protoreflect.FileDescriptor
 
-const file_openfga_v1_openfga_service_proto_rawDesc = "" +
+const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"\n" +
-	" openfga/v1/openfga_service.proto\x12\n" +
-	"openfga.v1\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1bgoogle/api/visibility.proto\x1a\x1cgoogle/protobuf/struct.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a\x1egoogle/protobuf/wrappers.proto\x1a\x1bopenfga/v1/authzmodel.proto\x1a\x1eopenfga/v1/errors_ignore.proto\x1a\x18openfga/v1/openfga.proto\x1a,openfga/v1/openfga_service_consistency.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x91\x05\n" +
+	" fga/v1/fga_service.proto\x12\n" +
+	"fga.v1\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1bgoogle/api/visibility.proto\x1a\x1cgoogle/protobuf/struct.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a\x1egoogle/protobuf/wrappers.proto\x1a\x1bfga/v1/authzmodel.proto\x1a\x1efga/v1/errors_ignore.proto\x1a\x18fga/v1/fga.proto\x1a,fga/v1/fga_service_consistency.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x91\x05\n" +
 	"\x12ListObjectsRequest\x12e\n" +
 	"\bstore_id\x18\x01 \x01(\tBI\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12>\n" +
@@ -2982,23 +2982,23 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"\brelation\x18\x04 \x01(\tB'\x92A\n" +
 	"J\b\"reader\"\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x127\n" +
 	"\x04user\x18\x05 \x01(\tB#\x92A\x13J\v\"user:anne\"x\x80\x04\x80\x01\x01\xe0A\x02\xfaB\ar\x05 \x01(\x80\x04R\x04user\x12M\n" +
-	"\x11contextual_tuples\x18\x06 \x01(\v2\x1f.openfga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
+	"\x11contextual_tuples\x18\x06 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
 	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12M\n" +
-	"\vconsistency\x18\b \x01(\x0e2!.openfga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"a\n" +
+	"\vconsistency\x18\b \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"a\n" +
 	"\x13ListObjectsResponse\x12J\n" +
 	"\aobjects\x18\x01 \x03(\tB0\x92A*J([\"document:roadmap\",\"document:planning\"]\xe0A\x02R\aobjects\"\xc2\x06\n" +
 	"\x10ListUsersRequest\x12e\n" +
 	"\bstore_id\x18\x01 \x01(\tBI\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12N\n" +
-	"\x06object\x18\x03 \x01(\v2\x12.openfga.v1.ObjectB\"\x92A\x14J\x12\"document:example\"\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x06object\x12C\n" +
+	"\x06object\x18\x03 \x01(\v2\x12.fga.v1.ObjectB\"\x92A\x14J\x12\"document:example\"\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x06object\x12C\n" +
 	"\brelation\x18\x04 \x01(\tB'\x92A\n" +
 	"J\b\"reader\"\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x12\xd4\x01\n" +
-	"\fuser_filters\x18\x05 \x03(\v2\x1a.openfga.v1.UserTypeFilterB\x93\x01\x92A\x82\x012=The type of results returned. Only accepts exactly one value.J;[{\"type\": \"user\"}, {\"type\": \"group\", \"relation\": \"member\"}]\xa0\x01\x01\xa8\x01\x01\xe0A\x02\xfaB\a\x92\x01\x04\b\x01\x10\x01R\fuser_filters\x12R\n" +
-	"\x11contextual_tuples\x18\x06 \x03(\v2\x14.openfga.v1.TupleKeyB\x0e\x92A\x03\xa0\x01d\xfaB\x05\x92\x01\x02\x10dR\x11contextual_tuples\x121\n" +
+	"\fuser_filters\x18\x05 \x03(\v2\x1a.fga.v1.UserTypeFilterB\x93\x01\x92A\x82\x012=The type of results returned. Only accepts exactly one value.J;[{\"type\": \"user\"}, {\"type\": \"group\", \"relation\": \"member\"}]\xa0\x01\x01\xa8\x01\x01\xe0A\x02\xfaB\a\x92\x01\x04\b\x01\x10\x01R\fuser_filters\x12R\n" +
+	"\x11contextual_tuples\x18\x06 \x03(\v2\x14.fga.v1.TupleKeyB\x0e\x92A\x03\xa0\x01d\xfaB\x05\x92\x01\x02\x10dR\x11contextual_tuples\x121\n" +
 	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12M\n" +
-	"\vconsistency\x18\b \x01(\x0e2!.openfga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"C\n" +
+	"\vconsistency\x18\b \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"C\n" +
 	"\x11ListUsersResponse\x12.\n" +
-	"\x05users\x18\x01 \x03(\v2\x10.openfga.v1.UserB\x06\x92A\x00\xe0A\x02R\x05users\"\x99\x05\n" +
+	"\x05users\x18\x01 \x03(\v2\x10.fga.v1.UserB\x06\x92A\x00\xe0A\x02R\x05users\"\x99\x05\n" +
 	"\x1aStreamedListObjectsRequest\x12e\n" +
 	"\bstore_id\x18\x01 \x01(\tBI\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12>\n" +
@@ -3007,50 +3007,50 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"\brelation\x18\x04 \x01(\tB'\x92A\n" +
 	"J\b\"reader\"\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x127\n" +
 	"\x04user\x18\x05 \x01(\tB#\x92A\x13J\v\"user:anne\"x\x80\x04\x80\x01\x01\xe0A\x02\xfaB\ar\x05 \x01(\x80\x04R\x04user\x12M\n" +
-	"\x11contextual_tuples\x18\x06 \x01(\v2\x1f.openfga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
+	"\x11contextual_tuples\x18\x06 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
 	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12M\n" +
-	"\vconsistency\x18\b \x01(\x0e2!.openfga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"Q\n" +
+	"\vconsistency\x18\b \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"Q\n" +
 	"\x1bStreamedListObjectsResponse\x122\n" +
 	"\x06object\x18\x01 \x01(\tB\x1a\x92A\x14J\x12\"document:roadmap\"\xe0A\x02R\x06object\"\xa2\x04\n" +
 	"\vReadRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12=\n" +
-	"\ttuple_key\x18\x02 \x01(\v2\x1f.openfga.v1.ReadRequestTupleKeyR\ttuple_key\x12]\n" +
+	"\ttuple_key\x18\x02 \x01(\v2\x1f.fga.v1.ReadRequestTupleKeyR\ttuple_key\x12]\n" +
 	"\tpage_size\x18\x03 \x01(\v2\x1b.google.protobuf.Int32ValueB\"\x92A\x16J\x0250Y\x00\x00\x00\x00\x00\x00Y@i\x00\x00\x00\x00\x00\x00\xf0?\xfaB\x06\x1a\x04\x18d(\x01R\tpage_size\x12\xbb\x01\n" +
 	"\x12continuation_token\x18\x04 \x01(\tB\x8a\x01\x92AdJb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\x12M\n" +
-	"\vconsistency\x18\x05 \x01(\x0e2!.openfga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xfd\x01\n" +
+	"\vconsistency\x18\x05 \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xfd\x01\n" +
 	"\x13ReadRequestTupleKey\x12O\n" +
 	"\x04user\x18\x01 \x01(\tB;\x92A\x10J\v\"user:anne\"x\x80\x04\xfaB%r#(\x80\x042\x1b^[^\\s]{1,511}:[^\\s]{1,511}$\xd0\x01\x01R\x04user\x12E\n" +
 	"\brelation\x18\x02 \x01(\tB)\x92A\fJ\b\"reader\"x2\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\brelation\x12N\n" +
 	"\x06object\x18\x03 \x01(\tB6\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\"\xc3\x02\n" +
 	"\fReadResponse\x12.\n" +
-	"\x06tuples\x18\x01 \x03(\v2\x11.openfga.v1.TupleB\x03\xe0A\x02R\x06tuples\x12\x82\x02\n" +
+	"\x06tuples\x18\x01 \x03(\v2\x11.fga.v1.TupleB\x03\xe0A\x02R\x06tuples\x12\x82\x02\n" +
 	"\x12continuation_token\x18\x02 \x01(\tB\xd1\x01\x92A\xa7\x012AThe continuation token will be empty if there are no more tuples.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xe0A\x02\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\x83\x03\n" +
 	"\x12WriteRequestWrites\x12G\n" +
 	"\n" +
-	"tuple_keys\x18\x01 \x03(\v2\x14.openfga.v1.TupleKeyB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
+	"tuple_keys\x18\x01 \x03(\v2\x14.fga.v1.TupleKeyB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
 	"tuple_keys\x12\xa3\x02\n" +
 	"\fon_duplicate\x18\x02 \x01(\tB\xfe\x01\x92A\xf7\x012\xd2\x01On 'error' ( or unspecified ), the API returns an error if an identical tuple already exists. On 'ignore', identical writes are treated as no-ops (matching on user, relation, object, and RelationshipCondition).:\x05errorJ\b\"ignore\"\xf2\x02\x05error\xf2\x02\x06ignore\xe0A\x01R\fon_duplicate\"\xd0\x02\n" +
 	"\x13WriteRequestDeletes\x12W\n" +
 	"\n" +
-	"tuple_keys\x18\x01 \x03(\v2$.openfga.v1.TupleKeyWithoutConditionB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
+	"tuple_keys\x18\x01 \x03(\v2$.fga.v1.TupleKeyWithoutConditionB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
 	"tuple_keys\x12\xdf\x01\n" +
 	"\n" +
 	"on_missing\x18\x02 \x01(\tB\xbe\x01\x92A\xb7\x012\x92\x01On 'error', the API returns an error when deleting a tuple that does not exist. On 'ignore', deletes of non-existent tuples are treated as no-ops.:\x05errorJ\b\"ignore\"\xf2\x02\x05error\xf2\x02\x06ignore\xe0A\x01R\n" +
 	"on_missing\"\xf2\x02\n" +
 	"\fWriteRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x126\n" +
-	"\x06writes\x18\x02 \x01(\v2\x1e.openfga.v1.WriteRequestWritesR\x06writes\x129\n" +
-	"\adeletes\x18\x03 \x01(\v2\x1f.openfga.v1.WriteRequestDeletesR\adeletes\x12\x84\x01\n" +
+	"\x06writes\x18\x02 \x01(\v2\x1e.fga.v1.WriteRequestWritesR\x06writes\x129\n" +
+	"\adeletes\x18\x03 \x01(\v2\x1f.fga.v1.WriteRequestDeletesR\adeletes\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x04 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\"\x0f\n" +
 	"\rWriteResponse\"\xc1\x04\n" +
 	"\fCheckRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12K\n" +
-	"\ttuple_key\x18\x02 \x01(\v2 .openfga.v1.CheckRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12M\n" +
-	"\x11contextual_tuples\x18\x03 \x01(\v2\x1f.openfga.v1.ContextualTupleKeysR\x11contextual_tuples\x12\x84\x01\n" +
+	"\ttuple_key\x18\x02 \x01(\v2 .fga.v1.CheckRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12M\n" +
+	"\x11contextual_tuples\x18\x03 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x04 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12\"\n" +
 	"\x05trace\x18\x05 \x01(\bB\f\x92A\t@\x01J\x05falseR\x05trace\x121\n" +
 	"\acontext\x18\x06 \x01(\v2\x17.google.protobuf.StructR\acontext\x12M\n" +
-	"\vconsistency\x18\a \x01(\x0e2!.openfga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xee\x01\n" +
+	"\vconsistency\x18\a \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xee\x01\n" +
 	"\x14CheckRequestTupleKey\x12?\n" +
 	"\x04user\x18\x01 \x01(\tB+\x92A\x10J\v\"user:anne\"x\x80\x04\xe0A\x02\xfaB\x12r\x102\x0e^[^\\s]{2,512}$R\x04user\x12E\n" +
 	"\brelation\x18\x02 \x01(\tB)\x92A\fJ\b\"reader\"x2\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x12N\n" +
@@ -3062,55 +3062,55 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"resolution\"\x9a\x03\n" +
 	"\x11BatchCheckRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12E\n" +
-	"\x06checks\x18\x02 \x03(\v2\x1a.openfga.v1.BatchCheckItemB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\x06checks\x12\x84\x01\n" +
+	"\x06checks\x18\x02 \x03(\v2\x1a.fga.v1.BatchCheckItemB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\x06checks\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x03 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12M\n" +
-	"\vconsistency\x18\x04 \x01(\x0e2!.openfga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xbe\x03\n" +
+	"\vconsistency\x18\x04 \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xbe\x03\n" +
 	"\x0eBatchCheckItem\x12K\n" +
-	"\ttuple_key\x18\x01 \x01(\v2 .openfga.v1.CheckRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12M\n" +
-	"\x11contextual_tuples\x18\x02 \x01(\v2\x1f.openfga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
+	"\ttuple_key\x18\x01 \x01(\v2 .fga.v1.CheckRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12M\n" +
+	"\x11contextual_tuples\x18\x02 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
 	"\acontext\x18\x03 \x01(\v2\x17.google.protobuf.StructR\acontext\x12\xdc\x01\n" +
 	"\x0ecorrelation_id\x18\x04 \x01(\tB\xb3\x01\x92A\x96\x012lcorrelation_id must be a string containing only letters, numbers, or hyphens, with length ≤ 36 characters.J&\"1cd93d8c-8e45-43c6-9a15-cbb3c7f394bc\"\xe0A\x02\xfaB\x13r\x112\x0f^[\\w\\d-]{1,36}$R\x0ecorrelation_id\"\xe6\x02\n" +
 	"\x12BatchCheckResponse\x12\xf0\x01\n" +
-	"\x06result\x18\x01 \x03(\v2*.openfga.v1.BatchCheckResponse.ResultEntryB\xab\x01\x92A\xa7\x012Nmap keys are the correlation_id values from the BatchCheckItems in the requestJU{\"1cd93d8c-8e45-43c6-9a15-cbb3c7f394bc\": {\"allowed\": true, \"error\": {\"message\": \"\"}}}R\x06result\x1a]\n" +
+	"\x06result\x18\x01 \x03(\v2*.fga.v1.BatchCheckResponse.ResultEntryB\xab\x01\x92A\xa7\x012Nmap keys are the correlation_id values from the BatchCheckItems in the requestJU{\"1cd93d8c-8e45-43c6-9a15-cbb3c7f394bc\": {\"allowed\": true, \"error\": {\"message\": \"\"}}}R\x06result\x1a]\n" +
 	"\vResultEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x128\n" +
-	"\x05value\x18\x02 \x01(\v2\".openfga.v1.BatchCheckSingleResultR\x05value:\x028\x01\"t\n" +
+	"\x05value\x18\x02 \x01(\v2\".fga.v1.BatchCheckSingleResultR\x05value:\x028\x01\"t\n" +
 	"\x16BatchCheckSingleResult\x12\x1a\n" +
 	"\aallowed\x18\x01 \x01(\bH\x00R\aallowed\x12.\n" +
-	"\x05error\x18\x02 \x01(\v2\x16.openfga.v1.CheckErrorH\x00R\x05errorB\x0e\n" +
+	"\x05error\x18\x02 \x01(\v2\x16.fga.v1.CheckErrorH\x00R\x05errorB\x0e\n" +
 	"\fcheck_result\"\xb2\x01\n" +
 	"\n" +
 	"CheckError\x129\n" +
-	"\vinput_error\x18\x01 \x01(\x0e2\x15.openfga.v1.ErrorCodeH\x00R\vinput_error\x12G\n" +
-	"\x0einternal_error\x18\x02 \x01(\x0e2\x1d.openfga.v1.InternalErrorCodeH\x00R\x0einternal_error\x12\x18\n" +
+	"\vinput_error\x18\x01 \x01(\x0e2\x15.fga.v1.ErrorCodeH\x00R\vinput_error\x12G\n" +
+	"\x0einternal_error\x18\x02 \x01(\x0e2\x1d.fga.v1.InternalErrorCodeH\x00R\x0einternal_error\x12\x18\n" +
 	"\amessage\x18\x03 \x01(\tR\amessageB\x06\n" +
 	"\x04code\"\xec\x03\n" +
 	"\rExpandRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12L\n" +
-	"\ttuple_key\x18\x02 \x01(\v2!.openfga.v1.ExpandRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12\x84\x01\n" +
+	"\ttuple_key\x18\x02 \x01(\v2!.fga.v1.ExpandRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x03 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12M\n" +
-	"\vconsistency\x18\x04 \x01(\x0e2!.openfga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\x12M\n" +
-	"\x11contextual_tuples\x18\x05 \x01(\v2\x1f.openfga.v1.ContextualTupleKeysR\x11contextual_tuples\"\xb4\x01\n" +
+	"\vconsistency\x18\x04 \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\x12M\n" +
+	"\x11contextual_tuples\x18\x05 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\"\xb4\x01\n" +
 	"\x15ExpandRequestTupleKey\x12H\n" +
 	"\brelation\x18\x01 \x01(\tB,\x92A\fJ\b\"reader\"x2\xe0A\x02\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\brelation\x12Q\n" +
 	"\x06object\x18\x02 \x01(\tB9\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\"=\n" +
 	"\x0eExpandResponse\x12+\n" +
-	"\x04tree\x18\x01 \x01(\v2\x17.openfga.v1.UsersetTreeR\x04tree\"\xe7\x01\n" +
+	"\x04tree\x18\x01 \x01(\v2\x17.fga.v1.UsersetTreeR\x04tree\"\xe7\x01\n" +
 	"\x1dReadAuthorizationModelRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\\\n" +
 	"\x02id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x02id\"r\n" +
 	"\x1eReadAuthorizationModelResponse\x12P\n" +
-	"\x13authorization_model\x18\x01 \x01(\v2\x1e.openfga.v1.AuthorizationModelR\x13authorization_model\"\xfb\x03\n" +
+	"\x13authorization_model\x18\x01 \x01(\v2\x1e.fga.v1.AuthorizationModelR\x13authorization_model\"\xfb\x03\n" +
 	"\x1eWriteAuthorizationModelRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12Y\n" +
-	"\x10type_definitions\x18\x02 \x03(\v2\x1a.openfga.v1.TypeDefinitionB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\x10type_definitions\x12B\n" +
+	"\x10type_definitions\x18\x02 \x03(\v2\x1a.fga.v1.TypeDefinitionB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\x10type_definitions\x12B\n" +
 	"\x0eschema_version\x18\x03 \x01(\tB\x1a\xe0A\x02\xfaB\x14r\x12R\x031.0R\x031.1R\x031.2\xd0\x01\x00R\x0eschema_version\x12z\n" +
 	"\n" +
-	"conditions\x18\x04 \x03(\v2:.openfga.v1.WriteAuthorizationModelRequest.ConditionsEntryB\x1e\xfaB\x1b\x9a\x01\x18\x10\x19\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\n" +
+	"conditions\x18\x04 \x03(\v2:.fga.v1.WriteAuthorizationModelRequest.ConditionsEntryB\x1e\xfaB\x1b\x9a\x01\x18\x10\x19\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\n" +
 	"conditions\x1aT\n" +
 	"\x0fConditionsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12+\n" +
-	"\x05value\x18\x02 \x01(\v2\x15.openfga.v1.ConditionR\x05value:\x028\x01\"\xa8\x01\n" +
+	"\x05value\x18\x02 \x01(\v2\x15.fga.v1.ConditionR\x05value:\x028\x01\"\xa8\x01\n" +
 	"\x1fWriteAuthorizationModelResponse\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\"\x95\x03\n" +
 	"\x1eReadAuthorizationModelsRequest\x12h\n" +
@@ -3118,13 +3118,13 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"\tpage_size\x18\x02 \x01(\v2\x1b.google.protobuf.Int32ValueB\x10\x92A\x04J\x0250\xfaB\x06\x1a\x04\x18d(\x01R\tpage_size\x12\xbb\x01\n" +
 	"\x12continuation_token\x18\x03 \x01(\tB\x8a\x01\x92AdJb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xfc\x02\n" +
 	"\x1fReadAuthorizationModelsResponse\x12W\n" +
-	"\x14authorization_models\x18\x01 \x03(\v2\x1e.openfga.v1.AuthorizationModelB\x03\xe0A\x02R\x14authorization_models\x12\xff\x01\n" +
+	"\x14authorization_models\x18\x01 \x03(\v2\x1e.fga.v1.AuthorizationModelB\x03\xe0A\x02R\x14authorization_models\x12\xff\x01\n" +
 	"\x12continuation_token\x18\x02 \x01(\tB\xce\x01\x92A\xa7\x012AThe continuation token will be empty if there are no more models.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xd5\x02\n" +
 	"\x16WriteAssertionsRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\x12J\n" +
 	"\n" +
-	"assertions\x18\x03 \x03(\v2\x15.openfga.v1.AssertionB\x13\x92A\x03\xa0\x01d\xe0A\x02\xfaB\a\x92\x01\x04\b\x00\x10dR\n" +
+	"assertions\x18\x03 \x03(\v2\x15.fga.v1.AssertionB\x13\x92A\x03\xa0\x01d\xe0A\x02\xfaB\a\x92\x01\x04\b\x00\x10dR\n" +
 	"assertions\"\x19\n" +
 	"\x17WriteAssertionsResponse\"\x88\x02\n" +
 	"\x15ReadAssertionsRequest\x12h\n" +
@@ -3133,7 +3133,7 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"\x16ReadAssertionsResponse\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\x125\n" +
 	"\n" +
-	"assertions\x18\x02 \x03(\v2\x15.openfga.v1.AssertionR\n" +
+	"assertions\x18\x02 \x03(\v2\x15.fga.v1.AssertionR\n" +
 	"assertions\"\xf7\x05\n" +
 	"\x12ReadChangesRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12.\n" +
@@ -3146,7 +3146,7 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"If a continuation_token is provided along side start_time, the continuation_token will take precedence over start_time.J\x182021-01-01T00:00:00.000Z\xfaB\x05\xb2\x01\x028\x01R\n" +
 	"start_time\"\xd3\x02\n" +
 	"\x13ReadChangesResponse\x126\n" +
-	"\achanges\x18\x01 \x03(\v2\x17.openfga.v1.TupleChangeB\x03\xe0A\x02R\achanges\x12\x83\x02\n" +
+	"\achanges\x18\x01 \x03(\v2\x17.fga.v1.TupleChangeB\x03\xe0A\x02R\achanges\x12\x83\x02\n" +
 	"\x12continuation_token\x18\x02 \x01(\tB\xd2\x01\x92A\xab\x012EThe continuation token will be identical if there are no new changes.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"g\n" +
 	"\x12CreateStoreRequest\x12Q\n" +
 	"\x04name\x18\x01 \x01(\tB=\x92A\x11J\x0f\"my-store-name\"\xe0A\x02\xfaB#r!2\x1f^[a-zA-Z0-9\\s\\.\\-\\/^_&@]{3,64}$R\x04name\"\xe6\x01\n" +
@@ -3193,24 +3193,24 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"\x12continuation_token\x18\x02 \x01(\tB\x8a\x01\x92AdJb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\x12\xa5\x02\n" +
 	"\x04name\x18\x03 \x01(\tB\x90\x02\x92A\xe0\x012\xcc\x01The name parameter instructs the API to only include results that match that name.Multiple results may be returned. Only exact matches will be returned; substring matches and regexes will not be evaluatedJ\x0f\"my-store-name\"\xe0A\x01\xfaB&r$2\x1f^[a-zA-Z0-9\\s\\.\\-\\/^_&@]{3,64}$\xd0\x01\x01R\x04name\"\xc9\x02\n" +
 	"\x12ListStoresResponse\x12.\n" +
-	"\x06stores\x18\x01 \x03(\v2\x11.openfga.v1.StoreB\x03\xe0A\x02R\x06stores\x12\x82\x02\n" +
+	"\x06stores\x18\x01 \x03(\v2\x11.fga.v1.StoreB\x03\xe0A\x02R\x06stores\x12\x82\x02\n" +
 	"\x12continuation_token\x18\x02 \x01(\tB\xd1\x01\x92A\xa7\x012AThe continuation token will be empty if there are no more stores.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xe0A\x02\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xeb\x01\n" +
 	"\x11AssertionTupleKey\x12N\n" +
 	"\x06object\x18\x01 \x01(\tB6\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x12r\x102\x0e^[^\\s]{2,256}$R\x06object\x12E\n" +
 	"\brelation\x18\x02 \x01(\tB)\x92A\fJ\b\"reader\"x2\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x12?\n" +
 	"\x04user\x18\x03 \x01(\tB+\x92A\x10J\v\"user:anne\"x\x80\x04\xe0A\x02\xfaB\x12r\x102\x0e^[^\\s]{2,512}$R\x04user\"\x9d\x02\n" +
 	"\tAssertion\x12H\n" +
-	"\ttuple_key\x18\x01 \x01(\v2\x1d.openfga.v1.AssertionTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12%\n" +
+	"\ttuple_key\x18\x01 \x01(\v2\x1d.fga.v1.AssertionTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12%\n" +
 	"\vexpectation\x18\x02 \x01(\bB\x03\xe0A\x02R\vexpectation\x12R\n" +
-	"\x11contextual_tuples\x18\x03 \x03(\v2\x14.openfga.v1.TupleKeyB\x0e\x92A\x03\xa0\x01\x14\xfaB\x05\x92\x01\x02\x10\x14R\x11contextual_tuples\x12K\n" +
+	"\x11contextual_tuples\x18\x03 \x03(\v2\x14.fga.v1.TupleKeyB\x0e\x92A\x03\xa0\x01\x14\xfaB\x05\x92\x01\x02\x10\x14R\x11contextual_tuples\x12K\n" +
 	"\acontext\x18\x04 \x01(\v2\x17.google.protobuf.StructB\x18\x92A\x15J\x13{\"view_count\": 100}R\acontext\"H\n" +
 	"\n" +
 	"Assertions\x12:\n" +
 	"\n" +
-	"assertions\x18\x01 \x03(\v2\x15.openfga.v1.AssertionB\x03\xe0A\x02R\n" +
+	"assertions\x18\x01 \x03(\v2\x15.fga.v1.AssertionB\x03\xe0A\x02R\n" +
 	"assertions2\xee\xf0\x01\n" +
-	"\x0eOpenFGAService\x12\xd0\x1d\n" +
-	"\x04Read\x12\x17.openfga.v1.ReadRequest\x1a\x18.openfga.v1.ReadResponse\"\x94\x1d\x92A\xee\x1c\n" +
+	"\x0eFGAService\x12\xd0\x1d\n" +
+	"\x04Read\x12\x17.fga.v1.ReadRequest\x1a\x18.fga.v1.ReadResponse\"\x94\x1d\x92A\xee\x1c\n" +
 	"\x13Relationship Tuples\x12WGet tuples from the store that matches a query, without following userset rewrite rules\x1a\xf7\x1bThe Read API will return the tuples for a certain store that match a query filter specified in the body of the request. \n" +
 	"The API doesn't guarantee order by any field. \n" +
 	"It is different from the `/stores/{store_id}/expand` API in that it only returns relationship tuples that are stored in the system and satisfy the query. \n" +
@@ -3310,8 +3310,8 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"```\n" +
 	"This means that `document:2021-budget` has 1 `reader` (`user:bob`) and 1 `writer` (`user:anne`).\n" +
 	"*\x04Read\x82\xd3\xe4\x93\x02\x1c:\x01*\"\x17/stores/{store_id}/read\x12\xcc\x12\n" +
-	"\x05Write\x12\x18.openfga.v1.WriteRequest\x1a\x19.openfga.v1.WriteResponse\"\x8d\x12\x92A\xe6\x11\n" +
-	"\x13Relationship Tuples\x12#Add or delete tuples from the store\x1a\xa2\x11The Write API will transactionally update the tuples for a certain store. Tuples and type definitions allow OpenFGA to determine whether a relationship exists between an object and an user.\n" +
+	"\x05Write\x12\x18.fga.v1.WriteRequest\x1a\x19.fga.v1.WriteResponse\"\x8d\x12\x92A\xe6\x11\n" +
+	"\x13Relationship Tuples\x12#Add or delete tuples from the store\x1a\xa2\x11The Write API will transactionally update the tuples for a certain store. Tuples and type definitions allow FGA to determine whether a relationship exists between an object and an user.\n" +
 	"In the body, `writes` adds new tuples and `deletes` removes existing tuples. When deleting a tuple, any `condition` specified with it is ignored.\n" +
 	"The API is not idempotent by default: if, later on, you try to add the same tuple key (even if the `condition` is different), or if you try to delete a non-existing tuple, it will throw an error.\n" +
 	"To allow writes when an identical tuple already exists in the database, set `\"on_duplicate\": \"ignore\"` on the `writes` object.\n" +
@@ -3354,7 +3354,7 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"}\n" +
 	"```\n" +
 	"*\x05Write\x82\xd3\xe4\x93\x02\x1d:\x01*\"\x18/stores/{store_id}/write\x12\xda*\n" +
-	"\x05Check\x12\x18.openfga.v1.CheckRequest\x1a\x19.openfga.v1.CheckResponse\"\x9b*\x92A\xf4)\n" +
+	"\x05Check\x12\x18.fga.v1.CheckRequest\x1a\x19.fga.v1.CheckResponse\"\x9b*\x92A\xf4)\n" +
 	"\x14Relationship Queries\x126Check whether a user is authorized to access an object\x1a\x9c)The Check API returns whether a given user has a relationship with a given object in a given store.\n" +
 	"The `user` field of the request can be a specific target, such as `user:anne`, or a userset (set of users) such as `group:marketing#member` or a type-bound public access `user:*`.\n" +
 	"To arrive at a result, the API uses: an authorization model, explicit tuples written through the Write API, contextual tuples present in the request, and implicit tuples that exist by virtue of applying set theory (such as `document:2021-budget#viewer@document:2021-budget#viewer`; the set of users who are viewers of `document:2021-budget` are the set of users who are the viewers of `document:2021-budget`).\n" +
@@ -3475,12 +3475,12 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"```\n" +
 	"*\x05Check\x82\xd3\xe4\x93\x02\x1d:\x01*\"\x18/stores/{store_id}/check\x12\x8b\x13\n" +
 	"\n" +
-	"BatchCheck\x12\x1d.openfga.v1.BatchCheckRequest\x1a\x1e.openfga.v1.BatchCheckResponse\"\xbd\x12\x92A\x90\x12\n" +
+	"BatchCheck\x12\x1d.fga.v1.BatchCheckRequest\x1a\x1e.fga.v1.BatchCheckResponse\"\xbd\x12\x92A\x90\x12\n" +
 	"\x14Relationship Queries\x125Send a list of `check` operations in a single request\x1a\xb4\x11The `BatchCheck` API functions nearly identically to `Check`, but instead of checking a single user-object relationship BatchCheck accepts a list of relationships to check and returns a map containing `BatchCheckItem` response for each check it received.\n" +
 	"\n" +
 	"An associated `correlation_id` is required for each check in the batch. This ID is used to correlate a check to the appropriate response. It is a string consisting of only alphanumeric characters or hyphens with a maximum length of 36 characters. This `correlation_id` is used to map the result of each check to the item which was checked, so it must be unique for each item in the batch. We recommend using a UUID or ULID as the `correlation_id`, but you can use whatever unique identifier you need as long  as it matches this regex pattern: `^[\\w\\d-]{1,36}$`\n" +
 	"\n" +
-	"NOTE: The maximum number of checks that can be passed in the `BatchCheck` API is configurable via the [OPENFGA_MAX_CHECKS_PER_BATCH_CHECK](https://openfga.dev/docs/getting-started/setup-openfga/configuration#OPENFGA_MAX_CHECKS_PER_BATCH_CHECK) environment variable. If `BatchCheck` is called using the SDK, the SDK can split the batch check requests for you.\n" +
+	"NOTE: The maximum number of checks that can be passed in the `BatchCheck` API is configurable via the [FGA_MAX_CHECKS_PER_BATCH_CHECK](https://fga.dev/docs/getting-started/setup-fga/configuration#FGA_MAX_CHECKS_PER_BATCH_CHECK) environment variable. If `BatchCheck` is called using the SDK, the SDK can split the batch check requests for you.\n" +
 	"\n" +
 	"For more details on how `Check` functions, see the docs for `/check`.\n" +
 	"\n" +
@@ -3529,7 +3529,7 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"```\n" +
 	"*\n" +
 	"BatchCheck\x82\xd3\xe4\x93\x02#:\x01*\"\x1e/stores/{store_id}/batch-check\x12\xda\x1e\n" +
-	"\x06Expand\x12\x19.openfga.v1.ExpandRequest\x1a\x1a.openfga.v1.ExpandResponse\"\x98\x1e\x92A\xf0\x1d\n" +
+	"\x06Expand\x12\x19.fga.v1.ExpandRequest\x1a\x1a.fga.v1.ExpandResponse\"\x98\x1e\x92A\xf0\x1d\n" +
 	"\x14Relationship Queries\x12\x8e\x01Expand all relationships in userset tree format, and following userset rewrite rules.  Useful to reason about and debug a certain relationship\x1a\xbe\x1cThe Expand API will return all users and usersets that have certain relationship with an object in a certain store.\n" +
 	"This is different from the `/stores/{store_id}/read` API in that both users and computed usersets are returned.\n" +
 	"Body parameters `tuple_key.object` and `tuple_key.relation` are all required.\n" +
@@ -3547,7 +3547,7 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"  \"authorization_model_id\": \"01G50QVV17PECNVAHX1GG4Y5NC\"\n" +
 	"}\n" +
 	"```\n" +
-	"OpenFGA's response will be a userset tree of the users and usersets that have read access to the document.\n" +
+	"FGA's response will be a userset tree of the users and usersets that have read access to the document.\n" +
 	"```json\n" +
 	"{\n" +
 	"  \"tree\":{\n" +
@@ -3689,10 +3689,10 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"}\n" +
 	"```\n" +
 	"*\x06Expand\x82\xd3\xe4\x93\x02\x1e:\x01*\"\x19/stores/{store_id}/expand\x12\x82\v\n" +
-	"\x17ReadAuthorizationModels\x12*.openfga.v1.ReadAuthorizationModelsRequest\x1a+.openfga.v1.ReadAuthorizationModelsResponse\"\x8d\n" +
+	"\x17ReadAuthorizationModels\x12*.fga.v1.ReadAuthorizationModelsRequest\x1a+.fga.v1.ReadAuthorizationModelsResponse\"\x8d\n" +
 	"\x92A\xda\t\n" +
 	"\x14Authorization Models\x12:Return all the authorization models for a particular store\x1a\xec\bThe ReadAuthorizationModels API will return all the authorization models for a certain store.\n" +
-	"OpenFGA's response will contain an array of all authorization models, sorted in descending order of creation.\n" +
+	"FGA's response will contain an array of all authorization models, sorted in descending order of creation.\n" +
 	"\n" +
 	"## Example\n" +
 	"Assume that a store's authorization model has been configured twice. To get all the authorization models that have been created in this store, call GET authorization-models. The API will return a response that looks like:\n" +
@@ -3728,7 +3728,7 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"}\n" +
 	"```\n" +
 	"*\x17ReadAuthorizationModels\x82\xd3\xe4\x93\x02)\x12'/stores/{store_id}/authorization-models\x12\x84\v\n" +
-	"\x16ReadAuthorizationModel\x12).openfga.v1.ReadAuthorizationModelRequest\x1a*.openfga.v1.ReadAuthorizationModelResponse\"\x92\n" +
+	"\x16ReadAuthorizationModel\x12).fga.v1.ReadAuthorizationModelRequest\x1a*.fga.v1.ReadAuthorizationModelResponse\"\x92\n" +
 	"\x92A\xda\t\n" +
 	"\x14Authorization Models\x125Return a particular version of an authorization model\x1a\xf2\bThe ReadAuthorizationModel API returns an authorization model by its identifier.\n" +
 	"The response will return the authorization model for the particular version.\n" +
@@ -3772,7 +3772,7 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"```\n" +
 	"In the above example, there are 2 types (`user` and `document`). The `document` type has 2 relations (`writer` and `reader`).*\x16ReadAuthorizationModel\x82\xd3\xe4\x93\x02.\x12,/stores/{store_id}/authorization-models/{id}\x12\xf9\n" +
 	"\n" +
-	"\x17WriteAuthorizationModel\x12*.openfga.v1.WriteAuthorizationModelRequest\x1a+.openfga.v1.WriteAuthorizationModelResponse\"\x84\n" +
+	"\x17WriteAuthorizationModel\x12*.fga.v1.WriteAuthorizationModelRequest\x1a+.fga.v1.WriteAuthorizationModelResponse\"\x84\n" +
 	"\x92A\xce\t\n" +
 	"\x14Authorization Models\x12 Create a new authorization model\x1a\xa8\bThe WriteAuthorizationModel API will add a new authorization model to a store.\n" +
 	"Each item in the `type_definitions` array is a type definition as specified in the field `type_definition`.\n" +
@@ -3812,58 +3812,58 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"  ]\n" +
 	"}\n" +
 	"```\n" +
-	"OpenFGA's response will include the version id for this authorization model, which will look like \n" +
+	"FGA's response will include the version id for this authorization model, which will look like \n" +
 	"```\n" +
 	"{\"authorization_model_id\": \"01G50QVV17PECNVAHX1GG4Y5NC\"}\n" +
 	"```\n" +
 	"*\x17WriteAuthorizationModelJP\n" +
 	"\x03201\x12I\n" +
 	"\x16A successful response.\x12/\n" +
-	"-\x1a+.openfga.v1.WriteAuthorizationModelResponse\x82\xd3\xe4\x93\x02,:\x01*\"'/stores/{store_id}/authorization-models\x12\xef\x04\n" +
-	"\x0fWriteAssertions\x12\".openfga.v1.WriteAssertionsRequest\x1a#.openfga.v1.WriteAssertionsResponse\"\x92\x04\x92A\xcd\x03\n" +
+	"-\x1a+.fga.v1.WriteAuthorizationModelResponse\x82\xd3\xe4\x93\x02,:\x01*\"'/stores/{store_id}/authorization-models\x12\xef\x04\n" +
+	"\x0fWriteAssertions\x12\".fga.v1.WriteAssertionsRequest\x1a#.fga.v1.WriteAssertionsResponse\"\x92\x04\x92A\xcd\x03\n" +
 	"\n" +
 	"Assertions\x12/Upsert assertions for an authorization model ID\x1a\xb2\x02The WriteAssertions API will upsert new assertions for an authorization model id, or overwrite the existing ones. An assertion is an object that contains a tuple key, the expectation of whether a call to the Check API of that tuple key will return true or false, and optionally a list of contextual tuples.*\x0fWriteAssertionsJH\n" +
 	"\x03204\x12A\n" +
 	"\x16A successful response.\x12'\n" +
-	"%\x1a#.openfga.v1.WriteAssertionsResponse\x82\xd3\xe4\x93\x02;:\x01*\x1a6/stores/{store_id}/assertions/{authorization_model_id}\x12\xd3\x02\n" +
-	"\x0eReadAssertions\x12!.openfga.v1.ReadAssertionsRequest\x1a\".openfga.v1.ReadAssertionsResponse\"\xf9\x01\x92A\xb7\x01\n" +
+	"%\x1a#.fga.v1.WriteAssertionsResponse\x82\xd3\xe4\x93\x02;:\x01*\x1a6/stores/{store_id}/assertions/{authorization_model_id}\x12\xd3\x02\n" +
+	"\x0eReadAssertions\x12!.fga.v1.ReadAssertionsRequest\x1a\".fga.v1.ReadAssertionsResponse\"\xf9\x01\x92A\xb7\x01\n" +
 	"\n" +
 	"Assertions\x12-Read assertions for an authorization model ID\x1ajThe ReadAssertions API will return, for a given authorization model id, all the assertions stored for it. *\x0eReadAssertions\x82\xd3\xe4\x93\x028\x126/stores/{store_id}/assertions/{authorization_model_id}\x12\xe3\a\n" +
-	"\vReadChanges\x12\x1e.openfga.v1.ReadChangesRequest\x1a\x1f.openfga.v1.ReadChangesResponse\"\x92\a\x92A\xec\x06\n" +
+	"\vReadChanges\x12\x1e.fga.v1.ReadChangesRequest\x1a\x1f.fga.v1.ReadChangesResponse\"\x92\a\x92A\xec\x06\n" +
 	"\x13Relationship Tuples\x12&Return a list of all the tuple changes\x1a\x9f\x06The ReadChanges API will return a paginated list of tuple changes (additions and deletions) that occurred in a given store, sorted by ascending time. The response will include a continuation token that is used to get the next set of changes. If there are no changes after the provided continuation token, the same token will be returned in order for it to be used when new changes are recorded. If the store never had any tuples added or removed, this token will be empty.\n" +
 	"You can use the `type` parameter to only get the list of tuple changes that affect objects of that type.\n" +
 	"When reading a write tuple change, if it was conditioned, the condition will be returned.\n" +
 	"When reading a delete tuple change, the condition will NOT be returned regardless of whether it was originally conditioned or not.\n" +
 	"*\vReadChanges\x82\xd3\xe4\x93\x02\x1c\x12\x1a/stores/{store_id}/changes\x12\xbb\x02\n" +
-	"\vCreateStore\x12\x1e.openfga.v1.CreateStoreRequest\x1a\x1f.openfga.v1.CreateStoreResponse\"\xea\x01\x92A\xd4\x01\n" +
-	"\x06Stores\x12\x0eCreate a store\x1agCreate a unique OpenFGA store which will be used to store authorization models and relationship tuples.*\vCreateStoreJD\n" +
+	"\vCreateStore\x12\x1e.fga.v1.CreateStoreRequest\x1a\x1f.fga.v1.CreateStoreResponse\"\xea\x01\x92A\xd4\x01\n" +
+	"\x06Stores\x12\x0eCreate a store\x1agCreate a unique FGA store which will be used to store authorization models and relationship tuples.*\vCreateStoreJD\n" +
 	"\x03201\x12=\n" +
 	"\x16A successful response.\x12#\n" +
-	"!\x1a\x1f.openfga.v1.CreateStoreResponse\x82\xd3\xe4\x93\x02\f:\x01*\"\a/stores\x12\x8e\x02\n" +
-	"\vUpdateStore\x12\x1e.openfga.v1.UpdateStoreRequest\x1a\x1f.openfga.v1.UpdateStoreResponse\"\xbd\x01\x92A\x87\x01\n" +
+	"!\x1a\x1f.fga.v1.CreateStoreResponse\x82\xd3\xe4\x93\x02\f:\x01*\"\a/stores\x12\x8e\x02\n" +
+	"\vUpdateStore\x12\x1e.fga.v1.UpdateStoreRequest\x1a\x1f.fga.v1.UpdateStoreResponse\"\xbd\x01\x92A\x87\x01\n" +
 	"\x06Stores\x12\x0eUpdate a store\x1a\x1aUpdates an existing store.*\vUpdateStoreJD\n" +
 	"\x03200\x12=\n" +
 	"\x16A successful response.\x12#\n" +
-	"!\x1a\x1f.openfga.v1.UpdateStoreResponse\xfa\xd2\xe4\x93\x02\x0f\x12\rUNIMPLEMENTED\x82\xd3\xe4\x93\x02\x17:\x01*2\x12/stores/{store_id}\x12\xd2\x02\n" +
-	"\vDeleteStore\x12\x1e.openfga.v1.DeleteStoreRequest\x1a\x1f.openfga.v1.DeleteStoreResponse\"\x81\x02\x92A\xe3\x01\n" +
-	"\x06Stores\x12\x0eDelete a store\x1avDelete an OpenFGA store. This does not delete the data associated with the store, like tuples or authorization models.*\vDeleteStoreJD\n" +
+	"!\x1a\x1f.fga.v1.UpdateStoreResponse\xfa\xd2\xe4\x93\x02\x0f\x12\rUNIMPLEMENTED\x82\xd3\xe4\x93\x02\x17:\x01*2\x12/stores/{store_id}\x12\xd2\x02\n" +
+	"\vDeleteStore\x12\x1e.fga.v1.DeleteStoreRequest\x1a\x1f.fga.v1.DeleteStoreResponse\"\x81\x02\x92A\xe3\x01\n" +
+	"\x06Stores\x12\x0eDelete a store\x1avDelete an FGA store. This does not delete the data associated with the store, like tuples or authorization models.*\vDeleteStoreJD\n" +
 	"\x03204\x12=\n" +
 	"\x16A successful response.\x12#\n" +
-	"!\x1a\x1f.openfga.v1.DeleteStoreResponse\x82\xd3\xe4\x93\x02\x14*\x12/stores/{store_id}\x12\xaf\x01\n" +
-	"\bGetStore\x12\x1b.openfga.v1.GetStoreRequest\x1a\x1c.openfga.v1.GetStoreResponse\"h\x92AK\n" +
-	"\x06Stores\x12\vGet a store\x1a*Returns an OpenFGA store by its identifier*\bGetStore\x82\xd3\xe4\x93\x02\x14\x12\x12/stores/{store_id}\x12\xa9\x02\n" +
+	"!\x1a\x1f.fga.v1.DeleteStoreResponse\x82\xd3\xe4\x93\x02\x14*\x12/stores/{store_id}\x12\xaf\x01\n" +
+	"\bGetStore\x12\x1b.fga.v1.GetStoreRequest\x1a\x1c.fga.v1.GetStoreResponse\"h\x92AK\n" +
+	"\x06Stores\x12\vGet a store\x1a*Returns an FGA store by its identifier*\bGetStore\x82\xd3\xe4\x93\x02\x14\x12\x12/stores/{store_id}\x12\xa9\x02\n" +
 	"\n" +
-	"ListStores\x12\x1d.openfga.v1.ListStoresRequest\x1a\x1e.openfga.v1.ListStoresResponse\"\xdb\x01\x92A\xc8\x01\n" +
-	"\x06Stores\x12\x0fList all stores\x1a\xa0\x01Returns a paginated list of OpenFGA stores and a continuation token to get additional stores.\n" +
+	"ListStores\x12\x1d.fga.v1.ListStoresRequest\x1a\x1e.fga.v1.ListStoresResponse\"\xdb\x01\x92A\xc8\x01\n" +
+	"\x06Stores\x12\x0fList all stores\x1a\xa0\x01Returns a paginated list of FGA stores and a continuation token to get additional stores.\n" +
 	"The continuation token will be empty if there are no more stores.\n" +
 	"*\n" +
 	"ListStores\x82\xd3\xe4\x93\x02\t\x12\a/stores\x12\xf1\x04\n" +
-	"\x13StreamedListObjects\x12&.openfga.v1.StreamedListObjectsRequest\x1a'.openfga.v1.StreamedListObjectsResponse\"\x86\x04\x92A\xcf\x03\n" +
+	"\x13StreamedListObjects\x12&.fga.v1.StreamedListObjectsRequest\x1a'.fga.v1.StreamedListObjectsResponse\"\x86\x04\x92A\xcf\x03\n" +
 	"\x14Relationship Queries\x12FStream all objects of the given type that the user has a relation with\x1a\xd9\x02The Streamed ListObjects API is very similar to the the ListObjects API, with two differences: \n" +
 	"1. Instead of collecting all objects before returning a response, it streams them to the client as they are collected. \n" +
-	"2. The number of results returned is only limited by the execution timeout specified in the flag OPENFGA_LIST_OBJECTS_DEADLINE. \n" +
+	"2. The number of results returned is only limited by the execution timeout specified in the flag FGA_LIST_OBJECTS_DEADLINE. \n" +
 	"*\x13StreamedListObjects\x82\xd3\xe4\x93\x02-:\x01*\"(/stores/{store_id}/streamed-list-objects0\x01\x12\xdd\x11\n" +
-	"\vListObjects\x12\x1e.openfga.v1.ListObjectsRequest\x1a\x1f.openfga.v1.ListObjectsResponse\"\x8c\x11\x92A\xde\x10\n" +
+	"\vListObjects\x12\x1e.fga.v1.ListObjectsRequest\x1a\x1f.fga.v1.ListObjectsResponse\"\x8c\x11\x92A\xde\x10\n" +
 	"\x14Relationship Queries\x12DList all objects of the given type that the user has a relation with\x1a\xf2\x0fThe ListObjects API returns a list of all the objects of the given type that the user has a relation with.\n" +
 	" To arrive at a result, the API uses: an authorization model, explicit tuples written through the Write API, contextual tuples present in the request, and implicit tuples that exist by virtue of applying set theory (such as `document:2021-budget#viewer@document:2021-budget#viewer`; the set of users who are viewers of `document:2021-budget` are the set of users who are the viewers of `document:2021-budget`).\n" +
 	"An `authorization_model_id` may be specified in the body. If it is not specified, the latest authorization model ID will be used. It is strongly recommended to specify authorization model id for better performance.\n" +
@@ -3871,9 +3871,9 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"You may also provide a `context` object that will be used to evaluate the conditioned tuples in the system. It is strongly recommended to provide a value for all the input parameters of all the conditions, to ensure that all tuples be evaluated correctly.\n" +
 	"By default, the Check API caches results for a short time to optimize performance. You may specify a value of `HIGHER_CONSISTENCY` for the optional `consistency` parameter in the body to inform the server that higher conisistency is preferred at the expense of increased latency. Consideration should be given to the increased latency if requesting higher consistency.\n" +
 	"The response will contain the related objects in an array in the \"objects\" field of the response and they will be strings in the object format `<type>:<id>` (e.g. \"document:roadmap\").\n" +
-	"The number of objects in the response array will be limited by the execution timeout specified in the flag OPENFGA_LIST_OBJECTS_DEADLINE and by the upper bound specified in the flag OPENFGA_LIST_OBJECTS_MAX_RESULTS, whichever is hit first.\n" +
+	"The number of objects in the response array will be limited by the execution timeout specified in the flag FGA_LIST_OBJECTS_DEADLINE and by the upper bound specified in the flag FGA_LIST_OBJECTS_MAX_RESULTS, whichever is hit first.\n" +
 	"The objects given will not be sorted, and therefore two identical calls can give a given different set of objects.*\vListObjects\x82\xd3\xe4\x93\x02$:\x01*\"\x1f/stores/{store_id}/list-objects\x12\xe5\x11\n" +
-	"\tListUsers\x12\x1c.openfga.v1.ListUsersRequest\x1a\x1d.openfga.v1.ListUsersResponse\"\x9a\x11\x92A\xee\x10\n" +
+	"\tListUsers\x12\x1c.fga.v1.ListUsersRequest\x1a\x1d.fga.v1.ListUsersResponse\"\x9a\x11\x92A\xee\x10\n" +
 	"\x14Relationship Queries\x12]List the users matching the provided filter who have a certain relation to a particular type.\x1a\xeb\x0fThe ListUsers API returns a list of all the users of a specific type that have a relation to a given object.\n" +
 	" To arrive at a result, the API uses: an authorization model, explicit tuples written through the Write API, contextual tuples present in the request, and implicit tuples that exist by virtue of applying set theory (such as `document:2021-budget#viewer@document:2021-budget#viewer`; the set of users who are viewers of `document:2021-budget` are the set of users who are the viewers of `document:2021-budget`).\n" +
 	"An `authorization_model_id` may be specified in the body. If it is not specified, the latest authorization model ID will be used. It is strongly recommended to specify authorization model id for better performance.\n" +
@@ -3882,198 +3882,198 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"The response will contain the related users in an array in the \"users\" field of the response. These results may include specific objects, usersets \n" +
 	"or type-bound public access. Each of these types of results is encoded in its own type and not represented as a string.In cases where a type-bound public access result is returned (e.g. `user:*`), it cannot be inferred that all subjects\n" +
 	"of that type have a relation to the object; it is possible that negations exist and checks should still be queried\n" +
-	"on individual subjects to ensure access to that document.The number of users in the response array will be limited by the execution timeout specified in the flag OPENFGA_LIST_USERS_DEADLINE and by the upper bound specified in the flag OPENFGA_LIST_USERS_MAX_RESULTS, whichever is hit first.\n" +
+	"on individual subjects to ensure access to that document.The number of users in the response array will be limited by the execution timeout specified in the flag FGA_LIST_USERS_DEADLINE and by the upper bound specified in the flag FGA_LIST_USERS_MAX_RESULTS, whichever is hit first.\n" +
 	"The returned users will not be sorted, and therefore two identical calls may yield different sets of users.*\tListUsers\x82\xd3\xe4\x93\x02\":\x01*\"\x1d/stores/{store_id}/list-usersB\xa1\x01\n" +
-	"\x0ecom.openfga.v1B\x13OpenfgaServiceProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.fga.v1B\x13OpenfgaServiceProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 
 var (
-	file_openfga_v1_openfga_service_proto_rawDescOnce sync.Once
-	file_openfga_v1_openfga_service_proto_rawDescData []byte
+	file_fga_v1_fga_service_proto_rawDescOnce sync.Once
+	file_fga_v1_fga_service_proto_rawDescData []byte
 )
 
-func file_openfga_v1_openfga_service_proto_rawDescGZIP() []byte {
-	file_openfga_v1_openfga_service_proto_rawDescOnce.Do(func() {
-		file_openfga_v1_openfga_service_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_openfga_v1_openfga_service_proto_rawDesc), len(file_openfga_v1_openfga_service_proto_rawDesc)))
+func file_fga_v1_fga_service_proto_rawDescGZIP() []byte {
+	file_fga_v1_fga_service_proto_rawDescOnce.Do(func() {
+		file_fga_v1_fga_service_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_fga_v1_fga_service_proto_rawDesc), len(file_fga_v1_fga_service_proto_rawDesc)))
 	})
-	return file_openfga_v1_openfga_service_proto_rawDescData
+	return file_fga_v1_fga_service_proto_rawDescData
 }
 
-var file_openfga_v1_openfga_service_proto_msgTypes = make([]protoimpl.MessageInfo, 51)
-var file_openfga_v1_openfga_service_proto_goTypes = []any{
-	(*ListObjectsRequest)(nil),              // 0: openfga.v1.ListObjectsRequest
-	(*ListObjectsResponse)(nil),             // 1: openfga.v1.ListObjectsResponse
-	(*ListUsersRequest)(nil),                // 2: openfga.v1.ListUsersRequest
-	(*ListUsersResponse)(nil),               // 3: openfga.v1.ListUsersResponse
-	(*StreamedListObjectsRequest)(nil),      // 4: openfga.v1.StreamedListObjectsRequest
-	(*StreamedListObjectsResponse)(nil),     // 5: openfga.v1.StreamedListObjectsResponse
-	(*ReadRequest)(nil),                     // 6: openfga.v1.ReadRequest
-	(*ReadRequestTupleKey)(nil),             // 7: openfga.v1.ReadRequestTupleKey
-	(*ReadResponse)(nil),                    // 8: openfga.v1.ReadResponse
-	(*WriteRequestWrites)(nil),              // 9: openfga.v1.WriteRequestWrites
-	(*WriteRequestDeletes)(nil),             // 10: openfga.v1.WriteRequestDeletes
-	(*WriteRequest)(nil),                    // 11: openfga.v1.WriteRequest
-	(*WriteResponse)(nil),                   // 12: openfga.v1.WriteResponse
-	(*CheckRequest)(nil),                    // 13: openfga.v1.CheckRequest
-	(*CheckRequestTupleKey)(nil),            // 14: openfga.v1.CheckRequestTupleKey
-	(*CheckResponse)(nil),                   // 15: openfga.v1.CheckResponse
-	(*BatchCheckRequest)(nil),               // 16: openfga.v1.BatchCheckRequest
-	(*BatchCheckItem)(nil),                  // 17: openfga.v1.BatchCheckItem
-	(*BatchCheckResponse)(nil),              // 18: openfga.v1.BatchCheckResponse
-	(*BatchCheckSingleResult)(nil),          // 19: openfga.v1.BatchCheckSingleResult
-	(*CheckError)(nil),                      // 20: openfga.v1.CheckError
-	(*ExpandRequest)(nil),                   // 21: openfga.v1.ExpandRequest
-	(*ExpandRequestTupleKey)(nil),           // 22: openfga.v1.ExpandRequestTupleKey
-	(*ExpandResponse)(nil),                  // 23: openfga.v1.ExpandResponse
-	(*ReadAuthorizationModelRequest)(nil),   // 24: openfga.v1.ReadAuthorizationModelRequest
-	(*ReadAuthorizationModelResponse)(nil),  // 25: openfga.v1.ReadAuthorizationModelResponse
-	(*WriteAuthorizationModelRequest)(nil),  // 26: openfga.v1.WriteAuthorizationModelRequest
-	(*WriteAuthorizationModelResponse)(nil), // 27: openfga.v1.WriteAuthorizationModelResponse
-	(*ReadAuthorizationModelsRequest)(nil),  // 28: openfga.v1.ReadAuthorizationModelsRequest
-	(*ReadAuthorizationModelsResponse)(nil), // 29: openfga.v1.ReadAuthorizationModelsResponse
-	(*WriteAssertionsRequest)(nil),          // 30: openfga.v1.WriteAssertionsRequest
-	(*WriteAssertionsResponse)(nil),         // 31: openfga.v1.WriteAssertionsResponse
-	(*ReadAssertionsRequest)(nil),           // 32: openfga.v1.ReadAssertionsRequest
-	(*ReadAssertionsResponse)(nil),          // 33: openfga.v1.ReadAssertionsResponse
-	(*ReadChangesRequest)(nil),              // 34: openfga.v1.ReadChangesRequest
-	(*ReadChangesResponse)(nil),             // 35: openfga.v1.ReadChangesResponse
-	(*CreateStoreRequest)(nil),              // 36: openfga.v1.CreateStoreRequest
-	(*CreateStoreResponse)(nil),             // 37: openfga.v1.CreateStoreResponse
-	(*UpdateStoreRequest)(nil),              // 38: openfga.v1.UpdateStoreRequest
-	(*UpdateStoreResponse)(nil),             // 39: openfga.v1.UpdateStoreResponse
-	(*DeleteStoreRequest)(nil),              // 40: openfga.v1.DeleteStoreRequest
-	(*DeleteStoreResponse)(nil),             // 41: openfga.v1.DeleteStoreResponse
-	(*GetStoreRequest)(nil),                 // 42: openfga.v1.GetStoreRequest
-	(*GetStoreResponse)(nil),                // 43: openfga.v1.GetStoreResponse
-	(*ListStoresRequest)(nil),               // 44: openfga.v1.ListStoresRequest
-	(*ListStoresResponse)(nil),              // 45: openfga.v1.ListStoresResponse
-	(*AssertionTupleKey)(nil),               // 46: openfga.v1.AssertionTupleKey
-	(*Assertion)(nil),                       // 47: openfga.v1.Assertion
-	(*Assertions)(nil),                      // 48: openfga.v1.Assertions
-	nil,                                     // 49: openfga.v1.BatchCheckResponse.ResultEntry
-	nil,                                     // 50: openfga.v1.WriteAuthorizationModelRequest.ConditionsEntry
-	(*ContextualTupleKeys)(nil),             // 51: openfga.v1.ContextualTupleKeys
+var file_fga_v1_fga_service_proto_msgTypes = make([]protoimpl.MessageInfo, 51)
+var file_fga_v1_fga_service_proto_goTypes = []any{
+	(*ListObjectsRequest)(nil),              // 0: fga.v1.ListObjectsRequest
+	(*ListObjectsResponse)(nil),             // 1: fga.v1.ListObjectsResponse
+	(*ListUsersRequest)(nil),                // 2: fga.v1.ListUsersRequest
+	(*ListUsersResponse)(nil),               // 3: fga.v1.ListUsersResponse
+	(*StreamedListObjectsRequest)(nil),      // 4: fga.v1.StreamedListObjectsRequest
+	(*StreamedListObjectsResponse)(nil),     // 5: fga.v1.StreamedListObjectsResponse
+	(*ReadRequest)(nil),                     // 6: fga.v1.ReadRequest
+	(*ReadRequestTupleKey)(nil),             // 7: fga.v1.ReadRequestTupleKey
+	(*ReadResponse)(nil),                    // 8: fga.v1.ReadResponse
+	(*WriteRequestWrites)(nil),              // 9: fga.v1.WriteRequestWrites
+	(*WriteRequestDeletes)(nil),             // 10: fga.v1.WriteRequestDeletes
+	(*WriteRequest)(nil),                    // 11: fga.v1.WriteRequest
+	(*WriteResponse)(nil),                   // 12: fga.v1.WriteResponse
+	(*CheckRequest)(nil),                    // 13: fga.v1.CheckRequest
+	(*CheckRequestTupleKey)(nil),            // 14: fga.v1.CheckRequestTupleKey
+	(*CheckResponse)(nil),                   // 15: fga.v1.CheckResponse
+	(*BatchCheckRequest)(nil),               // 16: fga.v1.BatchCheckRequest
+	(*BatchCheckItem)(nil),                  // 17: fga.v1.BatchCheckItem
+	(*BatchCheckResponse)(nil),              // 18: fga.v1.BatchCheckResponse
+	(*BatchCheckSingleResult)(nil),          // 19: fga.v1.BatchCheckSingleResult
+	(*CheckError)(nil),                      // 20: fga.v1.CheckError
+	(*ExpandRequest)(nil),                   // 21: fga.v1.ExpandRequest
+	(*ExpandRequestTupleKey)(nil),           // 22: fga.v1.ExpandRequestTupleKey
+	(*ExpandResponse)(nil),                  // 23: fga.v1.ExpandResponse
+	(*ReadAuthorizationModelRequest)(nil),   // 24: fga.v1.ReadAuthorizationModelRequest
+	(*ReadAuthorizationModelResponse)(nil),  // 25: fga.v1.ReadAuthorizationModelResponse
+	(*WriteAuthorizationModelRequest)(nil),  // 26: fga.v1.WriteAuthorizationModelRequest
+	(*WriteAuthorizationModelResponse)(nil), // 27: fga.v1.WriteAuthorizationModelResponse
+	(*ReadAuthorizationModelsRequest)(nil),  // 28: fga.v1.ReadAuthorizationModelsRequest
+	(*ReadAuthorizationModelsResponse)(nil), // 29: fga.v1.ReadAuthorizationModelsResponse
+	(*WriteAssertionsRequest)(nil),          // 30: fga.v1.WriteAssertionsRequest
+	(*WriteAssertionsResponse)(nil),         // 31: fga.v1.WriteAssertionsResponse
+	(*ReadAssertionsRequest)(nil),           // 32: fga.v1.ReadAssertionsRequest
+	(*ReadAssertionsResponse)(nil),          // 33: fga.v1.ReadAssertionsResponse
+	(*ReadChangesRequest)(nil),              // 34: fga.v1.ReadChangesRequest
+	(*ReadChangesResponse)(nil),             // 35: fga.v1.ReadChangesResponse
+	(*CreateStoreRequest)(nil),              // 36: fga.v1.CreateStoreRequest
+	(*CreateStoreResponse)(nil),             // 37: fga.v1.CreateStoreResponse
+	(*UpdateStoreRequest)(nil),              // 38: fga.v1.UpdateStoreRequest
+	(*UpdateStoreResponse)(nil),             // 39: fga.v1.UpdateStoreResponse
+	(*DeleteStoreRequest)(nil),              // 40: fga.v1.DeleteStoreRequest
+	(*DeleteStoreResponse)(nil),             // 41: fga.v1.DeleteStoreResponse
+	(*GetStoreRequest)(nil),                 // 42: fga.v1.GetStoreRequest
+	(*GetStoreResponse)(nil),                // 43: fga.v1.GetStoreResponse
+	(*ListStoresRequest)(nil),               // 44: fga.v1.ListStoresRequest
+	(*ListStoresResponse)(nil),              // 45: fga.v1.ListStoresResponse
+	(*AssertionTupleKey)(nil),               // 46: fga.v1.AssertionTupleKey
+	(*Assertion)(nil),                       // 47: fga.v1.Assertion
+	(*Assertions)(nil),                      // 48: fga.v1.Assertions
+	nil,                                     // 49: fga.v1.BatchCheckResponse.ResultEntry
+	nil,                                     // 50: fga.v1.WriteAuthorizationModelRequest.ConditionsEntry
+	(*ContextualTupleKeys)(nil),             // 51: fga.v1.ContextualTupleKeys
 	(*structpb.Struct)(nil),                 // 52: google.protobuf.Struct
-	(ConsistencyPreference)(0),              // 53: openfga.v1.ConsistencyPreference
-	(*Object)(nil),                          // 54: openfga.v1.Object
-	(*UserTypeFilter)(nil),                  // 55: openfga.v1.UserTypeFilter
-	(*TupleKey)(nil),                        // 56: openfga.v1.TupleKey
-	(*User)(nil),                            // 57: openfga.v1.User
+	(ConsistencyPreference)(0),              // 53: fga.v1.ConsistencyPreference
+	(*Object)(nil),                          // 54: fga.v1.Object
+	(*UserTypeFilter)(nil),                  // 55: fga.v1.UserTypeFilter
+	(*TupleKey)(nil),                        // 56: fga.v1.TupleKey
+	(*User)(nil),                            // 57: fga.v1.User
 	(*wrapperspb.Int32Value)(nil),           // 58: google.protobuf.Int32Value
-	(*Tuple)(nil),                           // 59: openfga.v1.Tuple
-	(*TupleKeyWithoutCondition)(nil),        // 60: openfga.v1.TupleKeyWithoutCondition
-	(ErrorCode)(0),                          // 61: openfga.v1.ErrorCode
-	(InternalErrorCode)(0),                  // 62: openfga.v1.InternalErrorCode
-	(*UsersetTree)(nil),                     // 63: openfga.v1.UsersetTree
-	(*AuthorizationModel)(nil),              // 64: openfga.v1.AuthorizationModel
-	(*TypeDefinition)(nil),                  // 65: openfga.v1.TypeDefinition
+	(*Tuple)(nil),                           // 59: fga.v1.Tuple
+	(*TupleKeyWithoutCondition)(nil),        // 60: fga.v1.TupleKeyWithoutCondition
+	(ErrorCode)(0),                          // 61: fga.v1.ErrorCode
+	(InternalErrorCode)(0),                  // 62: fga.v1.InternalErrorCode
+	(*UsersetTree)(nil),                     // 63: fga.v1.UsersetTree
+	(*AuthorizationModel)(nil),              // 64: fga.v1.AuthorizationModel
+	(*TypeDefinition)(nil),                  // 65: fga.v1.TypeDefinition
 	(*timestamppb.Timestamp)(nil),           // 66: google.protobuf.Timestamp
-	(*TupleChange)(nil),                     // 67: openfga.v1.TupleChange
-	(*Store)(nil),                           // 68: openfga.v1.Store
-	(*Condition)(nil),                       // 69: openfga.v1.Condition
+	(*TupleChange)(nil),                     // 67: fga.v1.TupleChange
+	(*Store)(nil),                           // 68: fga.v1.Store
+	(*Condition)(nil),                       // 69: fga.v1.Condition
 }
-var file_openfga_v1_openfga_service_proto_depIdxs = []int32{
-	51, // 0: openfga.v1.ListObjectsRequest.contextual_tuples:type_name -> openfga.v1.ContextualTupleKeys
-	52, // 1: openfga.v1.ListObjectsRequest.context:type_name -> google.protobuf.Struct
-	53, // 2: openfga.v1.ListObjectsRequest.consistency:type_name -> openfga.v1.ConsistencyPreference
-	54, // 3: openfga.v1.ListUsersRequest.object:type_name -> openfga.v1.Object
-	55, // 4: openfga.v1.ListUsersRequest.user_filters:type_name -> openfga.v1.UserTypeFilter
-	56, // 5: openfga.v1.ListUsersRequest.contextual_tuples:type_name -> openfga.v1.TupleKey
-	52, // 6: openfga.v1.ListUsersRequest.context:type_name -> google.protobuf.Struct
-	53, // 7: openfga.v1.ListUsersRequest.consistency:type_name -> openfga.v1.ConsistencyPreference
-	57, // 8: openfga.v1.ListUsersResponse.users:type_name -> openfga.v1.User
-	51, // 9: openfga.v1.StreamedListObjectsRequest.contextual_tuples:type_name -> openfga.v1.ContextualTupleKeys
-	52, // 10: openfga.v1.StreamedListObjectsRequest.context:type_name -> google.protobuf.Struct
-	53, // 11: openfga.v1.StreamedListObjectsRequest.consistency:type_name -> openfga.v1.ConsistencyPreference
-	7,  // 12: openfga.v1.ReadRequest.tuple_key:type_name -> openfga.v1.ReadRequestTupleKey
-	58, // 13: openfga.v1.ReadRequest.page_size:type_name -> google.protobuf.Int32Value
-	53, // 14: openfga.v1.ReadRequest.consistency:type_name -> openfga.v1.ConsistencyPreference
-	59, // 15: openfga.v1.ReadResponse.tuples:type_name -> openfga.v1.Tuple
-	56, // 16: openfga.v1.WriteRequestWrites.tuple_keys:type_name -> openfga.v1.TupleKey
-	60, // 17: openfga.v1.WriteRequestDeletes.tuple_keys:type_name -> openfga.v1.TupleKeyWithoutCondition
-	9,  // 18: openfga.v1.WriteRequest.writes:type_name -> openfga.v1.WriteRequestWrites
-	10, // 19: openfga.v1.WriteRequest.deletes:type_name -> openfga.v1.WriteRequestDeletes
-	14, // 20: openfga.v1.CheckRequest.tuple_key:type_name -> openfga.v1.CheckRequestTupleKey
-	51, // 21: openfga.v1.CheckRequest.contextual_tuples:type_name -> openfga.v1.ContextualTupleKeys
-	52, // 22: openfga.v1.CheckRequest.context:type_name -> google.protobuf.Struct
-	53, // 23: openfga.v1.CheckRequest.consistency:type_name -> openfga.v1.ConsistencyPreference
-	17, // 24: openfga.v1.BatchCheckRequest.checks:type_name -> openfga.v1.BatchCheckItem
-	53, // 25: openfga.v1.BatchCheckRequest.consistency:type_name -> openfga.v1.ConsistencyPreference
-	14, // 26: openfga.v1.BatchCheckItem.tuple_key:type_name -> openfga.v1.CheckRequestTupleKey
-	51, // 27: openfga.v1.BatchCheckItem.contextual_tuples:type_name -> openfga.v1.ContextualTupleKeys
-	52, // 28: openfga.v1.BatchCheckItem.context:type_name -> google.protobuf.Struct
-	49, // 29: openfga.v1.BatchCheckResponse.result:type_name -> openfga.v1.BatchCheckResponse.ResultEntry
-	20, // 30: openfga.v1.BatchCheckSingleResult.error:type_name -> openfga.v1.CheckError
-	61, // 31: openfga.v1.CheckError.input_error:type_name -> openfga.v1.ErrorCode
-	62, // 32: openfga.v1.CheckError.internal_error:type_name -> openfga.v1.InternalErrorCode
-	22, // 33: openfga.v1.ExpandRequest.tuple_key:type_name -> openfga.v1.ExpandRequestTupleKey
-	53, // 34: openfga.v1.ExpandRequest.consistency:type_name -> openfga.v1.ConsistencyPreference
-	51, // 35: openfga.v1.ExpandRequest.contextual_tuples:type_name -> openfga.v1.ContextualTupleKeys
-	63, // 36: openfga.v1.ExpandResponse.tree:type_name -> openfga.v1.UsersetTree
-	64, // 37: openfga.v1.ReadAuthorizationModelResponse.authorization_model:type_name -> openfga.v1.AuthorizationModel
-	65, // 38: openfga.v1.WriteAuthorizationModelRequest.type_definitions:type_name -> openfga.v1.TypeDefinition
-	50, // 39: openfga.v1.WriteAuthorizationModelRequest.conditions:type_name -> openfga.v1.WriteAuthorizationModelRequest.ConditionsEntry
-	58, // 40: openfga.v1.ReadAuthorizationModelsRequest.page_size:type_name -> google.protobuf.Int32Value
-	64, // 41: openfga.v1.ReadAuthorizationModelsResponse.authorization_models:type_name -> openfga.v1.AuthorizationModel
-	47, // 42: openfga.v1.WriteAssertionsRequest.assertions:type_name -> openfga.v1.Assertion
-	47, // 43: openfga.v1.ReadAssertionsResponse.assertions:type_name -> openfga.v1.Assertion
-	58, // 44: openfga.v1.ReadChangesRequest.page_size:type_name -> google.protobuf.Int32Value
-	66, // 45: openfga.v1.ReadChangesRequest.start_time:type_name -> google.protobuf.Timestamp
-	67, // 46: openfga.v1.ReadChangesResponse.changes:type_name -> openfga.v1.TupleChange
-	66, // 47: openfga.v1.CreateStoreResponse.created_at:type_name -> google.protobuf.Timestamp
-	66, // 48: openfga.v1.CreateStoreResponse.updated_at:type_name -> google.protobuf.Timestamp
-	66, // 49: openfga.v1.UpdateStoreResponse.created_at:type_name -> google.protobuf.Timestamp
-	66, // 50: openfga.v1.UpdateStoreResponse.updated_at:type_name -> google.protobuf.Timestamp
-	66, // 51: openfga.v1.GetStoreResponse.created_at:type_name -> google.protobuf.Timestamp
-	66, // 52: openfga.v1.GetStoreResponse.updated_at:type_name -> google.protobuf.Timestamp
-	66, // 53: openfga.v1.GetStoreResponse.deleted_at:type_name -> google.protobuf.Timestamp
-	58, // 54: openfga.v1.ListStoresRequest.page_size:type_name -> google.protobuf.Int32Value
-	68, // 55: openfga.v1.ListStoresResponse.stores:type_name -> openfga.v1.Store
-	46, // 56: openfga.v1.Assertion.tuple_key:type_name -> openfga.v1.AssertionTupleKey
-	56, // 57: openfga.v1.Assertion.contextual_tuples:type_name -> openfga.v1.TupleKey
-	52, // 58: openfga.v1.Assertion.context:type_name -> google.protobuf.Struct
-	47, // 59: openfga.v1.Assertions.assertions:type_name -> openfga.v1.Assertion
-	19, // 60: openfga.v1.BatchCheckResponse.ResultEntry.value:type_name -> openfga.v1.BatchCheckSingleResult
-	69, // 61: openfga.v1.WriteAuthorizationModelRequest.ConditionsEntry.value:type_name -> openfga.v1.Condition
-	6,  // 62: openfga.v1.OpenFGAService.Read:input_type -> openfga.v1.ReadRequest
-	11, // 63: openfga.v1.OpenFGAService.Write:input_type -> openfga.v1.WriteRequest
-	13, // 64: openfga.v1.OpenFGAService.Check:input_type -> openfga.v1.CheckRequest
-	16, // 65: openfga.v1.OpenFGAService.BatchCheck:input_type -> openfga.v1.BatchCheckRequest
-	21, // 66: openfga.v1.OpenFGAService.Expand:input_type -> openfga.v1.ExpandRequest
-	28, // 67: openfga.v1.OpenFGAService.ReadAuthorizationModels:input_type -> openfga.v1.ReadAuthorizationModelsRequest
-	24, // 68: openfga.v1.OpenFGAService.ReadAuthorizationModel:input_type -> openfga.v1.ReadAuthorizationModelRequest
-	26, // 69: openfga.v1.OpenFGAService.WriteAuthorizationModel:input_type -> openfga.v1.WriteAuthorizationModelRequest
-	30, // 70: openfga.v1.OpenFGAService.WriteAssertions:input_type -> openfga.v1.WriteAssertionsRequest
-	32, // 71: openfga.v1.OpenFGAService.ReadAssertions:input_type -> openfga.v1.ReadAssertionsRequest
-	34, // 72: openfga.v1.OpenFGAService.ReadChanges:input_type -> openfga.v1.ReadChangesRequest
-	36, // 73: openfga.v1.OpenFGAService.CreateStore:input_type -> openfga.v1.CreateStoreRequest
-	38, // 74: openfga.v1.OpenFGAService.UpdateStore:input_type -> openfga.v1.UpdateStoreRequest
-	40, // 75: openfga.v1.OpenFGAService.DeleteStore:input_type -> openfga.v1.DeleteStoreRequest
-	42, // 76: openfga.v1.OpenFGAService.GetStore:input_type -> openfga.v1.GetStoreRequest
-	44, // 77: openfga.v1.OpenFGAService.ListStores:input_type -> openfga.v1.ListStoresRequest
-	4,  // 78: openfga.v1.OpenFGAService.StreamedListObjects:input_type -> openfga.v1.StreamedListObjectsRequest
-	0,  // 79: openfga.v1.OpenFGAService.ListObjects:input_type -> openfga.v1.ListObjectsRequest
-	2,  // 80: openfga.v1.OpenFGAService.ListUsers:input_type -> openfga.v1.ListUsersRequest
-	8,  // 81: openfga.v1.OpenFGAService.Read:output_type -> openfga.v1.ReadResponse
-	12, // 82: openfga.v1.OpenFGAService.Write:output_type -> openfga.v1.WriteResponse
-	15, // 83: openfga.v1.OpenFGAService.Check:output_type -> openfga.v1.CheckResponse
-	18, // 84: openfga.v1.OpenFGAService.BatchCheck:output_type -> openfga.v1.BatchCheckResponse
-	23, // 85: openfga.v1.OpenFGAService.Expand:output_type -> openfga.v1.ExpandResponse
-	29, // 86: openfga.v1.OpenFGAService.ReadAuthorizationModels:output_type -> openfga.v1.ReadAuthorizationModelsResponse
-	25, // 87: openfga.v1.OpenFGAService.ReadAuthorizationModel:output_type -> openfga.v1.ReadAuthorizationModelResponse
-	27, // 88: openfga.v1.OpenFGAService.WriteAuthorizationModel:output_type -> openfga.v1.WriteAuthorizationModelResponse
-	31, // 89: openfga.v1.OpenFGAService.WriteAssertions:output_type -> openfga.v1.WriteAssertionsResponse
-	33, // 90: openfga.v1.OpenFGAService.ReadAssertions:output_type -> openfga.v1.ReadAssertionsResponse
-	35, // 91: openfga.v1.OpenFGAService.ReadChanges:output_type -> openfga.v1.ReadChangesResponse
-	37, // 92: openfga.v1.OpenFGAService.CreateStore:output_type -> openfga.v1.CreateStoreResponse
-	39, // 93: openfga.v1.OpenFGAService.UpdateStore:output_type -> openfga.v1.UpdateStoreResponse
-	41, // 94: openfga.v1.OpenFGAService.DeleteStore:output_type -> openfga.v1.DeleteStoreResponse
-	43, // 95: openfga.v1.OpenFGAService.GetStore:output_type -> openfga.v1.GetStoreResponse
-	45, // 96: openfga.v1.OpenFGAService.ListStores:output_type -> openfga.v1.ListStoresResponse
-	5,  // 97: openfga.v1.OpenFGAService.StreamedListObjects:output_type -> openfga.v1.StreamedListObjectsResponse
-	1,  // 98: openfga.v1.OpenFGAService.ListObjects:output_type -> openfga.v1.ListObjectsResponse
-	3,  // 99: openfga.v1.OpenFGAService.ListUsers:output_type -> openfga.v1.ListUsersResponse
+var file_fga_v1_fga_service_proto_depIdxs = []int32{
+	51, // 0: fga.v1.ListObjectsRequest.contextual_tuples:type_name -> fga.v1.ContextualTupleKeys
+	52, // 1: fga.v1.ListObjectsRequest.context:type_name -> google.protobuf.Struct
+	53, // 2: fga.v1.ListObjectsRequest.consistency:type_name -> fga.v1.ConsistencyPreference
+	54, // 3: fga.v1.ListUsersRequest.object:type_name -> fga.v1.Object
+	55, // 4: fga.v1.ListUsersRequest.user_filters:type_name -> fga.v1.UserTypeFilter
+	56, // 5: fga.v1.ListUsersRequest.contextual_tuples:type_name -> fga.v1.TupleKey
+	52, // 6: fga.v1.ListUsersRequest.context:type_name -> google.protobuf.Struct
+	53, // 7: fga.v1.ListUsersRequest.consistency:type_name -> fga.v1.ConsistencyPreference
+	57, // 8: fga.v1.ListUsersResponse.users:type_name -> fga.v1.User
+	51, // 9: fga.v1.StreamedListObjectsRequest.contextual_tuples:type_name -> fga.v1.ContextualTupleKeys
+	52, // 10: fga.v1.StreamedListObjectsRequest.context:type_name -> google.protobuf.Struct
+	53, // 11: fga.v1.StreamedListObjectsRequest.consistency:type_name -> fga.v1.ConsistencyPreference
+	7,  // 12: fga.v1.ReadRequest.tuple_key:type_name -> fga.v1.ReadRequestTupleKey
+	58, // 13: fga.v1.ReadRequest.page_size:type_name -> google.protobuf.Int32Value
+	53, // 14: fga.v1.ReadRequest.consistency:type_name -> fga.v1.ConsistencyPreference
+	59, // 15: fga.v1.ReadResponse.tuples:type_name -> fga.v1.Tuple
+	56, // 16: fga.v1.WriteRequestWrites.tuple_keys:type_name -> fga.v1.TupleKey
+	60, // 17: fga.v1.WriteRequestDeletes.tuple_keys:type_name -> fga.v1.TupleKeyWithoutCondition
+	9,  // 18: fga.v1.WriteRequest.writes:type_name -> fga.v1.WriteRequestWrites
+	10, // 19: fga.v1.WriteRequest.deletes:type_name -> fga.v1.WriteRequestDeletes
+	14, // 20: fga.v1.CheckRequest.tuple_key:type_name -> fga.v1.CheckRequestTupleKey
+	51, // 21: fga.v1.CheckRequest.contextual_tuples:type_name -> fga.v1.ContextualTupleKeys
+	52, // 22: fga.v1.CheckRequest.context:type_name -> google.protobuf.Struct
+	53, // 23: fga.v1.CheckRequest.consistency:type_name -> fga.v1.ConsistencyPreference
+	17, // 24: fga.v1.BatchCheckRequest.checks:type_name -> fga.v1.BatchCheckItem
+	53, // 25: fga.v1.BatchCheckRequest.consistency:type_name -> fga.v1.ConsistencyPreference
+	14, // 26: fga.v1.BatchCheckItem.tuple_key:type_name -> fga.v1.CheckRequestTupleKey
+	51, // 27: fga.v1.BatchCheckItem.contextual_tuples:type_name -> fga.v1.ContextualTupleKeys
+	52, // 28: fga.v1.BatchCheckItem.context:type_name -> google.protobuf.Struct
+	49, // 29: fga.v1.BatchCheckResponse.result:type_name -> fga.v1.BatchCheckResponse.ResultEntry
+	20, // 30: fga.v1.BatchCheckSingleResult.error:type_name -> fga.v1.CheckError
+	61, // 31: fga.v1.CheckError.input_error:type_name -> fga.v1.ErrorCode
+	62, // 32: fga.v1.CheckError.internal_error:type_name -> fga.v1.InternalErrorCode
+	22, // 33: fga.v1.ExpandRequest.tuple_key:type_name -> fga.v1.ExpandRequestTupleKey
+	53, // 34: fga.v1.ExpandRequest.consistency:type_name -> fga.v1.ConsistencyPreference
+	51, // 35: fga.v1.ExpandRequest.contextual_tuples:type_name -> fga.v1.ContextualTupleKeys
+	63, // 36: fga.v1.ExpandResponse.tree:type_name -> fga.v1.UsersetTree
+	64, // 37: fga.v1.ReadAuthorizationModelResponse.authorization_model:type_name -> fga.v1.AuthorizationModel
+	65, // 38: fga.v1.WriteAuthorizationModelRequest.type_definitions:type_name -> fga.v1.TypeDefinition
+	50, // 39: fga.v1.WriteAuthorizationModelRequest.conditions:type_name -> fga.v1.WriteAuthorizationModelRequest.ConditionsEntry
+	58, // 40: fga.v1.ReadAuthorizationModelsRequest.page_size:type_name -> google.protobuf.Int32Value
+	64, // 41: fga.v1.ReadAuthorizationModelsResponse.authorization_models:type_name -> fga.v1.AuthorizationModel
+	47, // 42: fga.v1.WriteAssertionsRequest.assertions:type_name -> fga.v1.Assertion
+	47, // 43: fga.v1.ReadAssertionsResponse.assertions:type_name -> fga.v1.Assertion
+	58, // 44: fga.v1.ReadChangesRequest.page_size:type_name -> google.protobuf.Int32Value
+	66, // 45: fga.v1.ReadChangesRequest.start_time:type_name -> google.protobuf.Timestamp
+	67, // 46: fga.v1.ReadChangesResponse.changes:type_name -> fga.v1.TupleChange
+	66, // 47: fga.v1.CreateStoreResponse.created_at:type_name -> google.protobuf.Timestamp
+	66, // 48: fga.v1.CreateStoreResponse.updated_at:type_name -> google.protobuf.Timestamp
+	66, // 49: fga.v1.UpdateStoreResponse.created_at:type_name -> google.protobuf.Timestamp
+	66, // 50: fga.v1.UpdateStoreResponse.updated_at:type_name -> google.protobuf.Timestamp
+	66, // 51: fga.v1.GetStoreResponse.created_at:type_name -> google.protobuf.Timestamp
+	66, // 52: fga.v1.GetStoreResponse.updated_at:type_name -> google.protobuf.Timestamp
+	66, // 53: fga.v1.GetStoreResponse.deleted_at:type_name -> google.protobuf.Timestamp
+	58, // 54: fga.v1.ListStoresRequest.page_size:type_name -> google.protobuf.Int32Value
+	68, // 55: fga.v1.ListStoresResponse.stores:type_name -> fga.v1.Store
+	46, // 56: fga.v1.Assertion.tuple_key:type_name -> fga.v1.AssertionTupleKey
+	56, // 57: fga.v1.Assertion.contextual_tuples:type_name -> fga.v1.TupleKey
+	52, // 58: fga.v1.Assertion.context:type_name -> google.protobuf.Struct
+	47, // 59: fga.v1.Assertions.assertions:type_name -> fga.v1.Assertion
+	19, // 60: fga.v1.BatchCheckResponse.ResultEntry.value:type_name -> fga.v1.BatchCheckSingleResult
+	69, // 61: fga.v1.WriteAuthorizationModelRequest.ConditionsEntry.value:type_name -> fga.v1.Condition
+	6,  // 62: fga.v1.FGAService.Read:input_type -> fga.v1.ReadRequest
+	11, // 63: fga.v1.FGAService.Write:input_type -> fga.v1.WriteRequest
+	13, // 64: fga.v1.FGAService.Check:input_type -> fga.v1.CheckRequest
+	16, // 65: fga.v1.FGAService.BatchCheck:input_type -> fga.v1.BatchCheckRequest
+	21, // 66: fga.v1.FGAService.Expand:input_type -> fga.v1.ExpandRequest
+	28, // 67: fga.v1.FGAService.ReadAuthorizationModels:input_type -> fga.v1.ReadAuthorizationModelsRequest
+	24, // 68: fga.v1.FGAService.ReadAuthorizationModel:input_type -> fga.v1.ReadAuthorizationModelRequest
+	26, // 69: fga.v1.FGAService.WriteAuthorizationModel:input_type -> fga.v1.WriteAuthorizationModelRequest
+	30, // 70: fga.v1.FGAService.WriteAssertions:input_type -> fga.v1.WriteAssertionsRequest
+	32, // 71: fga.v1.FGAService.ReadAssertions:input_type -> fga.v1.ReadAssertionsRequest
+	34, // 72: fga.v1.FGAService.ReadChanges:input_type -> fga.v1.ReadChangesRequest
+	36, // 73: fga.v1.FGAService.CreateStore:input_type -> fga.v1.CreateStoreRequest
+	38, // 74: fga.v1.FGAService.UpdateStore:input_type -> fga.v1.UpdateStoreRequest
+	40, // 75: fga.v1.FGAService.DeleteStore:input_type -> fga.v1.DeleteStoreRequest
+	42, // 76: fga.v1.FGAService.GetStore:input_type -> fga.v1.GetStoreRequest
+	44, // 77: fga.v1.FGAService.ListStores:input_type -> fga.v1.ListStoresRequest
+	4,  // 78: fga.v1.FGAService.StreamedListObjects:input_type -> fga.v1.StreamedListObjectsRequest
+	0,  // 79: fga.v1.FGAService.ListObjects:input_type -> fga.v1.ListObjectsRequest
+	2,  // 80: fga.v1.FGAService.ListUsers:input_type -> fga.v1.ListUsersRequest
+	8,  // 81: fga.v1.FGAService.Read:output_type -> fga.v1.ReadResponse
+	12, // 82: fga.v1.FGAService.Write:output_type -> fga.v1.WriteResponse
+	15, // 83: fga.v1.FGAService.Check:output_type -> fga.v1.CheckResponse
+	18, // 84: fga.v1.FGAService.BatchCheck:output_type -> fga.v1.BatchCheckResponse
+	23, // 85: fga.v1.FGAService.Expand:output_type -> fga.v1.ExpandResponse
+	29, // 86: fga.v1.FGAService.ReadAuthorizationModels:output_type -> fga.v1.ReadAuthorizationModelsResponse
+	25, // 87: fga.v1.FGAService.ReadAuthorizationModel:output_type -> fga.v1.ReadAuthorizationModelResponse
+	27, // 88: fga.v1.FGAService.WriteAuthorizationModel:output_type -> fga.v1.WriteAuthorizationModelResponse
+	31, // 89: fga.v1.FGAService.WriteAssertions:output_type -> fga.v1.WriteAssertionsResponse
+	33, // 90: fga.v1.FGAService.ReadAssertions:output_type -> fga.v1.ReadAssertionsResponse
+	35, // 91: fga.v1.FGAService.ReadChanges:output_type -> fga.v1.ReadChangesResponse
+	37, // 92: fga.v1.FGAService.CreateStore:output_type -> fga.v1.CreateStoreResponse
+	39, // 93: fga.v1.FGAService.UpdateStore:output_type -> fga.v1.UpdateStoreResponse
+	41, // 94: fga.v1.FGAService.DeleteStore:output_type -> fga.v1.DeleteStoreResponse
+	43, // 95: fga.v1.FGAService.GetStore:output_type -> fga.v1.GetStoreResponse
+	45, // 96: fga.v1.FGAService.ListStores:output_type -> fga.v1.ListStoresResponse
+	5,  // 97: fga.v1.FGAService.StreamedListObjects:output_type -> fga.v1.StreamedListObjectsResponse
+	1,  // 98: fga.v1.FGAService.ListObjects:output_type -> fga.v1.ListObjectsResponse
+	3,  // 99: fga.v1.FGAService.ListUsers:output_type -> fga.v1.ListUsersResponse
 	81, // [81:100] is the sub-list for method output_type
 	62, // [62:81] is the sub-list for method input_type
 	62, // [62:62] is the sub-list for extension type_name
@@ -4081,20 +4081,20 @@ var file_openfga_v1_openfga_service_proto_depIdxs = []int32{
 	0,  // [0:62] is the sub-list for field type_name
 }
 
-func init() { file_openfga_v1_openfga_service_proto_init() }
-func file_openfga_v1_openfga_service_proto_init() {
-	if File_openfga_v1_openfga_service_proto != nil {
+func init() { file_fga_v1_fga_service_proto_init() }
+func file_fga_v1_fga_service_proto_init() {
+	if File_fga_v1_fga_service_proto != nil {
 		return
 	}
-	file_openfga_v1_authzmodel_proto_init()
-	file_openfga_v1_errors_ignore_proto_init()
-	file_openfga_v1_openfga_proto_init()
-	file_openfga_v1_openfga_service_consistency_proto_init()
-	file_openfga_v1_openfga_service_proto_msgTypes[19].OneofWrappers = []any{
+	file_fga_v1_authzmodel_proto_init()
+	file_fga_v1_errors_ignore_proto_init()
+	file_fga_v1_fga_proto_init()
+	file_fga_v1_fga_service_consistency_proto_init()
+	file_fga_v1_fga_service_proto_msgTypes[19].OneofWrappers = []any{
 		(*BatchCheckSingleResult_Allowed)(nil),
 		(*BatchCheckSingleResult_Error)(nil),
 	}
-	file_openfga_v1_openfga_service_proto_msgTypes[20].OneofWrappers = []any{
+	file_fga_v1_fga_service_proto_msgTypes[20].OneofWrappers = []any{
 		(*CheckError_InputError)(nil),
 		(*CheckError_InternalError)(nil),
 	}
@@ -4102,17 +4102,17 @@ func file_openfga_v1_openfga_service_proto_init() {
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_openfga_v1_openfga_service_proto_rawDesc), len(file_openfga_v1_openfga_service_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_fga_v1_fga_service_proto_rawDesc), len(file_fga_v1_fga_service_proto_rawDesc)),
 			NumEnums:      0,
 			NumMessages:   51,
 			NumExtensions: 0,
 			NumServices:   1,
 		},
-		GoTypes:           file_openfga_v1_openfga_service_proto_goTypes,
-		DependencyIndexes: file_openfga_v1_openfga_service_proto_depIdxs,
-		MessageInfos:      file_openfga_v1_openfga_service_proto_msgTypes,
+		GoTypes:           file_fga_v1_fga_service_proto_goTypes,
+		DependencyIndexes: file_fga_v1_fga_service_proto_depIdxs,
+		MessageInfos:      file_fga_v1_fga_service_proto_msgTypes,
 	}.Build()
-	File_openfga_v1_openfga_service_proto = out.File
-	file_openfga_v1_openfga_service_proto_goTypes = nil
-	file_openfga_v1_openfga_service_proto_depIdxs = nil
+	File_fga_v1_fga_service_proto = out.File
+	file_fga_v1_fga_service_proto_goTypes = nil
+	file_fga_v1_fga_service_proto_depIdxs = nil
 }

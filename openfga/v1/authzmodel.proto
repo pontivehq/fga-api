@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package openfga.v1;
+package fga.v1;
 
 import "google/api/field_behavior.proto";
 import "protoc-gen-openapiv2/options/annotations.proto";

@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.11
 // 	protoc        (unknown)
-// source: openfga/v1/authzmodel.proto
+// source: fga/v1/authzmodel.proto
 
 package fgav1
 
@@ -85,11 +85,11 @@ func (x ConditionParamTypeRef_TypeName) String() string {
 }
 
 func (ConditionParamTypeRef_TypeName) Descriptor() protoreflect.EnumDescriptor {
-	return file_openfga_v1_authzmodel_proto_enumTypes[0].Descriptor()
+	return file_fga_v1_authzmodel_proto_enumTypes[0].Descriptor()
 }
 
 func (ConditionParamTypeRef_TypeName) Type() protoreflect.EnumType {
-	return &file_openfga_v1_authzmodel_proto_enumTypes[0]
+	return &file_fga_v1_authzmodel_proto_enumTypes[0]
 }
 
 func (x ConditionParamTypeRef_TypeName) Number() protoreflect.EnumNumber {
@@ -98,7 +98,7 @@ func (x ConditionParamTypeRef_TypeName) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use ConditionParamTypeRef_TypeName.Descriptor instead.
 func (ConditionParamTypeRef_TypeName) EnumDescriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{18, 0}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{18, 0}
 }
 
 type AuthorizationModel struct {
@@ -113,7 +113,7 @@ type AuthorizationModel struct {
 
 func (x *AuthorizationModel) Reset() {
 	*x = AuthorizationModel{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[0]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[0]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -125,7 +125,7 @@ func (x *AuthorizationModel) String() string {
 func (*AuthorizationModel) ProtoMessage() {}
 
 func (x *AuthorizationModel) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[0]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[0]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -138,7 +138,7 @@ func (x *AuthorizationModel) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use AuthorizationModel.ProtoReflect.Descriptor instead.
 func (*AuthorizationModel) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{0}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{0}
 }
 
 func (x *AuthorizationModel) GetId() string {
@@ -183,7 +183,7 @@ type TypeDefinition struct {
 
 func (x *TypeDefinition) Reset() {
 	*x = TypeDefinition{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[1]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[1]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -195,7 +195,7 @@ func (x *TypeDefinition) String() string {
 func (*TypeDefinition) ProtoMessage() {}
 
 func (x *TypeDefinition) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[1]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[1]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -208,7 +208,7 @@ func (x *TypeDefinition) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TypeDefinition.ProtoReflect.Descriptor instead.
 func (*TypeDefinition) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{1}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{1}
 }
 
 func (x *TypeDefinition) GetType() string {
@@ -243,7 +243,7 @@ type Relation struct {
 
 func (x *Relation) Reset() {
 	*x = Relation{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[2]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[2]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -255,7 +255,7 @@ func (x *Relation) String() string {
 func (*Relation) ProtoMessage() {}
 
 func (x *Relation) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[2]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[2]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -268,7 +268,7 @@ func (x *Relation) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Relation.ProtoReflect.Descriptor instead.
 func (*Relation) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{2}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{2}
 }
 
 func (x *Relation) GetName() string {
@@ -301,7 +301,7 @@ type RelationTypeInfo struct {
 
 func (x *RelationTypeInfo) Reset() {
 	*x = RelationTypeInfo{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[3]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[3]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -313,7 +313,7 @@ func (x *RelationTypeInfo) String() string {
 func (*RelationTypeInfo) ProtoMessage() {}
 
 func (x *RelationTypeInfo) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[3]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[3]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -326,7 +326,7 @@ func (x *RelationTypeInfo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RelationTypeInfo.ProtoReflect.Descriptor instead.
 func (*RelationTypeInfo) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{3}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{3}
 }
 
 func (x *RelationTypeInfo) GetDirectlyRelatedUserTypes() []*RelationReference {
@@ -347,7 +347,7 @@ type Metadata struct {
 
 func (x *Metadata) Reset() {
 	*x = Metadata{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[4]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[4]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -359,7 +359,7 @@ func (x *Metadata) String() string {
 func (*Metadata) ProtoMessage() {}
 
 func (x *Metadata) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[4]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[4]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -372,7 +372,7 @@ func (x *Metadata) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Metadata.ProtoReflect.Descriptor instead.
 func (*Metadata) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{4}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{4}
 }
 
 func (x *Metadata) GetRelations() map[string]*RelationMetadata {
@@ -405,7 +405,7 @@ type SourceInfo struct {
 
 func (x *SourceInfo) Reset() {
 	*x = SourceInfo{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[5]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[5]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -417,7 +417,7 @@ func (x *SourceInfo) String() string {
 func (*SourceInfo) ProtoMessage() {}
 
 func (x *SourceInfo) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[5]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[5]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -430,7 +430,7 @@ func (x *SourceInfo) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use SourceInfo.ProtoReflect.Descriptor instead.
 func (*SourceInfo) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{5}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{5}
 }
 
 func (x *SourceInfo) GetFile() string {
@@ -451,7 +451,7 @@ type RelationMetadata struct {
 
 func (x *RelationMetadata) Reset() {
 	*x = RelationMetadata{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[6]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[6]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -463,7 +463,7 @@ func (x *RelationMetadata) String() string {
 func (*RelationMetadata) ProtoMessage() {}
 
 func (x *RelationMetadata) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[6]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[6]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -476,7 +476,7 @@ func (x *RelationMetadata) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RelationMetadata.ProtoReflect.Descriptor instead.
 func (*RelationMetadata) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{6}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{6}
 }
 
 func (x *RelationMetadata) GetDirectlyRelatedUserTypes() []*RelationReference {
@@ -517,7 +517,7 @@ type RelationReference struct {
 
 func (x *RelationReference) Reset() {
 	*x = RelationReference{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[7]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[7]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -529,7 +529,7 @@ func (x *RelationReference) String() string {
 func (*RelationReference) ProtoMessage() {}
 
 func (x *RelationReference) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[7]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[7]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -542,7 +542,7 @@ func (x *RelationReference) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use RelationReference.ProtoReflect.Descriptor instead.
 func (*RelationReference) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{7}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{7}
 }
 
 func (x *RelationReference) GetType() string {
@@ -608,7 +608,7 @@ type Wildcard struct {
 
 func (x *Wildcard) Reset() {
 	*x = Wildcard{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[8]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[8]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -620,7 +620,7 @@ func (x *Wildcard) String() string {
 func (*Wildcard) ProtoMessage() {}
 
 func (x *Wildcard) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[8]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[8]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -633,7 +633,7 @@ func (x *Wildcard) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Wildcard.ProtoReflect.Descriptor instead.
 func (*Wildcard) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{8}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{8}
 }
 
 type Usersets struct {
@@ -645,7 +645,7 @@ type Usersets struct {
 
 func (x *Usersets) Reset() {
 	*x = Usersets{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[9]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[9]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -657,7 +657,7 @@ func (x *Usersets) String() string {
 func (*Usersets) ProtoMessage() {}
 
 func (x *Usersets) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[9]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[9]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -670,7 +670,7 @@ func (x *Usersets) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Usersets.ProtoReflect.Descriptor instead.
 func (*Usersets) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{9}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{9}
 }
 
 func (x *Usersets) GetChild() []*Userset {
@@ -690,7 +690,7 @@ type Difference struct {
 
 func (x *Difference) Reset() {
 	*x = Difference{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[10]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[10]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -702,7 +702,7 @@ func (x *Difference) String() string {
 func (*Difference) ProtoMessage() {}
 
 func (x *Difference) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[10]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[10]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -715,7 +715,7 @@ func (x *Difference) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Difference.ProtoReflect.Descriptor instead.
 func (*Difference) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{10}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{10}
 }
 
 func (x *Difference) GetBase() *Userset {
@@ -749,7 +749,7 @@ type Userset struct {
 
 func (x *Userset) Reset() {
 	*x = Userset{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[11]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[11]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -761,7 +761,7 @@ func (x *Userset) String() string {
 func (*Userset) ProtoMessage() {}
 
 func (x *Userset) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[11]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[11]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -774,7 +774,7 @@ func (x *Userset) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Userset.ProtoReflect.Descriptor instead.
 func (*Userset) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{11}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{11}
 }
 
 func (x *Userset) GetUserset() isUserset_Userset {
@@ -888,7 +888,7 @@ type DirectUserset struct {
 
 func (x *DirectUserset) Reset() {
 	*x = DirectUserset{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[12]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[12]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -900,7 +900,7 @@ func (x *DirectUserset) String() string {
 func (*DirectUserset) ProtoMessage() {}
 
 func (x *DirectUserset) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[12]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[12]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -913,7 +913,7 @@ func (x *DirectUserset) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use DirectUserset.ProtoReflect.Descriptor instead.
 func (*DirectUserset) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{12}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{12}
 }
 
 type ObjectRelation struct {
@@ -926,7 +926,7 @@ type ObjectRelation struct {
 
 func (x *ObjectRelation) Reset() {
 	*x = ObjectRelation{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[13]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[13]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -938,7 +938,7 @@ func (x *ObjectRelation) String() string {
 func (*ObjectRelation) ProtoMessage() {}
 
 func (x *ObjectRelation) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[13]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[13]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -951,7 +951,7 @@ func (x *ObjectRelation) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ObjectRelation.ProtoReflect.Descriptor instead.
 func (*ObjectRelation) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{13}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{13}
 }
 
 func (x *ObjectRelation) GetObject() string {
@@ -977,7 +977,7 @@ type ComputedUserset struct {
 
 func (x *ComputedUserset) Reset() {
 	*x = ComputedUserset{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[14]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[14]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -989,7 +989,7 @@ func (x *ComputedUserset) String() string {
 func (*ComputedUserset) ProtoMessage() {}
 
 func (x *ComputedUserset) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[14]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[14]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1002,7 +1002,7 @@ func (x *ComputedUserset) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ComputedUserset.ProtoReflect.Descriptor instead.
 func (*ComputedUserset) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{14}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{14}
 }
 
 func (x *ComputedUserset) GetRelation() string {
@@ -1023,7 +1023,7 @@ type TupleToUserset struct {
 
 func (x *TupleToUserset) Reset() {
 	*x = TupleToUserset{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[15]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[15]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1035,7 +1035,7 @@ func (x *TupleToUserset) String() string {
 func (*TupleToUserset) ProtoMessage() {}
 
 func (x *TupleToUserset) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[15]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[15]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1048,7 +1048,7 @@ func (x *TupleToUserset) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TupleToUserset.ProtoReflect.Descriptor instead.
 func (*TupleToUserset) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{15}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{15}
 }
 
 func (x *TupleToUserset) GetTupleset() *ObjectRelation {
@@ -1080,7 +1080,7 @@ type Condition struct {
 
 func (x *Condition) Reset() {
 	*x = Condition{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[16]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[16]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1092,7 +1092,7 @@ func (x *Condition) String() string {
 func (*Condition) ProtoMessage() {}
 
 func (x *Condition) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[16]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[16]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1105,7 +1105,7 @@ func (x *Condition) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use Condition.ProtoReflect.Descriptor instead.
 func (*Condition) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{16}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{16}
 }
 
 func (x *Condition) GetName() string {
@@ -1146,7 +1146,7 @@ type ConditionMetadata struct {
 
 func (x *ConditionMetadata) Reset() {
 	*x = ConditionMetadata{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[17]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[17]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1158,7 +1158,7 @@ func (x *ConditionMetadata) String() string {
 func (*ConditionMetadata) ProtoMessage() {}
 
 func (x *ConditionMetadata) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[17]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[17]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1171,7 +1171,7 @@ func (x *ConditionMetadata) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ConditionMetadata.ProtoReflect.Descriptor instead.
 func (*ConditionMetadata) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{17}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{17}
 }
 
 func (x *ConditionMetadata) GetModule() string {
@@ -1190,7 +1190,7 @@ func (x *ConditionMetadata) GetSourceInfo() *SourceInfo {
 
 type ConditionParamTypeRef struct {
 	state         protoimpl.MessageState         `protogen:"open.v1"`
-	TypeName      ConditionParamTypeRef_TypeName `protobuf:"varint,1,opt,name=type_name,proto3,enum=openfga.v1.ConditionParamTypeRef_TypeName" json:"type_name,omitempty"`
+	TypeName      ConditionParamTypeRef_TypeName `protobuf:"varint,1,opt,name=type_name,proto3,enum=fga.v1.ConditionParamTypeRef_TypeName" json:"type_name,omitempty"`
 	GenericTypes  []*ConditionParamTypeRef       `protobuf:"bytes,2,rep,name=generic_types,proto3" json:"generic_types,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
@@ -1198,7 +1198,7 @@ type ConditionParamTypeRef struct {
 
 func (x *ConditionParamTypeRef) Reset() {
 	*x = ConditionParamTypeRef{}
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[18]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[18]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1210,7 +1210,7 @@ func (x *ConditionParamTypeRef) String() string {
 func (*ConditionParamTypeRef) ProtoMessage() {}
 
 func (x *ConditionParamTypeRef) ProtoReflect() protoreflect.Message {
-	mi := &file_openfga_v1_authzmodel_proto_msgTypes[18]
+	mi := &file_fga_v1_authzmodel_proto_msgTypes[18]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1223,7 +1223,7 @@ func (x *ConditionParamTypeRef) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use ConditionParamTypeRef.ProtoReflect.Descriptor instead.
 func (*ConditionParamTypeRef) Descriptor() ([]byte, []int) {
-	return file_openfga_v1_authzmodel_proto_rawDescGZIP(), []int{18}
+	return file_fga_v1_authzmodel_proto_rawDescGZIP(), []int{18}
 }
 
 func (x *ConditionParamTypeRef) GetTypeName() ConditionParamTypeRef_TypeName {
@@ -1240,73 +1240,73 @@ func (x *ConditionParamTypeRef) GetGenericTypes() []*ConditionParamTypeRef {
 	return nil
 }
 
-var File_openfga_v1_authzmodel_proto protoreflect.FileDescriptor
+var File_fga_v1_authzmodel_proto protoreflect.FileDescriptor
 
-const file_openfga_v1_authzmodel_proto_rawDesc = "" +
+const file_fga_v1_authzmodel_proto_rawDesc = "" +
 	"\n" +
-	"\x1bopenfga/v1/authzmodel.proto\x12\n" +
-	"openfga.v1\x1a\x1fgoogle/api/field_behavior.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x94\x06\n" +
+	"\x1bfga/v1/authzmodel.proto\x12\n" +
+	"fga.v1\x1a\x1fgoogle/api/field_behavior.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x94\x06\n" +
 	"\x12AuthorizationModel\x12_\n" +
 	"\x02id\x18\x01 \x01(\tBO\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x00R\x02id\x12B\n" +
 	"\x0eschema_version\x18\x02 \x01(\tB\x1a\xe0A\x02\xfaB\x14r\x122\r^[1-9].[1-9]$\xd0\x01\x00R\x0eschema_version\x12\x8f\x03\n" +
-	"\x10type_definitions\x18\x03 \x03(\v2\x1a.openfga.v1.TypeDefinitionB\xc6\x02\x92A\xbf\x02J\xbc\x02[{\"type\": \"user\"}, {\"type\":\"document\",\"relations\":{\"reader\":{\"union\":{\"child\":[{\"this\":{}},{\"computedUserset\":{\"object\":\"\",\"relation\":\"writer\"}}]}},\"writer\":{\"this\":{}}},\"metadata\":{\"relations\":{\"reader\":{\"directly_related_user_types\":[{\"type\":\"user\"}]},\"writer\":{\"directly_related_user_types\":[{\"type\":\"user\"}]}}}}]\xe0A\x02R\x10type_definitions\x12q\n" +
+	"\x10type_definitions\x18\x03 \x03(\v2\x1a.fga.v1.TypeDefinitionB\xc6\x02\x92A\xbf\x02J\xbc\x02[{\"type\": \"user\"}, {\"type\":\"document\",\"relations\":{\"reader\":{\"union\":{\"child\":[{\"this\":{}},{\"computedUserset\":{\"object\":\"\",\"relation\":\"writer\"}}]}},\"writer\":{\"this\":{}}},\"metadata\":{\"relations\":{\"reader\":{\"directly_related_user_types\":[{\"type\":\"user\"}]},\"writer\":{\"directly_related_user_types\":[{\"type\":\"user\"}]}}}}]\xe0A\x02R\x10type_definitions\x12q\n" +
 	"\n" +
-	"conditions\x18\x04 \x03(\v2..openfga.v1.AuthorizationModel.ConditionsEntryB!\xfaB\x1e\x9a\x01\x1b\x10\x19\"\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\n" +
+	"conditions\x18\x04 \x03(\v2..fga.v1.AuthorizationModel.ConditionsEntryB!\xfaB\x1e\x9a\x01\x1b\x10\x19\"\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\n" +
 	"conditions\x1aT\n" +
 	"\x0fConditionsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12+\n" +
-	"\x05value\x18\x02 \x01(\v2\x15.openfga.v1.ConditionR\x05value:\x028\x01\"\xbd\x03\n" +
+	"\x05value\x18\x02 \x01(\v2\x15.fga.v1.ConditionR\x05value:\x028\x01\"\xbd\x03\n" +
 	"\x0eTypeDefinition\x12A\n" +
 	"\x04type\x18\x01 \x01(\tB-\x92A\fJ\n" +
 	"\"document\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x12\xe2\x01\n" +
-	"\trelations\x18\x02 \x03(\v2).openfga.v1.TypeDefinition.RelationsEntryB\x98\x01\x92AyJw{\"reader\":{\"union\":{\"child\":[{\"this\":{}},{\"computedUserset\":{\"object\":\"\",\"relation\":\"writer\"}}]}},\"writer\":{\"this\":{}}}\xfaB\x19\x9a\x01\x16\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\trelations\x120\n" +
-	"\bmetadata\x18\x03 \x01(\v2\x14.openfga.v1.MetadataR\bmetadata\x1aQ\n" +
+	"\trelations\x18\x02 \x03(\v2).fga.v1.TypeDefinition.RelationsEntryB\x98\x01\x92AyJw{\"reader\":{\"union\":{\"child\":[{\"this\":{}},{\"computedUserset\":{\"object\":\"\",\"relation\":\"writer\"}}]}},\"writer\":{\"this\":{}}}\xfaB\x19\x9a\x01\x16\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\trelations\x120\n" +
+	"\bmetadata\x18\x03 \x01(\v2\x14.fga.v1.MetadataR\bmetadata\x1aQ\n" +
 	"\x0eRelationsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x12)\n" +
-	"\x05value\x18\x02 \x01(\v2\x13.openfga.v1.UsersetR\x05value:\x028\x01\"\xb1\x01\n" +
+	"\x05value\x18\x02 \x01(\v2\x13.fga.v1.UsersetR\x05value:\x028\x01\"\xb1\x01\n" +
 	"\bRelation\x12.\n" +
 	"\x04name\x18\x01 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\x04name\x12:\n" +
-	"\arewrite\x18\x02 \x01(\v2\x13.openfga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\arewrite\x129\n" +
-	"\ttype_info\x18\x03 \x01(\v2\x1c.openfga.v1.RelationTypeInfoR\btypeInfo\"s\n" +
+	"\arewrite\x18\x02 \x01(\v2\x13.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\arewrite\x129\n" +
+	"\ttype_info\x18\x03 \x01(\v2\x1c.fga.v1.RelationTypeInfoR\btypeInfo\"s\n" +
 	"\x10RelationTypeInfo\x12_\n" +
-	"\x1bdirectly_related_user_types\x18\x01 \x03(\v2\x1d.openfga.v1.RelationReferenceR\x1bdirectly_related_user_types\"\x97\x02\n" +
+	"\x1bdirectly_related_user_types\x18\x01 \x03(\v2\x1d.fga.v1.RelationReferenceR\x1bdirectly_related_user_types\"\x97\x02\n" +
 	"\bMetadata\x12A\n" +
-	"\trelations\x18\x01 \x03(\v2#.openfga.v1.Metadata.RelationsEntryR\trelations\x122\n" +
+	"\trelations\x18\x01 \x03(\v2#.fga.v1.Metadata.RelationsEntryR\trelations\x122\n" +
 	"\x06module\x18\x02 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x128\n" +
-	"\vsource_info\x18\x03 \x01(\v2\x16.openfga.v1.SourceInfoR\vsource_info\x1aZ\n" +
+	"\vsource_info\x18\x03 \x01(\v2\x16.fga.v1.SourceInfoR\vsource_info\x1aZ\n" +
 	"\x0eRelationsEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x122\n" +
-	"\x05value\x18\x02 \x01(\v2\x1c.openfga.v1.RelationMetadataR\x05value:\x028\x01\"J\n" +
+	"\x05value\x18\x02 \x01(\v2\x1c.fga.v1.RelationMetadataR\x05value:\x028\x01\"J\n" +
 	"\n" +
 	"SourceInfo\x12<\n" +
 	"\x04file\x18\x01 \x01(\tB(\xfaB%r#2\x1e^[a-zA-Z0-9_\\-\\/]{1,100}\\.fga$\xd0\x01\x01R\x04file\"\xe1\x01\n" +
 	"\x10RelationMetadata\x12_\n" +
-	"\x1bdirectly_related_user_types\x18\x01 \x03(\v2\x1d.openfga.v1.RelationReferenceR\x1bdirectly_related_user_types\x122\n" +
+	"\x1bdirectly_related_user_types\x18\x01 \x03(\v2\x1d.fga.v1.RelationReferenceR\x1bdirectly_related_user_types\x122\n" +
 	"\x06module\x18\x02 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x128\n" +
-	"\vsource_info\x18\x03 \x01(\v2\x16.openfga.v1.SourceInfoR\vsource_info\"\xa0\x02\n" +
+	"\vsource_info\x18\x03 \x01(\v2\x16.fga.v1.SourceInfoR\vsource_info\"\xa0\x02\n" +
 	"\x11RelationReference\x12>\n" +
 	"\x04type\x18\x01 \x01(\tB*\x92A\tJ\a\"group\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x12E\n" +
 	"\brelation\x18\x02 \x01(\tB'\x92A\n" +
 	"J\b\"member\"\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01H\x00R\brelation\x122\n" +
-	"\bwildcard\x18\x03 \x01(\v2\x14.openfga.v1.WildcardH\x00R\bwildcard\x128\n" +
+	"\bwildcard\x18\x03 \x01(\v2\x14.fga.v1.WildcardH\x00R\bwildcard\x128\n" +
 	"\tcondition\x18\x04 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\tconditionB\x16\n" +
 	"\x14relation_or_wildcard\"\n" +
 	"\n" +
 	"\bWildcard\":\n" +
 	"\bUsersets\x12.\n" +
-	"\x05child\x18\x01 \x03(\v2\x13.openfga.v1.UsersetB\x03\xe0A\x02R\x05child\"\x80\x01\n" +
+	"\x05child\x18\x01 \x03(\v2\x13.fga.v1.UsersetB\x03\xe0A\x02R\x05child\"\x80\x01\n" +
 	"\n" +
 	"Difference\x124\n" +
-	"\x04base\x18\x01 \x01(\v2\x13.openfga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x04base\x12<\n" +
-	"\bsubtract\x18\x02 \x01(\v2\x13.openfga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\bsubtract\"\xfa\x02\n" +
+	"\x04base\x18\x01 \x01(\v2\x13.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x04base\x12<\n" +
+	"\bsubtract\x18\x02 \x01(\v2\x13.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\bsubtract\"\xfa\x02\n" +
 	"\aUserset\x12/\n" +
-	"\x04this\x18\x01 \x01(\v2\x19.openfga.v1.DirectUsersetH\x00R\x04this\x12G\n" +
-	"\x10computed_userset\x18\x02 \x01(\v2\x1a.openfga.v1.ObjectRelationH\x00R\x0fcomputedUserset\x12F\n" +
-	"\x10tuple_to_userset\x18\x03 \x01(\v2\x1a.openfga.v1.TupleToUsersetH\x00R\x0etupleToUserset\x12,\n" +
-	"\x05union\x18\x04 \x01(\v2\x14.openfga.v1.UsersetsH\x00R\x05union\x12:\n" +
-	"\fintersection\x18\x05 \x01(\v2\x14.openfga.v1.UsersetsH\x00R\fintersection\x128\n" +
+	"\x04this\x18\x01 \x01(\v2\x19.fga.v1.DirectUsersetH\x00R\x04this\x12G\n" +
+	"\x10computed_userset\x18\x02 \x01(\v2\x1a.fga.v1.ObjectRelationH\x00R\x0fcomputedUserset\x12F\n" +
+	"\x10tuple_to_userset\x18\x03 \x01(\v2\x1a.fga.v1.TupleToUsersetH\x00R\x0etupleToUserset\x12,\n" +
+	"\x05union\x18\x04 \x01(\v2\x14.fga.v1.UsersetsH\x00R\x05union\x12:\n" +
+	"\fintersection\x18\x05 \x01(\v2\x14.fga.v1.UsersetsH\x00R\fintersection\x128\n" +
 	"\n" +
-	"difference\x18\x06 \x01(\v2\x16.openfga.v1.DifferenceH\x00R\n" +
+	"difference\x18\x06 \x01(\v2\x16.fga.v1.DifferenceH\x00R\n" +
 	"differenceB\t\n" +
 	"\auserset\"\x0f\n" +
 	"\rDirectUserset\"W\n" +
@@ -1316,26 +1316,26 @@ const file_openfga_v1_authzmodel_proto_rawDesc = "" +
 	"\x0fComputedUserset\x12)\n" +
 	"\brelation\x18\x01 \x01(\tB\r\xe0A\x02\xfaB\ar\x05(2\xd0\x01\x00R\brelation\"\xa9\x01\n" +
 	"\x0eTupleToUserset\x12C\n" +
-	"\btupleset\x18\x01 \x01(\v2\x1a.openfga.v1.ObjectRelationB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\btupleset\x12R\n" +
-	"\x10computed_userset\x18\x02 \x01(\v2\x1a.openfga.v1.ObjectRelationB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x0fcomputedUserset\"\xf2\x02\n" +
+	"\btupleset\x18\x01 \x01(\v2\x1a.fga.v1.ObjectRelationB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\btupleset\x12R\n" +
+	"\x10computed_userset\x18\x02 \x01(\v2\x1a.fga.v1.ObjectRelationB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x0fcomputedUserset\"\xf2\x02\n" +
 	"\tCondition\x121\n" +
 	"\x04name\x18\x01 \x01(\tB\x1d\xe0A\x02\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\x04name\x12.\n" +
 	"\n" +
 	"expression\x18\x02 \x01(\tB\x0e\xe0A\x02\xfaB\br\x06(\x80\x04\xd0\x01\x00R\n" +
 	"expression\x12e\n" +
 	"\n" +
-	"parameters\x18\x03 \x03(\v2%.openfga.v1.Condition.ParametersEntryB\x1e\xfaB\x1b\x9a\x01\x18\x10\x19\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\n" +
+	"parameters\x18\x03 \x03(\v2%.fga.v1.Condition.ParametersEntryB\x1e\xfaB\x1b\x9a\x01\x18\x10\x19\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\n" +
 	"parameters\x129\n" +
-	"\bmetadata\x18\x04 \x01(\v2\x1d.openfga.v1.ConditionMetadataR\bmetadata\x1a`\n" +
+	"\bmetadata\x18\x04 \x01(\v2\x1d.fga.v1.ConditionMetadataR\bmetadata\x1a`\n" +
 	"\x0fParametersEntry\x12\x10\n" +
 	"\x03key\x18\x01 \x01(\tR\x03key\x127\n" +
-	"\x05value\x18\x02 \x01(\v2!.openfga.v1.ConditionParamTypeRefR\x05value:\x028\x01\"\x81\x01\n" +
+	"\x05value\x18\x02 \x01(\v2!.fga.v1.ConditionParamTypeRefR\x05value:\x028\x01\"\x81\x01\n" +
 	"\x11ConditionMetadata\x122\n" +
 	"\x06module\x18\x01 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x128\n" +
-	"\vsource_info\x18\x02 \x01(\v2\x16.openfga.v1.SourceInfoR\vsource_info\"\xd4\x03\n" +
+	"\vsource_info\x18\x02 \x01(\v2\x16.fga.v1.SourceInfoR\vsource_info\"\xd4\x03\n" +
 	"\x15ConditionParamTypeRef\x12U\n" +
-	"\ttype_name\x18\x01 \x01(\x0e2*.openfga.v1.ConditionParamTypeRef.TypeNameB\v\xe0A\x02\xfaB\x05\x82\x01\x02\x10\x01R\ttype_name\x12Q\n" +
-	"\rgeneric_types\x18\x02 \x03(\v2!.openfga.v1.ConditionParamTypeRefB\b\xfaB\x05\x92\x01\x02\x10\x05R\rgeneric_types\"\x90\x02\n" +
+	"\ttype_name\x18\x01 \x01(\x0e2*.fga.v1.ConditionParamTypeRef.TypeNameB\v\xe0A\x02\xfaB\x05\x82\x01\x02\x10\x01R\ttype_name\x12Q\n" +
+	"\rgeneric_types\x18\x02 \x03(\v2!.fga.v1.ConditionParamTypeRefB\b\xfaB\x05\x92\x01\x02\x10\x05R\rgeneric_types\"\x90\x02\n" +
 	"\bTypeName\x12\x19\n" +
 	"\x15TYPE_NAME_UNSPECIFIED\x10\x00\x12\x11\n" +
 	"\rTYPE_NAME_ANY\x10\x01\x12\x12\n" +
@@ -1350,83 +1350,83 @@ const file_openfga_v1_authzmodel_proto_rawDesc = "" +
 	"\x0eTYPE_NAME_LIST\x10\n" +
 	"\x12\x17\n" +
 	"\x13TYPE_NAME_IPADDRESS\x10\vB\x9d\x01\n" +
-	"\x0ecom.openfga.v1B\x0fAuthzmodelProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.fga.v1B\x0fAuthzmodelProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 
 var (
-	file_openfga_v1_authzmodel_proto_rawDescOnce sync.Once
-	file_openfga_v1_authzmodel_proto_rawDescData []byte
+	file_fga_v1_authzmodel_proto_rawDescOnce sync.Once
+	file_fga_v1_authzmodel_proto_rawDescData []byte
 )
 
-func file_openfga_v1_authzmodel_proto_rawDescGZIP() []byte {
-	file_openfga_v1_authzmodel_proto_rawDescOnce.Do(func() {
-		file_openfga_v1_authzmodel_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_openfga_v1_authzmodel_proto_rawDesc), len(file_openfga_v1_authzmodel_proto_rawDesc)))
+func file_fga_v1_authzmodel_proto_rawDescGZIP() []byte {
+	file_fga_v1_authzmodel_proto_rawDescOnce.Do(func() {
+		file_fga_v1_authzmodel_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_fga_v1_authzmodel_proto_rawDesc), len(file_fga_v1_authzmodel_proto_rawDesc)))
 	})
-	return file_openfga_v1_authzmodel_proto_rawDescData
+	return file_fga_v1_authzmodel_proto_rawDescData
 }
 
-var file_openfga_v1_authzmodel_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_openfga_v1_authzmodel_proto_msgTypes = make([]protoimpl.MessageInfo, 23)
-var file_openfga_v1_authzmodel_proto_goTypes = []any{
-	(ConditionParamTypeRef_TypeName)(0), // 0: openfga.v1.ConditionParamTypeRef.TypeName
-	(*AuthorizationModel)(nil),          // 1: openfga.v1.AuthorizationModel
-	(*TypeDefinition)(nil),              // 2: openfga.v1.TypeDefinition
-	(*Relation)(nil),                    // 3: openfga.v1.Relation
-	(*RelationTypeInfo)(nil),            // 4: openfga.v1.RelationTypeInfo
-	(*Metadata)(nil),                    // 5: openfga.v1.Metadata
-	(*SourceInfo)(nil),                  // 6: openfga.v1.SourceInfo
-	(*RelationMetadata)(nil),            // 7: openfga.v1.RelationMetadata
-	(*RelationReference)(nil),           // 8: openfga.v1.RelationReference
-	(*Wildcard)(nil),                    // 9: openfga.v1.Wildcard
-	(*Usersets)(nil),                    // 10: openfga.v1.Usersets
-	(*Difference)(nil),                  // 11: openfga.v1.Difference
-	(*Userset)(nil),                     // 12: openfga.v1.Userset
-	(*DirectUserset)(nil),               // 13: openfga.v1.DirectUserset
-	(*ObjectRelation)(nil),              // 14: openfga.v1.ObjectRelation
-	(*ComputedUserset)(nil),             // 15: openfga.v1.ComputedUserset
-	(*TupleToUserset)(nil),              // 16: openfga.v1.TupleToUserset
-	(*Condition)(nil),                   // 17: openfga.v1.Condition
-	(*ConditionMetadata)(nil),           // 18: openfga.v1.ConditionMetadata
-	(*ConditionParamTypeRef)(nil),       // 19: openfga.v1.ConditionParamTypeRef
-	nil,                                 // 20: openfga.v1.AuthorizationModel.ConditionsEntry
-	nil,                                 // 21: openfga.v1.TypeDefinition.RelationsEntry
-	nil,                                 // 22: openfga.v1.Metadata.RelationsEntry
-	nil,                                 // 23: openfga.v1.Condition.ParametersEntry
+var file_fga_v1_authzmodel_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
+var file_fga_v1_authzmodel_proto_msgTypes = make([]protoimpl.MessageInfo, 23)
+var file_fga_v1_authzmodel_proto_goTypes = []any{
+	(ConditionParamTypeRef_TypeName)(0), // 0: fga.v1.ConditionParamTypeRef.TypeName
+	(*AuthorizationModel)(nil),          // 1: fga.v1.AuthorizationModel
+	(*TypeDefinition)(nil),              // 2: fga.v1.TypeDefinition
+	(*Relation)(nil),                    // 3: fga.v1.Relation
+	(*RelationTypeInfo)(nil),            // 4: fga.v1.RelationTypeInfo
+	(*Metadata)(nil),                    // 5: fga.v1.Metadata
+	(*SourceInfo)(nil),                  // 6: fga.v1.SourceInfo
+	(*RelationMetadata)(nil),            // 7: fga.v1.RelationMetadata
+	(*RelationReference)(nil),           // 8: fga.v1.RelationReference
+	(*Wildcard)(nil),                    // 9: fga.v1.Wildcard
+	(*Usersets)(nil),                    // 10: fga.v1.Usersets
+	(*Difference)(nil),                  // 11: fga.v1.Difference
+	(*Userset)(nil),                     // 12: fga.v1.Userset
+	(*DirectUserset)(nil),               // 13: fga.v1.DirectUserset
+	(*ObjectRelation)(nil),              // 14: fga.v1.ObjectRelation
+	(*ComputedUserset)(nil),             // 15: fga.v1.ComputedUserset
+	(*TupleToUserset)(nil),              // 16: fga.v1.TupleToUserset
+	(*Condition)(nil),                   // 17: fga.v1.Condition
+	(*ConditionMetadata)(nil),           // 18: fga.v1.ConditionMetadata
+	(*ConditionParamTypeRef)(nil),       // 19: fga.v1.ConditionParamTypeRef
+	nil,                                 // 20: fga.v1.AuthorizationModel.ConditionsEntry
+	nil,                                 // 21: fga.v1.TypeDefinition.RelationsEntry
+	nil,                                 // 22: fga.v1.Metadata.RelationsEntry
+	nil,                                 // 23: fga.v1.Condition.ParametersEntry
 }
-var file_openfga_v1_authzmodel_proto_depIdxs = []int32{
-	2,  // 0: openfga.v1.AuthorizationModel.type_definitions:type_name -> openfga.v1.TypeDefinition
-	20, // 1: openfga.v1.AuthorizationModel.conditions:type_name -> openfga.v1.AuthorizationModel.ConditionsEntry
-	21, // 2: openfga.v1.TypeDefinition.relations:type_name -> openfga.v1.TypeDefinition.RelationsEntry
-	5,  // 3: openfga.v1.TypeDefinition.metadata:type_name -> openfga.v1.Metadata
-	12, // 4: openfga.v1.Relation.rewrite:type_name -> openfga.v1.Userset
-	4,  // 5: openfga.v1.Relation.type_info:type_name -> openfga.v1.RelationTypeInfo
-	8,  // 6: openfga.v1.RelationTypeInfo.directly_related_user_types:type_name -> openfga.v1.RelationReference
-	22, // 7: openfga.v1.Metadata.relations:type_name -> openfga.v1.Metadata.RelationsEntry
-	6,  // 8: openfga.v1.Metadata.source_info:type_name -> openfga.v1.SourceInfo
-	8,  // 9: openfga.v1.RelationMetadata.directly_related_user_types:type_name -> openfga.v1.RelationReference
-	6,  // 10: openfga.v1.RelationMetadata.source_info:type_name -> openfga.v1.SourceInfo
-	9,  // 11: openfga.v1.RelationReference.wildcard:type_name -> openfga.v1.Wildcard
-	12, // 12: openfga.v1.Usersets.child:type_name -> openfga.v1.Userset
-	12, // 13: openfga.v1.Difference.base:type_name -> openfga.v1.Userset
-	12, // 14: openfga.v1.Difference.subtract:type_name -> openfga.v1.Userset
-	13, // 15: openfga.v1.Userset.this:type_name -> openfga.v1.DirectUserset
-	14, // 16: openfga.v1.Userset.computed_userset:type_name -> openfga.v1.ObjectRelation
-	16, // 17: openfga.v1.Userset.tuple_to_userset:type_name -> openfga.v1.TupleToUserset
-	10, // 18: openfga.v1.Userset.union:type_name -> openfga.v1.Usersets
-	10, // 19: openfga.v1.Userset.intersection:type_name -> openfga.v1.Usersets
-	11, // 20: openfga.v1.Userset.difference:type_name -> openfga.v1.Difference
-	14, // 21: openfga.v1.TupleToUserset.tupleset:type_name -> openfga.v1.ObjectRelation
-	14, // 22: openfga.v1.TupleToUserset.computed_userset:type_name -> openfga.v1.ObjectRelation
-	23, // 23: openfga.v1.Condition.parameters:type_name -> openfga.v1.Condition.ParametersEntry
-	18, // 24: openfga.v1.Condition.metadata:type_name -> openfga.v1.ConditionMetadata
-	6,  // 25: openfga.v1.ConditionMetadata.source_info:type_name -> openfga.v1.SourceInfo
-	0,  // 26: openfga.v1.ConditionParamTypeRef.type_name:type_name -> openfga.v1.ConditionParamTypeRef.TypeName
-	19, // 27: openfga.v1.ConditionParamTypeRef.generic_types:type_name -> openfga.v1.ConditionParamTypeRef
-	17, // 28: openfga.v1.AuthorizationModel.ConditionsEntry.value:type_name -> openfga.v1.Condition
-	12, // 29: openfga.v1.TypeDefinition.RelationsEntry.value:type_name -> openfga.v1.Userset
-	7,  // 30: openfga.v1.Metadata.RelationsEntry.value:type_name -> openfga.v1.RelationMetadata
-	19, // 31: openfga.v1.Condition.ParametersEntry.value:type_name -> openfga.v1.ConditionParamTypeRef
+var file_fga_v1_authzmodel_proto_depIdxs = []int32{
+	2,  // 0: fga.v1.AuthorizationModel.type_definitions:type_name -> fga.v1.TypeDefinition
+	20, // 1: fga.v1.AuthorizationModel.conditions:type_name -> fga.v1.AuthorizationModel.ConditionsEntry
+	21, // 2: fga.v1.TypeDefinition.relations:type_name -> fga.v1.TypeDefinition.RelationsEntry
+	5,  // 3: fga.v1.TypeDefinition.metadata:type_name -> fga.v1.Metadata
+	12, // 4: fga.v1.Relation.rewrite:type_name -> fga.v1.Userset
+	4,  // 5: fga.v1.Relation.type_info:type_name -> fga.v1.RelationTypeInfo
+	8,  // 6: fga.v1.RelationTypeInfo.directly_related_user_types:type_name -> fga.v1.RelationReference
+	22, // 7: fga.v1.Metadata.relations:type_name -> fga.v1.Metadata.RelationsEntry
+	6,  // 8: fga.v1.Metadata.source_info:type_name -> fga.v1.SourceInfo
+	8,  // 9: fga.v1.RelationMetadata.directly_related_user_types:type_name -> fga.v1.RelationReference
+	6,  // 10: fga.v1.RelationMetadata.source_info:type_name -> fga.v1.SourceInfo
+	9,  // 11: fga.v1.RelationReference.wildcard:type_name -> fga.v1.Wildcard
+	12, // 12: fga.v1.Usersets.child:type_name -> fga.v1.Userset
+	12, // 13: fga.v1.Difference.base:type_name -> fga.v1.Userset
+	12, // 14: fga.v1.Difference.subtract:type_name -> fga.v1.Userset
+	13, // 15: fga.v1.Userset.this:type_name -> fga.v1.DirectUserset
+	14, // 16: fga.v1.Userset.computed_userset:type_name -> fga.v1.ObjectRelation
+	16, // 17: fga.v1.Userset.tuple_to_userset:type_name -> fga.v1.TupleToUserset
+	10, // 18: fga.v1.Userset.union:type_name -> fga.v1.Usersets
+	10, // 19: fga.v1.Userset.intersection:type_name -> fga.v1.Usersets
+	11, // 20: fga.v1.Userset.difference:type_name -> fga.v1.Difference
+	14, // 21: fga.v1.TupleToUserset.tupleset:type_name -> fga.v1.ObjectRelation
+	14, // 22: fga.v1.TupleToUserset.computed_userset:type_name -> fga.v1.ObjectRelation
+	23, // 23: fga.v1.Condition.parameters:type_name -> fga.v1.Condition.ParametersEntry
+	18, // 24: fga.v1.Condition.metadata:type_name -> fga.v1.ConditionMetadata
+	6,  // 25: fga.v1.ConditionMetadata.source_info:type_name -> fga.v1.SourceInfo
+	0,  // 26: fga.v1.ConditionParamTypeRef.type_name:type_name -> fga.v1.ConditionParamTypeRef.TypeName
+	19, // 27: fga.v1.ConditionParamTypeRef.generic_types:type_name -> fga.v1.ConditionParamTypeRef
+	17, // 28: fga.v1.AuthorizationModel.ConditionsEntry.value:type_name -> fga.v1.Condition
+	12, // 29: fga.v1.TypeDefinition.RelationsEntry.value:type_name -> fga.v1.Userset
+	7,  // 30: fga.v1.Metadata.RelationsEntry.value:type_name -> fga.v1.RelationMetadata
+	19, // 31: fga.v1.Condition.ParametersEntry.value:type_name -> fga.v1.ConditionParamTypeRef
 	32, // [32:32] is the sub-list for method output_type
 	32, // [32:32] is the sub-list for method input_type
 	32, // [32:32] is the sub-list for extension type_name
@@ -1434,16 +1434,16 @@ var file_openfga_v1_authzmodel_proto_depIdxs = []int32{
 	0,  // [0:32] is the sub-list for field type_name
 }
 
-func init() { file_openfga_v1_authzmodel_proto_init() }
-func file_openfga_v1_authzmodel_proto_init() {
-	if File_openfga_v1_authzmodel_proto != nil {
+func init() { file_fga_v1_authzmodel_proto_init() }
+func file_fga_v1_authzmodel_proto_init() {
+	if File_fga_v1_authzmodel_proto != nil {
 		return
 	}
-	file_openfga_v1_authzmodel_proto_msgTypes[7].OneofWrappers = []any{
+	file_fga_v1_authzmodel_proto_msgTypes[7].OneofWrappers = []any{
 		(*RelationReference_Relation)(nil),
 		(*RelationReference_Wildcard)(nil),
 	}
-	file_openfga_v1_authzmodel_proto_msgTypes[11].OneofWrappers = []any{
+	file_fga_v1_authzmodel_proto_msgTypes[11].OneofWrappers = []any{
 		(*Userset_This)(nil),
 		(*Userset_ComputedUserset)(nil),
 		(*Userset_TupleToUserset)(nil),
@@ -1455,18 +1455,18 @@ func file_openfga_v1_authzmodel_proto_init() {
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_openfga_v1_authzmodel_proto_rawDesc), len(file_openfga_v1_authzmodel_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_fga_v1_authzmodel_proto_rawDesc), len(file_fga_v1_authzmodel_proto_rawDesc)),
 			NumEnums:      1,
 			NumMessages:   23,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_openfga_v1_authzmodel_proto_goTypes,
-		DependencyIndexes: file_openfga_v1_authzmodel_proto_depIdxs,
-		EnumInfos:         file_openfga_v1_authzmodel_proto_enumTypes,
-		MessageInfos:      file_openfga_v1_authzmodel_proto_msgTypes,
+		GoTypes:           file_fga_v1_authzmodel_proto_goTypes,
+		DependencyIndexes: file_fga_v1_authzmodel_proto_depIdxs,
+		EnumInfos:         file_fga_v1_authzmodel_proto_enumTypes,
+		MessageInfos:      file_fga_v1_authzmodel_proto_msgTypes,
 	}.Build()
-	File_openfga_v1_authzmodel_proto = out.File
-	file_openfga_v1_authzmodel_proto_goTypes = nil
-	file_openfga_v1_authzmodel_proto_depIdxs = nil
+	File_fga_v1_authzmodel_proto = out.File
+	file_fga_v1_authzmodel_proto_goTypes = nil
+	file_fga_v1_authzmodel_proto_depIdxs = nil
 }

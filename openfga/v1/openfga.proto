@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-package openfga.v1;
+package fga.v1;
 
 import "google/api/field_behavior.proto";
 import "google/protobuf/struct.proto";
@@ -8,11 +8,11 @@ import "google/protobuf/timestamp.proto";
 import "protoc-gen-openapiv2/options/annotations.proto";
 import "validate/validate.proto";
 
-// Object represents an OpenFGA Object.
+// Object represents an FGA Object.
 //
 // An Object is composed of a type and identifier (e.g. 'document:1')
 //
-// See https://openfga.dev/docs/concepts#what-is-an-object
+// See https://fga.dev/docs/concepts#what-is-an-object
 message Object {
   string type = 1 [
     (validate.rules).string = {
@@ -40,7 +40,7 @@ message Object {
 // - Specific userset (e.g. 'group:engineering#member')
 // - Public-typed wildcard (e.g. 'user:*')
 //
-// See https://openfga.dev/docs/concepts#what-is-a-user
+// See https://fga.dev/docs/concepts#what-is-a-user
 message User {
   oneof user {
     Object object = 1;
@@ -55,7 +55,7 @@ message User {
 //
 // `group:fga#member` represents all members of group FGA, not to be confused by `group:fga` which represents the group itself as a specific object.
 //
-// See: https://openfga.dev/docs/modeling/building-blocks/usersets#what-is-a-userset
+// See: https://fga.dev/docs/modeling/building-blocks/usersets#what-is-a-userset
 message UsersetUser {
   string type = 1 [
     (validate.rules).string = {
@@ -146,7 +146,7 @@ message TupleKeyWithoutCondition {
 //
 // `employee:*` represents every object of type `employee`, including those not currently present in the system
 //
-// See https://openfga.dev/docs/concepts#what-is-type-bound-public-access
+// See https://fga.dev/docs/concepts#what-is-type-bound-public-access
 message TypedWildcard {
   string type = 1 [
     (validate.rules).string = {

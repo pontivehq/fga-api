@@ -14,7 +14,7 @@ if [[ "$files" =~ \.proto ]]
 then
     # Check if there's a staged diff in /docs and in the generated pb.go files
     docs_change=$(git diff --cached --raw docs/)
-    go_change=$(git diff --cached --raw proto/openfga/)
+    go_change=$(git diff --cached --raw proto/fga/)
     if [ -n "$docs_change" ] && [ -n "$go_change" ]; then
       # Both were changed, we're good
       exit 0

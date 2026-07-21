@@ -2,7 +2,7 @@
 // versions:
 // 	protoc-gen-go v1.36.11
 // 	protoc        (unknown)
-// source: openfga/v1/openfga_service_consistency.proto
+// source: fga/v1/fga_service_consistency.proto
 
 package fgav1
 
@@ -59,11 +59,11 @@ func (x ConsistencyPreference) String() string {
 }
 
 func (ConsistencyPreference) Descriptor() protoreflect.EnumDescriptor {
-	return file_openfga_v1_openfga_service_consistency_proto_enumTypes[0].Descriptor()
+	return file_fga_v1_fga_service_consistency_proto_enumTypes[0].Descriptor()
 }
 
 func (ConsistencyPreference) Type() protoreflect.EnumType {
-	return &file_openfga_v1_openfga_service_consistency_proto_enumTypes[0]
+	return &file_fga_v1_fga_service_consistency_proto_enumTypes[0]
 }
 
 func (x ConsistencyPreference) Number() protoreflect.EnumNumber {
@@ -72,40 +72,40 @@ func (x ConsistencyPreference) Number() protoreflect.EnumNumber {
 
 // Deprecated: Use ConsistencyPreference.Descriptor instead.
 func (ConsistencyPreference) EnumDescriptor() ([]byte, []int) {
-	return file_openfga_v1_openfga_service_consistency_proto_rawDescGZIP(), []int{0}
+	return file_fga_v1_fga_service_consistency_proto_rawDescGZIP(), []int{0}
 }
 
-var File_openfga_v1_openfga_service_consistency_proto protoreflect.FileDescriptor
+var File_fga_v1_fga_service_consistency_proto protoreflect.FileDescriptor
 
-const file_openfga_v1_openfga_service_consistency_proto_rawDesc = "" +
+const file_fga_v1_fga_service_consistency_proto_rawDesc = "" +
 	"\n" +
-	",openfga/v1/openfga_service_consistency.proto\x12\n" +
-	"openfga.v1*W\n" +
+	",fga/v1/fga_service_consistency.proto\x12\n" +
+	"fga.v1*W\n" +
 	"\x15ConsistencyPreference\x12\x0f\n" +
 	"\vUNSPECIFIED\x10\x00\x12\x14\n" +
 	"\x10MINIMIZE_LATENCY\x10d\x12\x17\n" +
 	"\x12HIGHER_CONSISTENCY\x10\xc8\x01B\xac\x01\n" +
-	"\x0ecom.openfga.v1B\x1eOpenfgaServiceConsistencyProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.fga.v1B\x1eOpenfgaServiceConsistencyProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 
 var (
-	file_openfga_v1_openfga_service_consistency_proto_rawDescOnce sync.Once
-	file_openfga_v1_openfga_service_consistency_proto_rawDescData []byte
+	file_fga_v1_fga_service_consistency_proto_rawDescOnce sync.Once
+	file_fga_v1_fga_service_consistency_proto_rawDescData []byte
 )
 
-func file_openfga_v1_openfga_service_consistency_proto_rawDescGZIP() []byte {
-	file_openfga_v1_openfga_service_consistency_proto_rawDescOnce.Do(func() {
-		file_openfga_v1_openfga_service_consistency_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_openfga_v1_openfga_service_consistency_proto_rawDesc), len(file_openfga_v1_openfga_service_consistency_proto_rawDesc)))
+func file_fga_v1_fga_service_consistency_proto_rawDescGZIP() []byte {
+	file_fga_v1_fga_service_consistency_proto_rawDescOnce.Do(func() {
+		file_fga_v1_fga_service_consistency_proto_rawDescData = protoimpl.X.CompressGZIP(unsafe.Slice(unsafe.StringData(file_fga_v1_fga_service_consistency_proto_rawDesc), len(file_fga_v1_fga_service_consistency_proto_rawDesc)))
 	})
-	return file_openfga_v1_openfga_service_consistency_proto_rawDescData
+	return file_fga_v1_fga_service_consistency_proto_rawDescData
 }
 
-var file_openfga_v1_openfga_service_consistency_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
-var file_openfga_v1_openfga_service_consistency_proto_goTypes = []any{
-	(ConsistencyPreference)(0), // 0: openfga.v1.ConsistencyPreference
+var file_fga_v1_fga_service_consistency_proto_enumTypes = make([]protoimpl.EnumInfo, 1)
+var file_fga_v1_fga_service_consistency_proto_goTypes = []any{
+	(ConsistencyPreference)(0), // 0: fga.v1.ConsistencyPreference
 }
-var file_openfga_v1_openfga_service_consistency_proto_depIdxs = []int32{
+var file_fga_v1_fga_service_consistency_proto_depIdxs = []int32{
 	0, // [0:0] is the sub-list for method output_type
 	0, // [0:0] is the sub-list for method input_type
 	0, // [0:0] is the sub-list for extension type_name
@@ -113,26 +113,26 @@ var file_openfga_v1_openfga_service_consistency_proto_depIdxs = []int32{
 	0, // [0:0] is the sub-list for field type_name
 }
 
-func init() { file_openfga_v1_openfga_service_consistency_proto_init() }
-func file_openfga_v1_openfga_service_consistency_proto_init() {
-	if File_openfga_v1_openfga_service_consistency_proto != nil {
+func init() { file_fga_v1_fga_service_consistency_proto_init() }
+func file_fga_v1_fga_service_consistency_proto_init() {
+	if File_fga_v1_fga_service_consistency_proto != nil {
 		return
 	}
 	type x struct{}
 	out := protoimpl.TypeBuilder{
 		File: protoimpl.DescBuilder{
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
-			RawDescriptor: unsafe.Slice(unsafe.StringData(file_openfga_v1_openfga_service_consistency_proto_rawDesc), len(file_openfga_v1_openfga_service_consistency_proto_rawDesc)),
+			RawDescriptor: unsafe.Slice(unsafe.StringData(file_fga_v1_fga_service_consistency_proto_rawDesc), len(file_fga_v1_fga_service_consistency_proto_rawDesc)),
 			NumEnums:      1,
 			NumMessages:   0,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
-		GoTypes:           file_openfga_v1_openfga_service_consistency_proto_goTypes,
-		DependencyIndexes: file_openfga_v1_openfga_service_consistency_proto_depIdxs,
-		EnumInfos:         file_openfga_v1_openfga_service_consistency_proto_enumTypes,
+		GoTypes:           file_fga_v1_fga_service_consistency_proto_goTypes,
+		DependencyIndexes: file_fga_v1_fga_service_consistency_proto_depIdxs,
+		EnumInfos:         file_fga_v1_fga_service_consistency_proto_enumTypes,
 	}.Build()
-	File_openfga_v1_openfga_service_consistency_proto = out.File
-	file_openfga_v1_openfga_service_consistency_proto_goTypes = nil
-	file_openfga_v1_openfga_service_consistency_proto_depIdxs = nil
+	File_fga_v1_fga_service_consistency_proto = out.File
+	file_fga_v1_fga_service_consistency_proto_goTypes = nil
+	file_fga_v1_fga_service_consistency_proto_depIdxs = nil
 }
