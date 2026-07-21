@@ -4,7 +4,7 @@
 // 	protoc        (unknown)
 // source: openfga/v1/openapi.proto
 
-package openfgav1
+package fgav1
 
 import (
 	reflect "reflect"
@@ -54,7 +54,7 @@ const file_openfga_v1_openapi_proto_rawDesc = "" +
 	"\x03500\x12\\\n" +
 	",Request failed due to internal server error.\x12,\n" +
 	"*\x1a(.openfga.v1.InternalErrorMessageResponse\n" +
-	"\x0ecom.openfga.v1B\fOpenapiProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.openfga.v1B\fOpenapiProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 

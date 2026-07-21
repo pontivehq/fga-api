@@ -4,7 +4,7 @@
 // 	protoc        (unknown)
 // source: openfga/v1/openfga_service.proto
 
-package openfgav1
+package fgav1
 
 import (
 	reflect "reflect"
@@ -3884,7 +3884,7 @@ const file_openfga_v1_openfga_service_proto_rawDesc = "" +
 	"of that type have a relation to the object; it is possible that negations exist and checks should still be queried\n" +
 	"on individual subjects to ensure access to that document.The number of users in the response array will be limited by the execution timeout specified in the flag OPENFGA_LIST_USERS_DEADLINE and by the upper bound specified in the flag OPENFGA_LIST_USERS_MAX_RESULTS, whichever is hit first.\n" +
 	"The returned users will not be sorted, and therefore two identical calls may yield different sets of users.*\tListUsers\x82\xd3\xe4\x93\x02\":\x01*\"\x1d/stores/{store_id}/list-usersB\xa1\x01\n" +
-	"\x0ecom.openfga.v1B\x13OpenfgaServiceProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.openfga.v1B\x13OpenfgaServiceProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 

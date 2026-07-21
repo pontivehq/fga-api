@@ -4,7 +4,7 @@
 // 	protoc        (unknown)
 // source: openfga/v1/openfga.proto
 
-package openfgav1
+package fgav1
 
 import (
 	reflect "reflect"
@@ -1473,7 +1473,7 @@ const file_openfga_v1_openfga_proto_rawDesc = "" +
 	"\x0eTupleOperation\x12\x19\n" +
 	"\x15TUPLE_OPERATION_WRITE\x10\x00\x12\x1a\n" +
 	"\x16TUPLE_OPERATION_DELETE\x10\x01B\x9a\x01\n" +
-	"\x0ecom.openfga.v1B\fOpenfgaProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.openfga.v1B\fOpenfgaProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 

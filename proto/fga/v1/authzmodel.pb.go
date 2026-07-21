@@ -4,7 +4,7 @@
 // 	protoc        (unknown)
 // source: openfga/v1/authzmodel.proto
 
-package openfgav1
+package fgav1
 
 import (
 	reflect "reflect"
@@ -1350,7 +1350,7 @@ const file_openfga_v1_authzmodel_proto_rawDesc = "" +
 	"\x0eTYPE_NAME_LIST\x10\n" +
 	"\x12\x17\n" +
 	"\x13TYPE_NAME_IPADDRESS\x10\vB\x9d\x01\n" +
-	"\x0ecom.openfga.v1B\x0fAuthzmodelProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.openfga.v1B\x0fAuthzmodelProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 

@@ -2,11 +2,11 @@
 // source: openfga/v1/openfga_service.proto
 
 /*
-Package openfgav1 is a reverse proxy.
+Package fgav1 is a reverse proxy.
 
 It translates gRPC into RESTful JSON APIs.
 */
-package openfgav1
+package fgav1
 
 import (
 	"context"

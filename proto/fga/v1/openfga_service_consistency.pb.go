@@ -4,7 +4,7 @@
 // 	protoc        (unknown)
 // source: openfga/v1/openfga_service_consistency.proto
 
-package openfgav1
+package fgav1
 
 import (
 	reflect "reflect"
@@ -85,7 +85,7 @@ const file_openfga_v1_openfga_service_consistency_proto_rawDesc = "" +
 	"\vUNSPECIFIED\x10\x00\x12\x14\n" +
 	"\x10MINIMIZE_LATENCY\x10d\x12\x17\n" +
 	"\x12HIGHER_CONSISTENCY\x10\xc8\x01B\xac\x01\n" +
-	"\x0ecom.openfga.v1B\x1eOpenfgaServiceConsistencyProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.openfga.v1B\x1eOpenfgaServiceConsistencyProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 
