@@ -7,14 +7,15 @@
 package openfgav1
 
 import (
+	reflect "reflect"
+	sync "sync"
+	unsafe "unsafe"
+
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
-	reflect "reflect"
-	sync "sync"
-	unsafe "unsafe"
 )
 
 const (
@@ -1349,7 +1350,7 @@ const file_openfga_v1_authzmodel_proto_rawDesc = "" +
 	"\x0eTYPE_NAME_LIST\x10\n" +
 	"\x12\x17\n" +
 	"\x13TYPE_NAME_IPADDRESS\x10\vB\x9d\x01\n" +
-	"\x0ecom.openfga.v1B\x0fAuthzmodelProtoP\x01Z1github.com/openfga/api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.openfga.v1B\x0fAuthzmodelProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 

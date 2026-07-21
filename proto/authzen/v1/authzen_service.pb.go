@@ -7,15 +7,16 @@
 package authzenv1
 
 import (
+	reflect "reflect"
+	sync "sync"
+	unsafe "unsafe"
+
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	structpb "google.golang.org/protobuf/types/known/structpb"
-	reflect "reflect"
-	sync "sync"
-	unsafe "unsafe"
 )
 
 const (
@@ -1880,7 +1881,7 @@ const file_authzen_v1_authzen_service_proto_rawDesc = "" +
 	"}\n" +
 	"```\n" +
 	"*\x10GetConfiguration\x82\xd3\xe4\x93\x02/\x12-/.well-known/authzen-configuration/{store_id}B\xa1\x01\n" +
-	"\x0ecom.authzen.v1B\x13AuthzenServiceProtoP\x01Z1github.com/openfga/api/proto/authzen/v1;authzenv1\xa2\x02\x03AXX\xaa\x02\n" +
+	"\x0ecom.authzen.v1B\x13AuthzenServiceProtoP\x01Z1github.com/revotech-group/fga-api/proto/authzen/v1;authzenv1\xa2\x02\x03AXX\xaa\x02\n" +
 	"Authzen.V1\xca\x02\n" +
 	"Authzen\\V1\xe2\x02\x16Authzen\\V1\\GPBMetadata\xea\x02\vAuthzen::V1b\x06proto3"
 

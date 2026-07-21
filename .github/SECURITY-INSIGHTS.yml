@@ -5,12 +5,12 @@ header:
   schema-version: 2.0.0
   last-updated: '2025-09-18'
   last-reviewed: '2025-09-18'
-  url: https://github.com/openfga/api
+  url: https://github.com/revotech-group/fga-api
   project-si-source: https://raw.githubusercontent.com/openfga/.github/main/SECURITY-INSIGHTS.yml
   comment: Protocol Buffers used by OpenFGA.
 
 repository:
-  url: https://github.com/openfga/api
+  url: https://github.com/revotech-group/fga-api
   status: active
   bug-fixes-only: false
   accepts-change-request: true
@@ -64,7 +64,7 @@ repository:
     dependency-management-policy: https://github.com/openfga/openfga/blob/main/docs/dependencies-policy.md
     governance: https://github.com/openfga/.github/blob/main/GOVERNANCE.md
     review-policy: https://github.com/openfga/.github/blob/main/CONTRIBUTING.md
-    security-policy: https://github.com/openfga/api/SECURITY.md
+    security-policy: https://github.com/revotech-group/fga-api/SECURITY.md
 
   security:
     assessments:

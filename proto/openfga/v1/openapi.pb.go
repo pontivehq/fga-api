@@ -7,11 +7,12 @@
 package openfgav1
 
 import (
+	reflect "reflect"
+	unsafe "unsafe"
+
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
-	reflect "reflect"
-	unsafe "unsafe"
 )
 
 const (
@@ -53,7 +54,7 @@ const file_openfga_v1_openapi_proto_rawDesc = "" +
 	"\x03500\x12\\\n" +
 	",Request failed due to internal server error.\x12,\n" +
 	"*\x1a(.openfga.v1.InternalErrorMessageResponse\n" +
-	"\x0ecom.openfga.v1B\fOpenapiProtoP\x01Z1github.com/openfga/api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
+	"\x0ecom.openfga.v1B\fOpenapiProtoP\x01Z1github.com/revotech-group/fga-api/proto/openfga/v1;openfgav1\xa2\x02\x03OXX\xaa\x02\n" +
 	"Openfga.V1\xca\x02\n" +
 	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
 

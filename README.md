@@ -51,7 +51,7 @@ may be overly strict. In those cases you can bypass it with `commit --no-verify`
     ```
 3. In OpenFGA, add the following line to your `go.mod`:
     ```shell
-    replace github.com/openfga/api/proto => /path/to/proto
+    replace github.com/revotech-group/fga-api/proto => /path/to/proto
     ```
 
 ### Generating OpenAPI Documentation
@@ -78,4 +78,4 @@ See [CONTRIBUTING](https://github.com/openfga/.github/blob/main/CONTRIBUTING.md)
 
 ## License
 
-This project is licensed under the Apache-2.0 license. See the [LICENSE](https://github.com/openfga/api/blob/main/LICENSE) file for more info.
+This project is licensed under the Apache-2.0 license. See the [LICENSE](https://github.com/revotech-group/fga-api/blob/main/LICENSE) file for more info.

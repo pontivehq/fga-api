@@ -1,4 +1,4 @@
-module github.com/openfga/api/proto
+module github.com/revotech-group/fga-api/proto
 
 go 1.25.0
 

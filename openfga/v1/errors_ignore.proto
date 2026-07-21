@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package openfga.v1;
 
-import "protoc-gen-openapiv2/options/annotations.proto";
+import "protoc-gen-openapiv2/options/openapiv2.proto";
 
 enum AuthErrorCode {
   no_auth_error = 0;
