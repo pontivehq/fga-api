@@ -7,12 +7,11 @@
 package fgav1
 
 import (
+	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
+	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
 	sync "sync"
 	unsafe "unsafe"
-
-	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
-	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 )
 
 const (
@@ -79,15 +78,13 @@ var File_fga_v1_fga_service_consistency_proto protoreflect.FileDescriptor
 
 const file_fga_v1_fga_service_consistency_proto_rawDesc = "" +
 	"\n" +
-	",fga/v1/fga_service_consistency.proto\x12\n" +
-	"fga.v1*W\n" +
+	"$fga/v1/fga_service_consistency.proto\x12\x06fga.v1*W\n" +
 	"\x15ConsistencyPreference\x12\x0f\n" +
 	"\vUNSPECIFIED\x10\x00\x12\x14\n" +
 	"\x10MINIMIZE_LATENCY\x10d\x12\x17\n" +
-	"\x12HIGHER_CONSISTENCY\x10\xc8\x01B\xac\x01\n" +
-	"\x0ecom.fga.v1B\x1eOpenfgaServiceConsistencyProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
-	"Openfga.V1\xca\x02\n" +
-	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
+	"\x12HIGHER_CONSISTENCY\x10\xc8\x01B\x97\x01\n" +
+	"\n" +
+	"com.fga.v1B\x1aFgaServiceConsistencyProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_fga_service_consistency_proto_rawDescOnce sync.Once

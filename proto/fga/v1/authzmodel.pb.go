@@ -7,15 +7,14 @@
 package fgav1
 
 import (
-	reflect "reflect"
-	sync "sync"
-	unsafe "unsafe"
-
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
+	reflect "reflect"
+	sync "sync"
+	unsafe "unsafe"
 )
 
 const (
@@ -1244,69 +1243,68 @@ var File_fga_v1_authzmodel_proto protoreflect.FileDescriptor
 
 const file_fga_v1_authzmodel_proto_rawDesc = "" +
 	"\n" +
-	"\x1bfga/v1/authzmodel.proto\x12\n" +
-	"fga.v1\x1a\x1fgoogle/api/field_behavior.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x94\x06\n" +
+	"\x17fga/v1/authzmodel.proto\x12\x06fga.v1\x1a\x1fgoogle/api/field_behavior.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x88\x06\n" +
 	"\x12AuthorizationModel\x12_\n" +
 	"\x02id\x18\x01 \x01(\tBO\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x00R\x02id\x12B\n" +
-	"\x0eschema_version\x18\x02 \x01(\tB\x1a\xe0A\x02\xfaB\x14r\x122\r^[1-9].[1-9]$\xd0\x01\x00R\x0eschema_version\x12\x8f\x03\n" +
-	"\x10type_definitions\x18\x03 \x03(\v2\x1a.fga.v1.TypeDefinitionB\xc6\x02\x92A\xbf\x02J\xbc\x02[{\"type\": \"user\"}, {\"type\":\"document\",\"relations\":{\"reader\":{\"union\":{\"child\":[{\"this\":{}},{\"computedUserset\":{\"object\":\"\",\"relation\":\"writer\"}}]}},\"writer\":{\"this\":{}}},\"metadata\":{\"relations\":{\"reader\":{\"directly_related_user_types\":[{\"type\":\"user\"}]},\"writer\":{\"directly_related_user_types\":[{\"type\":\"user\"}]}}}}]\xe0A\x02R\x10type_definitions\x12q\n" +
+	"\x0eschema_version\x18\x02 \x01(\tB\x1a\xe0A\x02\xfaB\x14r\x122\r^[1-9].[1-9]$\xd0\x01\x00R\x0eschema_version\x12\x8b\x03\n" +
+	"\x10type_definitions\x18\x03 \x03(\v2\x16.fga.v1.TypeDefinitionB\xc6\x02\x92A\xbf\x02J\xbc\x02[{\"type\": \"user\"}, {\"type\":\"document\",\"relations\":{\"reader\":{\"union\":{\"child\":[{\"this\":{}},{\"computedUserset\":{\"object\":\"\",\"relation\":\"writer\"}}]}},\"writer\":{\"this\":{}}},\"metadata\":{\"relations\":{\"reader\":{\"directly_related_user_types\":[{\"type\":\"user\"}]},\"writer\":{\"directly_related_user_types\":[{\"type\":\"user\"}]}}}}]\xe0A\x02R\x10type_definitions\x12m\n" +
 	"\n" +
-	"conditions\x18\x04 \x03(\v2..fga.v1.AuthorizationModel.ConditionsEntryB!\xfaB\x1e\x9a\x01\x1b\x10\x19\"\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\n" +
-	"conditions\x1aT\n" +
+	"conditions\x18\x04 \x03(\v2*.fga.v1.AuthorizationModel.ConditionsEntryB!\xfaB\x1e\x9a\x01\x1b\x10\x19\"\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\n" +
+	"conditions\x1aP\n" +
 	"\x0fConditionsEntry\x12\x10\n" +
-	"\x03key\x18\x01 \x01(\tR\x03key\x12+\n" +
-	"\x05value\x18\x02 \x01(\v2\x15.fga.v1.ConditionR\x05value:\x028\x01\"\xbd\x03\n" +
+	"\x03key\x18\x01 \x01(\tR\x03key\x12'\n" +
+	"\x05value\x18\x02 \x01(\v2\x11.fga.v1.ConditionR\x05value:\x028\x01\"\xb1\x03\n" +
 	"\x0eTypeDefinition\x12A\n" +
 	"\x04type\x18\x01 \x01(\tB-\x92A\fJ\n" +
-	"\"document\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x12\xe2\x01\n" +
-	"\trelations\x18\x02 \x03(\v2).fga.v1.TypeDefinition.RelationsEntryB\x98\x01\x92AyJw{\"reader\":{\"union\":{\"child\":[{\"this\":{}},{\"computedUserset\":{\"object\":\"\",\"relation\":\"writer\"}}]}},\"writer\":{\"this\":{}}}\xfaB\x19\x9a\x01\x16\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\trelations\x120\n" +
-	"\bmetadata\x18\x03 \x01(\v2\x14.fga.v1.MetadataR\bmetadata\x1aQ\n" +
+	"\"document\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x12\xde\x01\n" +
+	"\trelations\x18\x02 \x03(\v2%.fga.v1.TypeDefinition.RelationsEntryB\x98\x01\x92AyJw{\"reader\":{\"union\":{\"child\":[{\"this\":{}},{\"computedUserset\":{\"object\":\"\",\"relation\":\"writer\"}}]}},\"writer\":{\"this\":{}}}\xfaB\x19\x9a\x01\x16\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\trelations\x12,\n" +
+	"\bmetadata\x18\x03 \x01(\v2\x10.fga.v1.MetadataR\bmetadata\x1aM\n" +
 	"\x0eRelationsEntry\x12\x10\n" +
-	"\x03key\x18\x01 \x01(\tR\x03key\x12)\n" +
-	"\x05value\x18\x02 \x01(\v2\x13.fga.v1.UsersetR\x05value:\x028\x01\"\xb1\x01\n" +
+	"\x03key\x18\x01 \x01(\tR\x03key\x12%\n" +
+	"\x05value\x18\x02 \x01(\v2\x0f.fga.v1.UsersetR\x05value:\x028\x01\"\xa9\x01\n" +
 	"\bRelation\x12.\n" +
-	"\x04name\x18\x01 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\x04name\x12:\n" +
-	"\arewrite\x18\x02 \x01(\v2\x13.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\arewrite\x129\n" +
-	"\ttype_info\x18\x03 \x01(\v2\x1c.fga.v1.RelationTypeInfoR\btypeInfo\"s\n" +
-	"\x10RelationTypeInfo\x12_\n" +
-	"\x1bdirectly_related_user_types\x18\x01 \x03(\v2\x1d.fga.v1.RelationReferenceR\x1bdirectly_related_user_types\"\x97\x02\n" +
-	"\bMetadata\x12A\n" +
-	"\trelations\x18\x01 \x03(\v2#.fga.v1.Metadata.RelationsEntryR\trelations\x122\n" +
-	"\x06module\x18\x02 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x128\n" +
-	"\vsource_info\x18\x03 \x01(\v2\x16.fga.v1.SourceInfoR\vsource_info\x1aZ\n" +
+	"\x04name\x18\x01 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\x04name\x126\n" +
+	"\arewrite\x18\x02 \x01(\v2\x0f.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\arewrite\x125\n" +
+	"\ttype_info\x18\x03 \x01(\v2\x18.fga.v1.RelationTypeInfoR\btypeInfo\"o\n" +
+	"\x10RelationTypeInfo\x12[\n" +
+	"\x1bdirectly_related_user_types\x18\x01 \x03(\v2\x19.fga.v1.RelationReferenceR\x1bdirectly_related_user_types\"\x8b\x02\n" +
+	"\bMetadata\x12=\n" +
+	"\trelations\x18\x01 \x03(\v2\x1f.fga.v1.Metadata.RelationsEntryR\trelations\x122\n" +
+	"\x06module\x18\x02 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x124\n" +
+	"\vsource_info\x18\x03 \x01(\v2\x12.fga.v1.SourceInfoR\vsource_info\x1aV\n" +
 	"\x0eRelationsEntry\x12\x10\n" +
-	"\x03key\x18\x01 \x01(\tR\x03key\x122\n" +
-	"\x05value\x18\x02 \x01(\v2\x1c.fga.v1.RelationMetadataR\x05value:\x028\x01\"J\n" +
+	"\x03key\x18\x01 \x01(\tR\x03key\x12.\n" +
+	"\x05value\x18\x02 \x01(\v2\x18.fga.v1.RelationMetadataR\x05value:\x028\x01\"J\n" +
 	"\n" +
 	"SourceInfo\x12<\n" +
-	"\x04file\x18\x01 \x01(\tB(\xfaB%r#2\x1e^[a-zA-Z0-9_\\-\\/]{1,100}\\.fga$\xd0\x01\x01R\x04file\"\xe1\x01\n" +
-	"\x10RelationMetadata\x12_\n" +
-	"\x1bdirectly_related_user_types\x18\x01 \x03(\v2\x1d.fga.v1.RelationReferenceR\x1bdirectly_related_user_types\x122\n" +
-	"\x06module\x18\x02 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x128\n" +
-	"\vsource_info\x18\x03 \x01(\v2\x16.fga.v1.SourceInfoR\vsource_info\"\xa0\x02\n" +
+	"\x04file\x18\x01 \x01(\tB(\xfaB%r#2\x1e^[a-zA-Z0-9_\\-\\/]{1,100}\\.fga$\xd0\x01\x01R\x04file\"\xd9\x01\n" +
+	"\x10RelationMetadata\x12[\n" +
+	"\x1bdirectly_related_user_types\x18\x01 \x03(\v2\x19.fga.v1.RelationReferenceR\x1bdirectly_related_user_types\x122\n" +
+	"\x06module\x18\x02 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x124\n" +
+	"\vsource_info\x18\x03 \x01(\v2\x12.fga.v1.SourceInfoR\vsource_info\"\x9c\x02\n" +
 	"\x11RelationReference\x12>\n" +
 	"\x04type\x18\x01 \x01(\tB*\x92A\tJ\a\"group\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x12E\n" +
 	"\brelation\x18\x02 \x01(\tB'\x92A\n" +
-	"J\b\"member\"\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01H\x00R\brelation\x122\n" +
-	"\bwildcard\x18\x03 \x01(\v2\x14.fga.v1.WildcardH\x00R\bwildcard\x128\n" +
+	"J\b\"member\"\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01H\x00R\brelation\x12.\n" +
+	"\bwildcard\x18\x03 \x01(\v2\x10.fga.v1.WildcardH\x00R\bwildcard\x128\n" +
 	"\tcondition\x18\x04 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\tconditionB\x16\n" +
 	"\x14relation_or_wildcard\"\n" +
 	"\n" +
-	"\bWildcard\":\n" +
-	"\bUsersets\x12.\n" +
-	"\x05child\x18\x01 \x03(\v2\x13.fga.v1.UsersetB\x03\xe0A\x02R\x05child\"\x80\x01\n" +
+	"\bWildcard\"6\n" +
+	"\bUsersets\x12*\n" +
+	"\x05child\x18\x01 \x03(\v2\x0f.fga.v1.UsersetB\x03\xe0A\x02R\x05child\"x\n" +
 	"\n" +
-	"Difference\x124\n" +
-	"\x04base\x18\x01 \x01(\v2\x13.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x04base\x12<\n" +
-	"\bsubtract\x18\x02 \x01(\v2\x13.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\bsubtract\"\xfa\x02\n" +
-	"\aUserset\x12/\n" +
-	"\x04this\x18\x01 \x01(\v2\x19.fga.v1.DirectUsersetH\x00R\x04this\x12G\n" +
-	"\x10computed_userset\x18\x02 \x01(\v2\x1a.fga.v1.ObjectRelationH\x00R\x0fcomputedUserset\x12F\n" +
-	"\x10tuple_to_userset\x18\x03 \x01(\v2\x1a.fga.v1.TupleToUsersetH\x00R\x0etupleToUserset\x12,\n" +
-	"\x05union\x18\x04 \x01(\v2\x14.fga.v1.UsersetsH\x00R\x05union\x12:\n" +
-	"\fintersection\x18\x05 \x01(\v2\x14.fga.v1.UsersetsH\x00R\fintersection\x128\n" +
+	"Difference\x120\n" +
+	"\x04base\x18\x01 \x01(\v2\x0f.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x04base\x128\n" +
+	"\bsubtract\x18\x02 \x01(\v2\x0f.fga.v1.UsersetB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\bsubtract\"\xe2\x02\n" +
+	"\aUserset\x12+\n" +
+	"\x04this\x18\x01 \x01(\v2\x15.fga.v1.DirectUsersetH\x00R\x04this\x12C\n" +
+	"\x10computed_userset\x18\x02 \x01(\v2\x16.fga.v1.ObjectRelationH\x00R\x0fcomputedUserset\x12B\n" +
+	"\x10tuple_to_userset\x18\x03 \x01(\v2\x16.fga.v1.TupleToUsersetH\x00R\x0etupleToUserset\x12(\n" +
+	"\x05union\x18\x04 \x01(\v2\x10.fga.v1.UsersetsH\x00R\x05union\x126\n" +
+	"\fintersection\x18\x05 \x01(\v2\x10.fga.v1.UsersetsH\x00R\fintersection\x124\n" +
 	"\n" +
-	"difference\x18\x06 \x01(\v2\x16.fga.v1.DifferenceH\x00R\n" +
+	"difference\x18\x06 \x01(\v2\x12.fga.v1.DifferenceH\x00R\n" +
 	"differenceB\t\n" +
 	"\auserset\"\x0f\n" +
 	"\rDirectUserset\"W\n" +
@@ -1314,28 +1312,28 @@ const file_fga_v1_authzmodel_proto_rawDesc = "" +
 	"\x06object\x18\x01 \x01(\tB\b\xfaB\x05r\x03(\x80\x02R\x06object\x12#\n" +
 	"\brelation\x18\x02 \x01(\tB\a\xfaB\x04r\x02(2R\brelation\"<\n" +
 	"\x0fComputedUserset\x12)\n" +
-	"\brelation\x18\x01 \x01(\tB\r\xe0A\x02\xfaB\ar\x05(2\xd0\x01\x00R\brelation\"\xa9\x01\n" +
-	"\x0eTupleToUserset\x12C\n" +
-	"\btupleset\x18\x01 \x01(\v2\x1a.fga.v1.ObjectRelationB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\btupleset\x12R\n" +
-	"\x10computed_userset\x18\x02 \x01(\v2\x1a.fga.v1.ObjectRelationB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x0fcomputedUserset\"\xf2\x02\n" +
+	"\brelation\x18\x01 \x01(\tB\r\xe0A\x02\xfaB\ar\x05(2\xd0\x01\x00R\brelation\"\xa1\x01\n" +
+	"\x0eTupleToUserset\x12?\n" +
+	"\btupleset\x18\x01 \x01(\v2\x16.fga.v1.ObjectRelationB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\btupleset\x12N\n" +
+	"\x10computed_userset\x18\x02 \x01(\v2\x16.fga.v1.ObjectRelationB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x0fcomputedUserset\"\xe6\x02\n" +
 	"\tCondition\x121\n" +
 	"\x04name\x18\x01 \x01(\tB\x1d\xe0A\x02\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x00R\x04name\x12.\n" +
 	"\n" +
 	"expression\x18\x02 \x01(\tB\x0e\xe0A\x02\xfaB\br\x06(\x80\x04\xd0\x01\x00R\n" +
-	"expression\x12e\n" +
+	"expression\x12a\n" +
 	"\n" +
-	"parameters\x18\x03 \x03(\v2%.fga.v1.Condition.ParametersEntryB\x1e\xfaB\x1b\x9a\x01\x18\x10\x19\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\n" +
-	"parameters\x129\n" +
-	"\bmetadata\x18\x04 \x01(\v2\x1d.fga.v1.ConditionMetadataR\bmetadata\x1a`\n" +
+	"parameters\x18\x03 \x03(\v2!.fga.v1.Condition.ParametersEntryB\x1e\xfaB\x1b\x9a\x01\x18\x10\x19\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\n" +
+	"parameters\x125\n" +
+	"\bmetadata\x18\x04 \x01(\v2\x19.fga.v1.ConditionMetadataR\bmetadata\x1a\\\n" +
 	"\x0fParametersEntry\x12\x10\n" +
-	"\x03key\x18\x01 \x01(\tR\x03key\x127\n" +
-	"\x05value\x18\x02 \x01(\v2!.fga.v1.ConditionParamTypeRefR\x05value:\x028\x01\"\x81\x01\n" +
+	"\x03key\x18\x01 \x01(\tR\x03key\x123\n" +
+	"\x05value\x18\x02 \x01(\v2\x1d.fga.v1.ConditionParamTypeRefR\x05value:\x028\x01\"}\n" +
 	"\x11ConditionMetadata\x122\n" +
-	"\x06module\x18\x01 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x128\n" +
-	"\vsource_info\x18\x02 \x01(\v2\x16.fga.v1.SourceInfoR\vsource_info\"\xd4\x03\n" +
-	"\x15ConditionParamTypeRef\x12U\n" +
-	"\ttype_name\x18\x01 \x01(\x0e2*.fga.v1.ConditionParamTypeRef.TypeNameB\v\xe0A\x02\xfaB\x05\x82\x01\x02\x10\x01R\ttype_name\x12Q\n" +
-	"\rgeneric_types\x18\x02 \x03(\v2!.fga.v1.ConditionParamTypeRefB\b\xfaB\x05\x92\x01\x02\x10\x05R\rgeneric_types\"\x90\x02\n" +
+	"\x06module\x18\x01 \x01(\tB\x1a\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\x06module\x124\n" +
+	"\vsource_info\x18\x02 \x01(\v2\x12.fga.v1.SourceInfoR\vsource_info\"\xcc\x03\n" +
+	"\x15ConditionParamTypeRef\x12Q\n" +
+	"\ttype_name\x18\x01 \x01(\x0e2&.fga.v1.ConditionParamTypeRef.TypeNameB\v\xe0A\x02\xfaB\x05\x82\x01\x02\x10\x01R\ttype_name\x12M\n" +
+	"\rgeneric_types\x18\x02 \x03(\v2\x1d.fga.v1.ConditionParamTypeRefB\b\xfaB\x05\x92\x01\x02\x10\x05R\rgeneric_types\"\x90\x02\n" +
 	"\bTypeName\x12\x19\n" +
 	"\x15TYPE_NAME_UNSPECIFIED\x10\x00\x12\x11\n" +
 	"\rTYPE_NAME_ANY\x10\x01\x12\x12\n" +
@@ -1349,10 +1347,9 @@ const file_fga_v1_authzmodel_proto_rawDesc = "" +
 	"\rTYPE_NAME_MAP\x10\t\x12\x12\n" +
 	"\x0eTYPE_NAME_LIST\x10\n" +
 	"\x12\x17\n" +
-	"\x13TYPE_NAME_IPADDRESS\x10\vB\x9d\x01\n" +
-	"\x0ecom.fga.v1B\x0fAuthzmodelProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
-	"Openfga.V1\xca\x02\n" +
-	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
+	"\x13TYPE_NAME_IPADDRESS\x10\vB\x8c\x01\n" +
+	"\n" +
+	"com.fga.v1B\x0fAuthzmodelProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_authzmodel_proto_rawDescOnce sync.Once

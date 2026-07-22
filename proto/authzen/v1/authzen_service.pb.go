@@ -7,16 +7,15 @@
 package authzenv1
 
 import (
-	reflect "reflect"
-	sync "sync"
-	unsafe "unsafe"
-
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	structpb "google.golang.org/protobuf/types/known/structpb"
+	reflect "reflect"
+	sync "sync"
+	unsafe "unsafe"
 )
 
 const (
@@ -1590,7 +1589,7 @@ const file_authzen_v1_authzen_service_proto_rawDesc = "" +
 	"\x13EvaluationsSemantic\x12\x0f\n" +
 	"\vexecute_all\x10\x00\x12\x16\n" +
 	"\x12deny_on_first_deny\x10\x01\x12\x1a\n" +
-	"\x16permit_on_first_permit\x10\x022\x99R\n" +
+	"\x16permit_on_first_permit\x10\x022\x95R\n" +
 	"\x0eAuthZenService\x12\xab\x16\n" +
 	"\n" +
 	"Evaluation\x12\x1d.authzen.v1.EvaluationRequest\x1a\x1e.authzen.v1.EvaluationResponse\"\xdd\x15\x92A\xa7\x15\x12M[Experimental] Evaluate whether a subject can perform an action on a resource\x1a\xc9\x14[Experimental] The Evaluation API determines whether a subject is authorized to perform an action on a resource. This endpoint implements the AuthZEN Access Evaluation API specification.\n" +
@@ -1863,9 +1862,9 @@ const file_authzen_v1_authzen_service_proto_rawDesc = "" +
 	"  \"page\": {\"limit\": 50}\n" +
 	"}\n" +
 	"```\n" +
-	"*\fActionSearch\x82\xd3\xe4\x93\x02/:\x01*\"*/stores/{store_id}/access/v1/search/action\x12\xca\n" +
+	"*\fActionSearch\x82\xd3\xe4\x93\x02/:\x01*\"*/stores/{store_id}/access/v1/search/action\x12\xc6\n" +
 	"\n" +
-	"\x10GetConfiguration\x12#.authzen.v1.GetConfigurationRequest\x1a$.authzen.v1.GetConfigurationResponse\"\xea\t\x92A\xb1\t\x12=[Experimental] Get AuthZEN PDP configuration and capabilities\x1a\xdd\b[Experimental] The GetConfiguration API returns metadata about the Policy Decision Point (PDP) including its name, version, supported endpoints, and capabilities. This endpoint follows the AuthZEN specification for PDP discovery.\n" +
+	"\x10GetConfiguration\x12#.authzen.v1.GetConfigurationRequest\x1a$.authzen.v1.GetConfigurationResponse\"\xe6\t\x92A\xad\t\x12=[Experimental] Get AuthZEN PDP configuration and capabilities\x1a\xd9\b[Experimental] The GetConfiguration API returns metadata about the Policy Decision Point (PDP) including its name, version, supported endpoints, and capabilities. This endpoint follows the AuthZEN specification for PDP discovery.\n" +
 	"\n" +
 	"Following the AuthZEN spec's multi-tenant pattern, FGA provides a per-store discovery endpoint at `/.well-known/authzen-configuration/{store_id}`. This returns absolute endpoint URLs specific to that store.\n" +
 	"\n" +
@@ -1880,8 +1879,8 @@ const file_authzen_v1_authzen_service_proto_rawDesc = "" +
 	"  \"search_action_endpoint\": \"https://example.com/stores/01ARZ3NDEKTSV4RRFFQ69G5FAV/access/v1/search/action\"\n" +
 	"}\n" +
 	"```\n" +
-	"*\x10GetConfiguration\x82\xd3\xe4\x93\x02/\x12-/.well-known/authzen-configuration/{store_id}B\xa1\x01\n" +
-	"\x0ecom.authzen.v1B\x13AuthzenServiceProtoP\x01Z1github.com/revotech-group/fga-api/proto/authzen/v1;authzenv1\xa2\x02\x03AXX\xaa\x02\n" +
+	"*\x10GetConfiguration\x82\xd3\xe4\x93\x02/\x12-/.well-known/authzen-configuration/{store_id}B\xac\x01\n" +
+	"\x0ecom.authzen.v1B\x13AuthzenServiceProtoP\x01Z<github.com/revotech-group/fga-api/proto/authzen/v1;authzenv1\xa2\x02\x03AXX\xaa\x02\n" +
 	"Authzen.V1\xca\x02\n" +
 	"Authzen\\V1\xe2\x02\x16Authzen\\V1\\GPBMetadata\xea\x02\vAuthzen::V1b\x06proto3"
 

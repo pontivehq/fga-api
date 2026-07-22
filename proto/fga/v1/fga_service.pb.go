@@ -7,10 +7,6 @@
 package fgav1
 
 import (
-	reflect "reflect"
-	sync "sync"
-	unsafe "unsafe"
-
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
@@ -20,6 +16,9 @@ import (
 	structpb "google.golang.org/protobuf/types/known/structpb"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"
 	wrapperspb "google.golang.org/protobuf/types/known/wrapperspb"
+	reflect "reflect"
+	sync "sync"
+	unsafe "unsafe"
 )
 
 const (
@@ -2972,8 +2971,7 @@ var File_fga_v1_fga_service_proto protoreflect.FileDescriptor
 
 const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"\n" +
-	" fga/v1/fga_service.proto\x12\n" +
-	"fga.v1\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1bgoogle/api/visibility.proto\x1a\x1cgoogle/protobuf/struct.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a\x1egoogle/protobuf/wrappers.proto\x1a\x1bfga/v1/authzmodel.proto\x1a\x1efga/v1/errors_ignore.proto\x1a\x18fga/v1/fga.proto\x1a,fga/v1/fga_service_consistency.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x91\x05\n" +
+	"\x18fga/v1/fga_service.proto\x12\x06fga.v1\x1a\x1cgoogle/api/annotations.proto\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1bgoogle/api/visibility.proto\x1a\x1cgoogle/protobuf/struct.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a\x1egoogle/protobuf/wrappers.proto\x1a\x17fga/v1/authzmodel.proto\x1a\x1afga/v1/errors_ignore.proto\x1a\x10fga/v1/fga.proto\x1a$fga/v1/fga_service_consistency.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x89\x05\n" +
 	"\x12ListObjectsRequest\x12e\n" +
 	"\bstore_id\x18\x01 \x01(\tBI\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12>\n" +
@@ -2981,24 +2979,24 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"\"document\"\xe0A\x02\xfaB\x15r\x132\x11^[^:#@\\s]{1,254}$R\x04type\x12C\n" +
 	"\brelation\x18\x04 \x01(\tB'\x92A\n" +
 	"J\b\"reader\"\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x127\n" +
-	"\x04user\x18\x05 \x01(\tB#\x92A\x13J\v\"user:anne\"x\x80\x04\x80\x01\x01\xe0A\x02\xfaB\ar\x05 \x01(\x80\x04R\x04user\x12M\n" +
-	"\x11contextual_tuples\x18\x06 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
-	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12M\n" +
-	"\vconsistency\x18\b \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"a\n" +
+	"\x04user\x18\x05 \x01(\tB#\x92A\x13J\v\"user:anne\"x\x80\x04\x80\x01\x01\xe0A\x02\xfaB\ar\x05 \x01(\x80\x04R\x04user\x12I\n" +
+	"\x11contextual_tuples\x18\x06 \x01(\v2\x1b.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
+	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12I\n" +
+	"\vconsistency\x18\b \x01(\x0e2\x1d.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"a\n" +
 	"\x13ListObjectsResponse\x12J\n" +
-	"\aobjects\x18\x01 \x03(\tB0\x92A*J([\"document:roadmap\",\"document:planning\"]\xe0A\x02R\aobjects\"\xc2\x06\n" +
+	"\aobjects\x18\x01 \x03(\tB0\x92A*J([\"document:roadmap\",\"document:planning\"]\xe0A\x02R\aobjects\"\xb2\x06\n" +
 	"\x10ListUsersRequest\x12e\n" +
 	"\bstore_id\x18\x01 \x01(\tBI\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
-	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12N\n" +
-	"\x06object\x18\x03 \x01(\v2\x12.fga.v1.ObjectB\"\x92A\x14J\x12\"document:example\"\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x06object\x12C\n" +
+	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12J\n" +
+	"\x06object\x18\x03 \x01(\v2\x0e.fga.v1.ObjectB\"\x92A\x14J\x12\"document:example\"\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x06object\x12C\n" +
 	"\brelation\x18\x04 \x01(\tB'\x92A\n" +
-	"J\b\"reader\"\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x12\xd4\x01\n" +
-	"\fuser_filters\x18\x05 \x03(\v2\x1a.fga.v1.UserTypeFilterB\x93\x01\x92A\x82\x012=The type of results returned. Only accepts exactly one value.J;[{\"type\": \"user\"}, {\"type\": \"group\", \"relation\": \"member\"}]\xa0\x01\x01\xa8\x01\x01\xe0A\x02\xfaB\a\x92\x01\x04\b\x01\x10\x01R\fuser_filters\x12R\n" +
-	"\x11contextual_tuples\x18\x06 \x03(\v2\x14.fga.v1.TupleKeyB\x0e\x92A\x03\xa0\x01d\xfaB\x05\x92\x01\x02\x10dR\x11contextual_tuples\x121\n" +
-	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12M\n" +
-	"\vconsistency\x18\b \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"C\n" +
-	"\x11ListUsersResponse\x12.\n" +
-	"\x05users\x18\x01 \x03(\v2\x10.fga.v1.UserB\x06\x92A\x00\xe0A\x02R\x05users\"\x99\x05\n" +
+	"J\b\"reader\"\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x12\xd0\x01\n" +
+	"\fuser_filters\x18\x05 \x03(\v2\x16.fga.v1.UserTypeFilterB\x93\x01\x92A\x82\x012=The type of results returned. Only accepts exactly one value.J;[{\"type\": \"user\"}, {\"type\": \"group\", \"relation\": \"member\"}]\xa0\x01\x01\xa8\x01\x01\xe0A\x02\xfaB\a\x92\x01\x04\b\x01\x10\x01R\fuser_filters\x12N\n" +
+	"\x11contextual_tuples\x18\x06 \x03(\v2\x10.fga.v1.TupleKeyB\x0e\x92A\x03\xa0\x01d\xfaB\x05\x92\x01\x02\x10dR\x11contextual_tuples\x121\n" +
+	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12I\n" +
+	"\vconsistency\x18\b \x01(\x0e2\x1d.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"?\n" +
+	"\x11ListUsersResponse\x12*\n" +
+	"\x05users\x18\x01 \x03(\v2\f.fga.v1.UserB\x06\x92A\x00\xe0A\x02R\x05users\"\x91\x05\n" +
 	"\x1aStreamedListObjectsRequest\x12e\n" +
 	"\bstore_id\x18\x01 \x01(\tBI\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12>\n" +
@@ -3006,51 +3004,51 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"\"document\"\xe0A\x02\xfaB\x15r\x132\x11^[^:#@\\s]{1,254}$R\x04type\x12C\n" +
 	"\brelation\x18\x04 \x01(\tB'\x92A\n" +
 	"J\b\"reader\"\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x127\n" +
-	"\x04user\x18\x05 \x01(\tB#\x92A\x13J\v\"user:anne\"x\x80\x04\x80\x01\x01\xe0A\x02\xfaB\ar\x05 \x01(\x80\x04R\x04user\x12M\n" +
-	"\x11contextual_tuples\x18\x06 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
-	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12M\n" +
-	"\vconsistency\x18\b \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"Q\n" +
+	"\x04user\x18\x05 \x01(\tB#\x92A\x13J\v\"user:anne\"x\x80\x04\x80\x01\x01\xe0A\x02\xfaB\ar\x05 \x01(\x80\x04R\x04user\x12I\n" +
+	"\x11contextual_tuples\x18\x06 \x01(\v2\x1b.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
+	"\acontext\x18\a \x01(\v2\x17.google.protobuf.StructR\acontext\x12I\n" +
+	"\vconsistency\x18\b \x01(\x0e2\x1d.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"Q\n" +
 	"\x1bStreamedListObjectsResponse\x122\n" +
-	"\x06object\x18\x01 \x01(\tB\x1a\x92A\x14J\x12\"document:roadmap\"\xe0A\x02R\x06object\"\xa2\x04\n" +
+	"\x06object\x18\x01 \x01(\tB\x1a\x92A\x14J\x12\"document:roadmap\"\xe0A\x02R\x06object\"\x9a\x04\n" +
 	"\vReadRequest\x12h\n" +
-	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12=\n" +
-	"\ttuple_key\x18\x02 \x01(\v2\x1f.fga.v1.ReadRequestTupleKeyR\ttuple_key\x12]\n" +
+	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x129\n" +
+	"\ttuple_key\x18\x02 \x01(\v2\x1b.fga.v1.ReadRequestTupleKeyR\ttuple_key\x12]\n" +
 	"\tpage_size\x18\x03 \x01(\v2\x1b.google.protobuf.Int32ValueB\"\x92A\x16J\x0250Y\x00\x00\x00\x00\x00\x00Y@i\x00\x00\x00\x00\x00\x00\xf0?\xfaB\x06\x1a\x04\x18d(\x01R\tpage_size\x12\xbb\x01\n" +
-	"\x12continuation_token\x18\x04 \x01(\tB\x8a\x01\x92AdJb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\x12M\n" +
-	"\vconsistency\x18\x05 \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xfd\x01\n" +
+	"\x12continuation_token\x18\x04 \x01(\tB\x8a\x01\x92AdJb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\x12I\n" +
+	"\vconsistency\x18\x05 \x01(\x0e2\x1d.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xfd\x01\n" +
 	"\x13ReadRequestTupleKey\x12O\n" +
 	"\x04user\x18\x01 \x01(\tB;\x92A\x10J\v\"user:anne\"x\x80\x04\xfaB%r#(\x80\x042\x1b^[^\\s]{1,511}:[^\\s]{1,511}$\xd0\x01\x01R\x04user\x12E\n" +
 	"\brelation\x18\x02 \x01(\tB)\x92A\fJ\b\"reader\"x2\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\brelation\x12N\n" +
-	"\x06object\x18\x03 \x01(\tB6\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\"\xc3\x02\n" +
-	"\fReadResponse\x12.\n" +
-	"\x06tuples\x18\x01 \x03(\v2\x11.fga.v1.TupleB\x03\xe0A\x02R\x06tuples\x12\x82\x02\n" +
-	"\x12continuation_token\x18\x02 \x01(\tB\xd1\x01\x92A\xa7\x012AThe continuation token will be empty if there are no more tuples.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xe0A\x02\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\x83\x03\n" +
-	"\x12WriteRequestWrites\x12G\n" +
+	"\x06object\x18\x03 \x01(\tB6\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\"\xbf\x02\n" +
+	"\fReadResponse\x12*\n" +
+	"\x06tuples\x18\x01 \x03(\v2\r.fga.v1.TupleB\x03\xe0A\x02R\x06tuples\x12\x82\x02\n" +
+	"\x12continuation_token\x18\x02 \x01(\tB\xd1\x01\x92A\xa7\x012AThe continuation token will be empty if there are no more tuples.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xe0A\x02\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xff\x02\n" +
+	"\x12WriteRequestWrites\x12C\n" +
 	"\n" +
-	"tuple_keys\x18\x01 \x03(\v2\x14.fga.v1.TupleKeyB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
+	"tuple_keys\x18\x01 \x03(\v2\x10.fga.v1.TupleKeyB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
 	"tuple_keys\x12\xa3\x02\n" +
-	"\fon_duplicate\x18\x02 \x01(\tB\xfe\x01\x92A\xf7\x012\xd2\x01On 'error' ( or unspecified ), the API returns an error if an identical tuple already exists. On 'ignore', identical writes are treated as no-ops (matching on user, relation, object, and RelationshipCondition).:\x05errorJ\b\"ignore\"\xf2\x02\x05error\xf2\x02\x06ignore\xe0A\x01R\fon_duplicate\"\xd0\x02\n" +
-	"\x13WriteRequestDeletes\x12W\n" +
+	"\fon_duplicate\x18\x02 \x01(\tB\xfe\x01\x92A\xf7\x012\xd2\x01On 'error' ( or unspecified ), the API returns an error if an identical tuple already exists. On 'ignore', identical writes are treated as no-ops (matching on user, relation, object, and RelationshipCondition).:\x05errorJ\b\"ignore\"\xf2\x02\x05error\xf2\x02\x06ignore\xe0A\x01R\fon_duplicate\"\xcc\x02\n" +
+	"\x13WriteRequestDeletes\x12S\n" +
 	"\n" +
-	"tuple_keys\x18\x01 \x03(\v2$.fga.v1.TupleKeyWithoutConditionB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
+	"tuple_keys\x18\x01 \x03(\v2 .fga.v1.TupleKeyWithoutConditionB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
 	"tuple_keys\x12\xdf\x01\n" +
 	"\n" +
 	"on_missing\x18\x02 \x01(\tB\xbe\x01\x92A\xb7\x012\x92\x01On 'error', the API returns an error when deleting a tuple that does not exist. On 'ignore', deletes of non-existent tuples are treated as no-ops.:\x05errorJ\b\"ignore\"\xf2\x02\x05error\xf2\x02\x06ignore\xe0A\x01R\n" +
-	"on_missing\"\xf2\x02\n" +
+	"on_missing\"\xea\x02\n" +
 	"\fWriteRequest\x12h\n" +
-	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x126\n" +
-	"\x06writes\x18\x02 \x01(\v2\x1e.fga.v1.WriteRequestWritesR\x06writes\x129\n" +
-	"\adeletes\x18\x03 \x01(\v2\x1f.fga.v1.WriteRequestDeletesR\adeletes\x12\x84\x01\n" +
+	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x122\n" +
+	"\x06writes\x18\x02 \x01(\v2\x1a.fga.v1.WriteRequestWritesR\x06writes\x125\n" +
+	"\adeletes\x18\x03 \x01(\v2\x1b.fga.v1.WriteRequestDeletesR\adeletes\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x04 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\"\x0f\n" +
-	"\rWriteResponse\"\xc1\x04\n" +
+	"\rWriteResponse\"\xb5\x04\n" +
 	"\fCheckRequest\x12h\n" +
-	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12K\n" +
-	"\ttuple_key\x18\x02 \x01(\v2 .fga.v1.CheckRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12M\n" +
-	"\x11contextual_tuples\x18\x03 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x12\x84\x01\n" +
+	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12G\n" +
+	"\ttuple_key\x18\x02 \x01(\v2\x1c.fga.v1.CheckRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12I\n" +
+	"\x11contextual_tuples\x18\x03 \x01(\v2\x1b.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x04 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12\"\n" +
 	"\x05trace\x18\x05 \x01(\bB\f\x92A\t@\x01J\x05falseR\x05trace\x121\n" +
-	"\acontext\x18\x06 \x01(\v2\x17.google.protobuf.StructR\acontext\x12M\n" +
-	"\vconsistency\x18\a \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xee\x01\n" +
+	"\acontext\x18\x06 \x01(\v2\x17.google.protobuf.StructR\acontext\x12I\n" +
+	"\vconsistency\x18\a \x01(\x0e2\x1d.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xee\x01\n" +
 	"\x14CheckRequestTupleKey\x12?\n" +
 	"\x04user\x18\x01 \x01(\tB+\x92A\x10J\v\"user:anne\"x\x80\x04\xe0A\x02\xfaB\x12r\x102\x0e^[^\\s]{2,512}$R\x04user\x12E\n" +
 	"\brelation\x18\x02 \x01(\tB)\x92A\fJ\b\"reader\"x2\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x12N\n" +
@@ -3059,81 +3057,81 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"\aallowed\x18\x01 \x01(\bB\t\x92A\x06J\x04trueR\aallowed\x12\x1e\n" +
 	"\n" +
 	"resolution\x18\x02 \x01(\tR\n" +
-	"resolution\"\x9a\x03\n" +
+	"resolution\"\x92\x03\n" +
 	"\x11BatchCheckRequest\x12h\n" +
-	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12E\n" +
-	"\x06checks\x18\x02 \x03(\v2\x1a.fga.v1.BatchCheckItemB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\x06checks\x12\x84\x01\n" +
-	"\x16authorization_model_id\x18\x03 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12M\n" +
-	"\vconsistency\x18\x04 \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xbe\x03\n" +
-	"\x0eBatchCheckItem\x12K\n" +
-	"\ttuple_key\x18\x01 \x01(\v2 .fga.v1.CheckRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12M\n" +
-	"\x11contextual_tuples\x18\x02 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
+	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12A\n" +
+	"\x06checks\x18\x02 \x03(\v2\x16.fga.v1.BatchCheckItemB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\x06checks\x12\x84\x01\n" +
+	"\x16authorization_model_id\x18\x03 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12I\n" +
+	"\vconsistency\x18\x04 \x01(\x0e2\x1d.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\"\xb6\x03\n" +
+	"\x0eBatchCheckItem\x12G\n" +
+	"\ttuple_key\x18\x01 \x01(\v2\x1c.fga.v1.CheckRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12I\n" +
+	"\x11contextual_tuples\x18\x02 \x01(\v2\x1b.fga.v1.ContextualTupleKeysR\x11contextual_tuples\x121\n" +
 	"\acontext\x18\x03 \x01(\v2\x17.google.protobuf.StructR\acontext\x12\xdc\x01\n" +
-	"\x0ecorrelation_id\x18\x04 \x01(\tB\xb3\x01\x92A\x96\x012lcorrelation_id must be a string containing only letters, numbers, or hyphens, with length ≤ 36 characters.J&\"1cd93d8c-8e45-43c6-9a15-cbb3c7f394bc\"\xe0A\x02\xfaB\x13r\x112\x0f^[\\w\\d-]{1,36}$R\x0ecorrelation_id\"\xe6\x02\n" +
-	"\x12BatchCheckResponse\x12\xf0\x01\n" +
-	"\x06result\x18\x01 \x03(\v2*.fga.v1.BatchCheckResponse.ResultEntryB\xab\x01\x92A\xa7\x012Nmap keys are the correlation_id values from the BatchCheckItems in the requestJU{\"1cd93d8c-8e45-43c6-9a15-cbb3c7f394bc\": {\"allowed\": true, \"error\": {\"message\": \"\"}}}R\x06result\x1a]\n" +
+	"\x0ecorrelation_id\x18\x04 \x01(\tB\xb3\x01\x92A\x96\x012lcorrelation_id must be a string containing only letters, numbers, or hyphens, with length ≤ 36 characters.J&\"1cd93d8c-8e45-43c6-9a15-cbb3c7f394bc\"\xe0A\x02\xfaB\x13r\x112\x0f^[\\w\\d-]{1,36}$R\x0ecorrelation_id\"\xde\x02\n" +
+	"\x12BatchCheckResponse\x12\xec\x01\n" +
+	"\x06result\x18\x01 \x03(\v2&.fga.v1.BatchCheckResponse.ResultEntryB\xab\x01\x92A\xa7\x012Nmap keys are the correlation_id values from the BatchCheckItems in the requestJU{\"1cd93d8c-8e45-43c6-9a15-cbb3c7f394bc\": {\"allowed\": true, \"error\": {\"message\": \"\"}}}R\x06result\x1aY\n" +
 	"\vResultEntry\x12\x10\n" +
-	"\x03key\x18\x01 \x01(\tR\x03key\x128\n" +
-	"\x05value\x18\x02 \x01(\v2\".fga.v1.BatchCheckSingleResultR\x05value:\x028\x01\"t\n" +
+	"\x03key\x18\x01 \x01(\tR\x03key\x124\n" +
+	"\x05value\x18\x02 \x01(\v2\x1e.fga.v1.BatchCheckSingleResultR\x05value:\x028\x01\"p\n" +
 	"\x16BatchCheckSingleResult\x12\x1a\n" +
-	"\aallowed\x18\x01 \x01(\bH\x00R\aallowed\x12.\n" +
-	"\x05error\x18\x02 \x01(\v2\x16.fga.v1.CheckErrorH\x00R\x05errorB\x0e\n" +
-	"\fcheck_result\"\xb2\x01\n" +
+	"\aallowed\x18\x01 \x01(\bH\x00R\aallowed\x12*\n" +
+	"\x05error\x18\x02 \x01(\v2\x12.fga.v1.CheckErrorH\x00R\x05errorB\x0e\n" +
+	"\fcheck_result\"\xaa\x01\n" +
 	"\n" +
-	"CheckError\x129\n" +
-	"\vinput_error\x18\x01 \x01(\x0e2\x15.fga.v1.ErrorCodeH\x00R\vinput_error\x12G\n" +
-	"\x0einternal_error\x18\x02 \x01(\x0e2\x1d.fga.v1.InternalErrorCodeH\x00R\x0einternal_error\x12\x18\n" +
+	"CheckError\x125\n" +
+	"\vinput_error\x18\x01 \x01(\x0e2\x11.fga.v1.ErrorCodeH\x00R\vinput_error\x12C\n" +
+	"\x0einternal_error\x18\x02 \x01(\x0e2\x19.fga.v1.InternalErrorCodeH\x00R\x0einternal_error\x12\x18\n" +
 	"\amessage\x18\x03 \x01(\tR\amessageB\x06\n" +
-	"\x04code\"\xec\x03\n" +
+	"\x04code\"\xe0\x03\n" +
 	"\rExpandRequest\x12h\n" +
-	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12L\n" +
-	"\ttuple_key\x18\x02 \x01(\v2!.fga.v1.ExpandRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12\x84\x01\n" +
-	"\x16authorization_model_id\x18\x03 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12M\n" +
-	"\vconsistency\x18\x04 \x01(\x0e2!.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\x12M\n" +
-	"\x11contextual_tuples\x18\x05 \x01(\v2\x1f.fga.v1.ContextualTupleKeysR\x11contextual_tuples\"\xb4\x01\n" +
+	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12H\n" +
+	"\ttuple_key\x18\x02 \x01(\v2\x1d.fga.v1.ExpandRequestTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12\x84\x01\n" +
+	"\x16authorization_model_id\x18\x03 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xfaB(r&2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$\xd0\x01\x01R\x16authorization_model_id\x12I\n" +
+	"\vconsistency\x18\x04 \x01(\x0e2\x1d.fga.v1.ConsistencyPreferenceB\b\xfaB\x05\x82\x01\x02\x10\x01R\vconsistency\x12I\n" +
+	"\x11contextual_tuples\x18\x05 \x01(\v2\x1b.fga.v1.ContextualTupleKeysR\x11contextual_tuples\"\xb4\x01\n" +
 	"\x15ExpandRequestTupleKey\x12H\n" +
 	"\brelation\x18\x01 \x01(\tB,\x92A\fJ\b\"reader\"x2\xe0A\x02\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\brelation\x12Q\n" +
-	"\x06object\x18\x02 \x01(\tB9\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\"=\n" +
-	"\x0eExpandResponse\x12+\n" +
-	"\x04tree\x18\x01 \x01(\v2\x17.fga.v1.UsersetTreeR\x04tree\"\xe7\x01\n" +
+	"\x06object\x18\x02 \x01(\tB9\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\"9\n" +
+	"\x0eExpandResponse\x12'\n" +
+	"\x04tree\x18\x01 \x01(\v2\x13.fga.v1.UsersetTreeR\x04tree\"\xe7\x01\n" +
 	"\x1dReadAuthorizationModelRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\\\n" +
-	"\x02id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x02id\"r\n" +
-	"\x1eReadAuthorizationModelResponse\x12P\n" +
-	"\x13authorization_model\x18\x01 \x01(\v2\x1e.fga.v1.AuthorizationModelR\x13authorization_model\"\xfb\x03\n" +
+	"\x02id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x02id\"n\n" +
+	"\x1eReadAuthorizationModelResponse\x12L\n" +
+	"\x13authorization_model\x18\x01 \x01(\v2\x1a.fga.v1.AuthorizationModelR\x13authorization_model\"\xef\x03\n" +
 	"\x1eWriteAuthorizationModelRequest\x12h\n" +
-	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12Y\n" +
-	"\x10type_definitions\x18\x02 \x03(\v2\x1a.fga.v1.TypeDefinitionB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\x10type_definitions\x12B\n" +
-	"\x0eschema_version\x18\x03 \x01(\tB\x1a\xe0A\x02\xfaB\x14r\x12R\x031.0R\x031.1R\x031.2\xd0\x01\x00R\x0eschema_version\x12z\n" +
+	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12U\n" +
+	"\x10type_definitions\x18\x02 \x03(\v2\x16.fga.v1.TypeDefinitionB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\x10type_definitions\x12B\n" +
+	"\x0eschema_version\x18\x03 \x01(\tB\x1a\xe0A\x02\xfaB\x14r\x12R\x031.0R\x031.1R\x031.2\xd0\x01\x00R\x0eschema_version\x12v\n" +
 	"\n" +
-	"conditions\x18\x04 \x03(\v2:.fga.v1.WriteAuthorizationModelRequest.ConditionsEntryB\x1e\xfaB\x1b\x9a\x01\x18\x10\x19\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\n" +
-	"conditions\x1aT\n" +
+	"conditions\x18\x04 \x03(\v26.fga.v1.WriteAuthorizationModelRequest.ConditionsEntryB\x1e\xfaB\x1b\x9a\x01\x18\x10\x19\"\x14r\x122\x10^[^:#@\\s]{1,50}$R\n" +
+	"conditions\x1aP\n" +
 	"\x0fConditionsEntry\x12\x10\n" +
-	"\x03key\x18\x01 \x01(\tR\x03key\x12+\n" +
-	"\x05value\x18\x02 \x01(\v2\x15.fga.v1.ConditionR\x05value:\x028\x01\"\xa8\x01\n" +
+	"\x03key\x18\x01 \x01(\tR\x03key\x12'\n" +
+	"\x05value\x18\x02 \x01(\v2\x11.fga.v1.ConditionR\x05value:\x028\x01\"\xa8\x01\n" +
 	"\x1fWriteAuthorizationModelResponse\x12\x84\x01\n" +
 	"\x16authorization_model_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\"\x95\x03\n" +
 	"\x1eReadAuthorizationModelsRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12K\n" +
 	"\tpage_size\x18\x02 \x01(\v2\x1b.google.protobuf.Int32ValueB\x10\x92A\x04J\x0250\xfaB\x06\x1a\x04\x18d(\x01R\tpage_size\x12\xbb\x01\n" +
-	"\x12continuation_token\x18\x03 \x01(\tB\x8a\x01\x92AdJb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xfc\x02\n" +
-	"\x1fReadAuthorizationModelsResponse\x12W\n" +
-	"\x14authorization_models\x18\x01 \x03(\v2\x1e.fga.v1.AuthorizationModelB\x03\xe0A\x02R\x14authorization_models\x12\xff\x01\n" +
-	"\x12continuation_token\x18\x02 \x01(\tB\xce\x01\x92A\xa7\x012AThe continuation token will be empty if there are no more models.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xd5\x02\n" +
+	"\x12continuation_token\x18\x03 \x01(\tB\x8a\x01\x92AdJb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xf8\x02\n" +
+	"\x1fReadAuthorizationModelsResponse\x12S\n" +
+	"\x14authorization_models\x18\x01 \x03(\v2\x1a.fga.v1.AuthorizationModelB\x03\xe0A\x02R\x14authorization_models\x12\xff\x01\n" +
+	"\x12continuation_token\x18\x02 \x01(\tB\xce\x01\x92A\xa7\x012AThe continuation token will be empty if there are no more models.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xd1\x02\n" +
 	"\x16WriteAssertionsRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
-	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\x12J\n" +
+	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\x12F\n" +
 	"\n" +
-	"assertions\x18\x03 \x03(\v2\x15.fga.v1.AssertionB\x13\x92A\x03\xa0\x01d\xe0A\x02\xfaB\a\x92\x01\x04\b\x00\x10dR\n" +
+	"assertions\x18\x03 \x03(\v2\x11.fga.v1.AssertionB\x13\x92A\x03\xa0\x01d\xe0A\x02\xfaB\a\x92\x01\x04\b\x00\x10dR\n" +
 	"assertions\"\x19\n" +
 	"\x17WriteAssertionsResponse\"\x88\x02\n" +
 	"\x15ReadAssertionsRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12\x84\x01\n" +
-	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\"\xd6\x01\n" +
+	"\x16authorization_model_id\x18\x02 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\"\xd2\x01\n" +
 	"\x16ReadAssertionsResponse\x12\x84\x01\n" +
-	"\x16authorization_model_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\x125\n" +
+	"\x16authorization_model_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01G5JAVJ41T49E9TT3SKVS7X1J\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\x16authorization_model_id\x121\n" +
 	"\n" +
-	"assertions\x18\x02 \x03(\v2\x15.fga.v1.AssertionR\n" +
+	"assertions\x18\x02 \x03(\v2\x11.fga.v1.AssertionR\n" +
 	"assertions\"\xf7\x05\n" +
 	"\x12ReadChangesRequest\x12h\n" +
 	"\bstore_id\x18\x01 \x01(\tBL\x92A\x1eJ\x1c\"01YCP46JKYM8FJCQ37NMBYHE5X\"\xe0A\x02\xfaB%r#2!^[ABCDEFGHJKMNPQRSTVWXYZ0-9]{26}$R\bstore_id\x12.\n" +
@@ -3144,9 +3142,9 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"start_time\x18\x05 \x01(\v2\x1a.google.protobuf.TimestampB\x80\x02\x92A\xf4\x012\xd7\x01Start date and time of changes to read.\n" +
 	"Format: ISO 8601 timestamp (e.g., 2022-01-01T00:00:00Z)\n" +
 	"If a continuation_token is provided along side start_time, the continuation_token will take precedence over start_time.J\x182021-01-01T00:00:00.000Z\xfaB\x05\xb2\x01\x028\x01R\n" +
-	"start_time\"\xd3\x02\n" +
-	"\x13ReadChangesResponse\x126\n" +
-	"\achanges\x18\x01 \x03(\v2\x17.fga.v1.TupleChangeB\x03\xe0A\x02R\achanges\x12\x83\x02\n" +
+	"start_time\"\xcf\x02\n" +
+	"\x13ReadChangesResponse\x122\n" +
+	"\achanges\x18\x01 \x03(\v2\x13.fga.v1.TupleChangeB\x03\xe0A\x02R\achanges\x12\x83\x02\n" +
 	"\x12continuation_token\x18\x02 \x01(\tB\xd2\x01\x92A\xab\x012EThe continuation token will be identical if there are no new changes.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"g\n" +
 	"\x12CreateStoreRequest\x12Q\n" +
 	"\x04name\x18\x01 \x01(\tB=\x92A\x11J\x0f\"my-store-name\"\xe0A\x02\xfaB#r!2\x1f^[a-zA-Z0-9\\s\\.\\-\\/^_&@]{3,64}$R\x04name\"\xe6\x01\n" +
@@ -3191,26 +3189,27 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"\x11ListStoresRequest\x12D\n" +
 	"\tpage_size\x18\x01 \x01(\v2\x1b.google.protobuf.Int32ValueB\t\xfaB\x06\x1a\x04\x18d(\x01R\tpage_size\x12\xbb\x01\n" +
 	"\x12continuation_token\x18\x02 \x01(\tB\x8a\x01\x92AdJb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\x12\xa5\x02\n" +
-	"\x04name\x18\x03 \x01(\tB\x90\x02\x92A\xe0\x012\xcc\x01The name parameter instructs the API to only include results that match that name.Multiple results may be returned. Only exact matches will be returned; substring matches and regexes will not be evaluatedJ\x0f\"my-store-name\"\xe0A\x01\xfaB&r$2\x1f^[a-zA-Z0-9\\s\\.\\-\\/^_&@]{3,64}$\xd0\x01\x01R\x04name\"\xc9\x02\n" +
-	"\x12ListStoresResponse\x12.\n" +
-	"\x06stores\x18\x01 \x03(\v2\x11.fga.v1.StoreB\x03\xe0A\x02R\x06stores\x12\x82\x02\n" +
+	"\x04name\x18\x03 \x01(\tB\x90\x02\x92A\xe0\x012\xcc\x01The name parameter instructs the API to only include results that match that name.Multiple results may be returned. Only exact matches will be returned; substring matches and regexes will not be evaluatedJ\x0f\"my-store-name\"\xe0A\x01\xfaB&r$2\x1f^[a-zA-Z0-9\\s\\.\\-\\/^_&@]{3,64}$\xd0\x01\x01R\x04name\"\xc5\x02\n" +
+	"\x12ListStoresResponse\x12*\n" +
+	"\x06stores\x18\x01 \x03(\v2\r.fga.v1.StoreB\x03\xe0A\x02R\x06stores\x12\x82\x02\n" +
 	"\x12continuation_token\x18\x02 \x01(\tB\xd1\x01\x92A\xa7\x012AThe continuation token will be empty if there are no more stores.Jb\"eyJwayI6IkxBVEVTVF9OU0NPTkZJR19hdXRoMHN0b3JlIiwic2siOiIxem1qbXF3MWZLZExTcUoyN01MdTdqTjh0cWgifQ==\"\xe0A\x02\xfaB r\x1e(\x80(2\x19^$|^[A-Za-z0-9-_]+={0,2}$R\x12continuation_token\"\xeb\x01\n" +
 	"\x11AssertionTupleKey\x12N\n" +
 	"\x06object\x18\x01 \x01(\tB6\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x12r\x102\x0e^[^\\s]{2,256}$R\x06object\x12E\n" +
 	"\brelation\x18\x02 \x01(\tB)\x92A\fJ\b\"reader\"x2\xe0A\x02\xfaB\x14r\x122\x10^[^:#@\\s]{1,50}$R\brelation\x12?\n" +
-	"\x04user\x18\x03 \x01(\tB+\x92A\x10J\v\"user:anne\"x\x80\x04\xe0A\x02\xfaB\x12r\x102\x0e^[^\\s]{2,512}$R\x04user\"\x9d\x02\n" +
-	"\tAssertion\x12H\n" +
-	"\ttuple_key\x18\x01 \x01(\v2\x1d.fga.v1.AssertionTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12%\n" +
-	"\vexpectation\x18\x02 \x01(\bB\x03\xe0A\x02R\vexpectation\x12R\n" +
-	"\x11contextual_tuples\x18\x03 \x03(\v2\x14.fga.v1.TupleKeyB\x0e\x92A\x03\xa0\x01\x14\xfaB\x05\x92\x01\x02\x10\x14R\x11contextual_tuples\x12K\n" +
-	"\acontext\x18\x04 \x01(\v2\x17.google.protobuf.StructB\x18\x92A\x15J\x13{\"view_count\": 100}R\acontext\"H\n" +
+	"\x04user\x18\x03 \x01(\tB+\x92A\x10J\v\"user:anne\"x\x80\x04\xe0A\x02\xfaB\x12r\x102\x0e^[^\\s]{2,512}$R\x04user\"\x95\x02\n" +
+	"\tAssertion\x12D\n" +
+	"\ttuple_key\x18\x01 \x01(\v2\x19.fga.v1.AssertionTupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12%\n" +
+	"\vexpectation\x18\x02 \x01(\bB\x03\xe0A\x02R\vexpectation\x12N\n" +
+	"\x11contextual_tuples\x18\x03 \x03(\v2\x10.fga.v1.TupleKeyB\x0e\x92A\x03\xa0\x01\x14\xfaB\x05\x92\x01\x02\x10\x14R\x11contextual_tuples\x12K\n" +
+	"\acontext\x18\x04 \x01(\v2\x17.google.protobuf.StructB\x18\x92A\x15J\x13{\"view_count\": 100}R\acontext\"D\n" +
 	"\n" +
-	"Assertions\x12:\n" +
+	"Assertions\x126\n" +
 	"\n" +
-	"assertions\x18\x01 \x03(\v2\x15.fga.v1.AssertionB\x03\xe0A\x02R\n" +
-	"assertions2\xee\xf0\x01\n" +
-	"\x0eFGAService\x12\xd0\x1d\n" +
-	"\x04Read\x12\x17.fga.v1.ReadRequest\x1a\x18.fga.v1.ReadResponse\"\x94\x1d\x92A\xee\x1c\n" +
+	"assertions\x18\x01 \x03(\v2\x11.fga.v1.AssertionB\x03\xe0A\x02R\n" +
+	"assertions2\xfa\xee\x01\n" +
+	"\n" +
+	"FGAService\x12\xc8\x1d\n" +
+	"\x04Read\x12\x13.fga.v1.ReadRequest\x1a\x14.fga.v1.ReadResponse\"\x94\x1d\x92A\xee\x1c\n" +
 	"\x13Relationship Tuples\x12WGet tuples from the store that matches a query, without following userset rewrite rules\x1a\xf7\x1bThe Read API will return the tuples for a certain store that match a query filter specified in the body of the request. \n" +
 	"The API doesn't guarantee order by any field. \n" +
 	"It is different from the `/stores/{store_id}/expand` API in that it only returns relationship tuples that are stored in the system and satisfy the query. \n" +
@@ -3309,9 +3308,9 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"}\n" +
 	"```\n" +
 	"This means that `document:2021-budget` has 1 `reader` (`user:bob`) and 1 `writer` (`user:anne`).\n" +
-	"*\x04Read\x82\xd3\xe4\x93\x02\x1c:\x01*\"\x17/stores/{store_id}/read\x12\xcc\x12\n" +
-	"\x05Write\x12\x18.fga.v1.WriteRequest\x1a\x19.fga.v1.WriteResponse\"\x8d\x12\x92A\xe6\x11\n" +
-	"\x13Relationship Tuples\x12#Add or delete tuples from the store\x1a\xa2\x11The Write API will transactionally update the tuples for a certain store. Tuples and type definitions allow FGA to determine whether a relationship exists between an object and an user.\n" +
+	"*\x04Read\x82\xd3\xe4\x93\x02\x1c:\x01*\"\x17/stores/{store_id}/read\x12\xc0\x12\n" +
+	"\x05Write\x12\x14.fga.v1.WriteRequest\x1a\x15.fga.v1.WriteResponse\"\x89\x12\x92A\xe2\x11\n" +
+	"\x13Relationship Tuples\x12#Add or delete tuples from the store\x1a\x9e\x11The Write API will transactionally update the tuples for a certain store. Tuples and type definitions allow FGA to determine whether a relationship exists between an object and an user.\n" +
 	"In the body, `writes` adds new tuples and `deletes` removes existing tuples. When deleting a tuple, any `condition` specified with it is ignored.\n" +
 	"The API is not idempotent by default: if, later on, you try to add the same tuple key (even if the `condition` is different), or if you try to delete a non-existing tuple, it will throw an error.\n" +
 	"To allow writes when an identical tuple already exists in the database, set `\"on_duplicate\": \"ignore\"` on the `writes` object.\n" +
@@ -3353,8 +3352,8 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"  }\n" +
 	"}\n" +
 	"```\n" +
-	"*\x05Write\x82\xd3\xe4\x93\x02\x1d:\x01*\"\x18/stores/{store_id}/write\x12\xda*\n" +
-	"\x05Check\x12\x18.fga.v1.CheckRequest\x1a\x19.fga.v1.CheckResponse\"\x9b*\x92A\xf4)\n" +
+	"*\x05Write\x82\xd3\xe4\x93\x02\x1d:\x01*\"\x18/stores/{store_id}/write\x12\xd2*\n" +
+	"\x05Check\x12\x14.fga.v1.CheckRequest\x1a\x15.fga.v1.CheckResponse\"\x9b*\x92A\xf4)\n" +
 	"\x14Relationship Queries\x126Check whether a user is authorized to access an object\x1a\x9c)The Check API returns whether a given user has a relationship with a given object in a given store.\n" +
 	"The `user` field of the request can be a specific target, such as `user:anne`, or a userset (set of users) such as `group:marketing#member` or a type-bound public access `user:*`.\n" +
 	"To arrive at a result, the API uses: an authorization model, explicit tuples written through the Write API, contextual tuples present in the request, and implicit tuples that exist by virtue of applying set theory (such as `document:2021-budget#viewer@document:2021-budget#viewer`; the set of users who are viewers of `document:2021-budget` are the set of users who are the viewers of `document:2021-budget`).\n" +
@@ -3473,10 +3472,10 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"  \"consistency\": \"HIGHER_CONSISTENCY\"\n" +
 	"}\n" +
 	"```\n" +
-	"*\x05Check\x82\xd3\xe4\x93\x02\x1d:\x01*\"\x18/stores/{store_id}/check\x12\x8b\x13\n" +
+	"*\x05Check\x82\xd3\xe4\x93\x02\x1d:\x01*\"\x18/stores/{store_id}/check\x12\xf3\x12\n" +
 	"\n" +
-	"BatchCheck\x12\x1d.fga.v1.BatchCheckRequest\x1a\x1e.fga.v1.BatchCheckResponse\"\xbd\x12\x92A\x90\x12\n" +
-	"\x14Relationship Queries\x125Send a list of `check` operations in a single request\x1a\xb4\x11The `BatchCheck` API functions nearly identically to `Check`, but instead of checking a single user-object relationship BatchCheck accepts a list of relationships to check and returns a map containing `BatchCheckItem` response for each check it received.\n" +
+	"BatchCheck\x12\x19.fga.v1.BatchCheckRequest\x1a\x1a.fga.v1.BatchCheckResponse\"\xad\x12\x92A\x80\x12\n" +
+	"\x14Relationship Queries\x125Send a list of `check` operations in a single request\x1a\xa4\x11The `BatchCheck` API functions nearly identically to `Check`, but instead of checking a single user-object relationship BatchCheck accepts a list of relationships to check and returns a map containing `BatchCheckItem` response for each check it received.\n" +
 	"\n" +
 	"An associated `correlation_id` is required for each check in the batch. This ID is used to correlate a check to the appropriate response. It is a string consisting of only alphanumeric characters or hyphens with a maximum length of 36 characters. This `correlation_id` is used to map the result of each check to the item which was checked, so it must be unique for each item in the batch. We recommend using a UUID or ULID as the `correlation_id`, but you can use whatever unique identifier you need as long  as it matches this regex pattern: `^[\\w\\d-]{1,36}$`\n" +
 	"\n" +
@@ -3528,9 +3527,9 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"}\n" +
 	"```\n" +
 	"*\n" +
-	"BatchCheck\x82\xd3\xe4\x93\x02#:\x01*\"\x1e/stores/{store_id}/batch-check\x12\xda\x1e\n" +
-	"\x06Expand\x12\x19.fga.v1.ExpandRequest\x1a\x1a.fga.v1.ExpandResponse\"\x98\x1e\x92A\xf0\x1d\n" +
-	"\x14Relationship Queries\x12\x8e\x01Expand all relationships in userset tree format, and following userset rewrite rules.  Useful to reason about and debug a certain relationship\x1a\xbe\x1cThe Expand API will return all users and usersets that have certain relationship with an object in a certain store.\n" +
+	"BatchCheck\x82\xd3\xe4\x93\x02#:\x01*\"\x1e/stores/{store_id}/batch-check\x12\xce\x1e\n" +
+	"\x06Expand\x12\x15.fga.v1.ExpandRequest\x1a\x16.fga.v1.ExpandResponse\"\x94\x1e\x92A\xec\x1d\n" +
+	"\x14Relationship Queries\x12\x8e\x01Expand all relationships in userset tree format, and following userset rewrite rules.  Useful to reason about and debug a certain relationship\x1a\xba\x1cThe Expand API will return all users and usersets that have certain relationship with an object in a certain store.\n" +
 	"This is different from the `/stores/{store_id}/read` API in that both users and computed usersets are returned.\n" +
 	"Body parameters `tuple_key.object` and `tuple_key.relation` are all required.\n" +
 	"A `contextual_tuples` object may also be included in the body of the request. This object contains one field `tuple_keys`, which is an array of tuple keys. Each of these tuples may have an associated `condition`.\n" +
@@ -3688,10 +3687,11 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"  }\n" +
 	"}\n" +
 	"```\n" +
-	"*\x06Expand\x82\xd3\xe4\x93\x02\x1e:\x01*\"\x19/stores/{store_id}/expand\x12\x82\v\n" +
-	"\x17ReadAuthorizationModels\x12*.fga.v1.ReadAuthorizationModelsRequest\x1a+.fga.v1.ReadAuthorizationModelsResponse\"\x8d\n" +
-	"\x92A\xda\t\n" +
-	"\x14Authorization Models\x12:Return all the authorization models for a particular store\x1a\xec\bThe ReadAuthorizationModels API will return all the authorization models for a certain store.\n" +
+	"*\x06Expand\x82\xd3\xe4\x93\x02\x1e:\x01*\"\x19/stores/{store_id}/expand\x12\xf6\n" +
+	"\n" +
+	"\x17ReadAuthorizationModels\x12&.fga.v1.ReadAuthorizationModelsRequest\x1a'.fga.v1.ReadAuthorizationModelsResponse\"\x89\n" +
+	"\x92A\xd6\t\n" +
+	"\x14Authorization Models\x12:Return all the authorization models for a particular store\x1a\xe8\bThe ReadAuthorizationModels API will return all the authorization models for a certain store.\n" +
 	"FGA's response will contain an array of all authorization models, sorted in descending order of creation.\n" +
 	"\n" +
 	"## Example\n" +
@@ -3727,8 +3727,9 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"  \"continuation_token\": \"\"\n" +
 	"}\n" +
 	"```\n" +
-	"*\x17ReadAuthorizationModels\x82\xd3\xe4\x93\x02)\x12'/stores/{store_id}/authorization-models\x12\x84\v\n" +
-	"\x16ReadAuthorizationModel\x12).fga.v1.ReadAuthorizationModelRequest\x1a*.fga.v1.ReadAuthorizationModelResponse\"\x92\n" +
+	"*\x17ReadAuthorizationModels\x82\xd3\xe4\x93\x02)\x12'/stores/{store_id}/authorization-models\x12\xfc\n" +
+	"\n" +
+	"\x16ReadAuthorizationModel\x12%.fga.v1.ReadAuthorizationModelRequest\x1a&.fga.v1.ReadAuthorizationModelResponse\"\x92\n" +
 	"\x92A\xda\t\n" +
 	"\x14Authorization Models\x125Return a particular version of an authorization model\x1a\xf2\bThe ReadAuthorizationModel API returns an authorization model by its identifier.\n" +
 	"The response will return the authorization model for the particular version.\n" +
@@ -3770,11 +3771,10 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"  }\n" +
 	"}\n" +
 	"```\n" +
-	"In the above example, there are 2 types (`user` and `document`). The `document` type has 2 relations (`writer` and `reader`).*\x16ReadAuthorizationModel\x82\xd3\xe4\x93\x02.\x12,/stores/{store_id}/authorization-models/{id}\x12\xf9\n" +
+	"In the above example, there are 2 types (`user` and `document`). The `document` type has 2 relations (`writer` and `reader`).*\x16ReadAuthorizationModel\x82\xd3\xe4\x93\x02.\x12,/stores/{store_id}/authorization-models/{id}\x12\xe9\n" +
 	"\n" +
-	"\x17WriteAuthorizationModel\x12*.fga.v1.WriteAuthorizationModelRequest\x1a+.fga.v1.WriteAuthorizationModelResponse\"\x84\n" +
-	"\x92A\xce\t\n" +
-	"\x14Authorization Models\x12 Create a new authorization model\x1a\xa8\bThe WriteAuthorizationModel API will add a new authorization model to a store.\n" +
+	"\x17WriteAuthorizationModel\x12&.fga.v1.WriteAuthorizationModelRequest\x1a'.fga.v1.WriteAuthorizationModelResponse\"\xfc\t\x92A\xc6\t\n" +
+	"\x14Authorization Models\x12 Create a new authorization model\x1a\xa4\bThe WriteAuthorizationModel API will add a new authorization model to a store.\n" +
 	"Each item in the `type_definitions` array is a type definition as specified in the field `type_definition`.\n" +
 	"The response will return the authorization model's ID in the `id` field.\n" +
 	"\n" +
@@ -3816,55 +3816,55 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"```\n" +
 	"{\"authorization_model_id\": \"01G50QVV17PECNVAHX1GG4Y5NC\"}\n" +
 	"```\n" +
-	"*\x17WriteAuthorizationModelJP\n" +
-	"\x03201\x12I\n" +
-	"\x16A successful response.\x12/\n" +
-	"-\x1a+.fga.v1.WriteAuthorizationModelResponse\x82\xd3\xe4\x93\x02,:\x01*\"'/stores/{store_id}/authorization-models\x12\xef\x04\n" +
-	"\x0fWriteAssertions\x12\".fga.v1.WriteAssertionsRequest\x1a#.fga.v1.WriteAssertionsResponse\"\x92\x04\x92A\xcd\x03\n" +
+	"*\x17WriteAuthorizationModelJL\n" +
+	"\x03201\x12E\n" +
+	"\x16A successful response.\x12+\n" +
+	")\x1a'.fga.v1.WriteAuthorizationModelResponse\x82\xd3\xe4\x93\x02,:\x01*\"'/stores/{store_id}/authorization-models\x12\xe3\x04\n" +
+	"\x0fWriteAssertions\x12\x1e.fga.v1.WriteAssertionsRequest\x1a\x1f.fga.v1.WriteAssertionsResponse\"\x8e\x04\x92A\xc9\x03\n" +
 	"\n" +
-	"Assertions\x12/Upsert assertions for an authorization model ID\x1a\xb2\x02The WriteAssertions API will upsert new assertions for an authorization model id, or overwrite the existing ones. An assertion is an object that contains a tuple key, the expectation of whether a call to the Check API of that tuple key will return true or false, and optionally a list of contextual tuples.*\x0fWriteAssertionsJH\n" +
-	"\x03204\x12A\n" +
-	"\x16A successful response.\x12'\n" +
-	"%\x1a#.fga.v1.WriteAssertionsResponse\x82\xd3\xe4\x93\x02;:\x01*\x1a6/stores/{store_id}/assertions/{authorization_model_id}\x12\xd3\x02\n" +
-	"\x0eReadAssertions\x12!.fga.v1.ReadAssertionsRequest\x1a\".fga.v1.ReadAssertionsResponse\"\xf9\x01\x92A\xb7\x01\n" +
+	"Assertions\x12/Upsert assertions for an authorization model ID\x1a\xb2\x02The WriteAssertions API will upsert new assertions for an authorization model id, or overwrite the existing ones. An assertion is an object that contains a tuple key, the expectation of whether a call to the Check API of that tuple key will return true or false, and optionally a list of contextual tuples.*\x0fWriteAssertionsJD\n" +
+	"\x03204\x12=\n" +
+	"\x16A successful response.\x12#\n" +
+	"!\x1a\x1f.fga.v1.WriteAssertionsResponse\x82\xd3\xe4\x93\x02;:\x01*\x1a6/stores/{store_id}/assertions/{authorization_model_id}\x12\xcb\x02\n" +
+	"\x0eReadAssertions\x12\x1d.fga.v1.ReadAssertionsRequest\x1a\x1e.fga.v1.ReadAssertionsResponse\"\xf9\x01\x92A\xb7\x01\n" +
 	"\n" +
-	"Assertions\x12-Read assertions for an authorization model ID\x1ajThe ReadAssertions API will return, for a given authorization model id, all the assertions stored for it. *\x0eReadAssertions\x82\xd3\xe4\x93\x028\x126/stores/{store_id}/assertions/{authorization_model_id}\x12\xe3\a\n" +
-	"\vReadChanges\x12\x1e.fga.v1.ReadChangesRequest\x1a\x1f.fga.v1.ReadChangesResponse\"\x92\a\x92A\xec\x06\n" +
+	"Assertions\x12-Read assertions for an authorization model ID\x1ajThe ReadAssertions API will return, for a given authorization model id, all the assertions stored for it. *\x0eReadAssertions\x82\xd3\xe4\x93\x028\x126/stores/{store_id}/assertions/{authorization_model_id}\x12\xdb\a\n" +
+	"\vReadChanges\x12\x1a.fga.v1.ReadChangesRequest\x1a\x1b.fga.v1.ReadChangesResponse\"\x92\a\x92A\xec\x06\n" +
 	"\x13Relationship Tuples\x12&Return a list of all the tuple changes\x1a\x9f\x06The ReadChanges API will return a paginated list of tuple changes (additions and deletions) that occurred in a given store, sorted by ascending time. The response will include a continuation token that is used to get the next set of changes. If there are no changes after the provided continuation token, the same token will be returned in order for it to be used when new changes are recorded. If the store never had any tuples added or removed, this token will be empty.\n" +
 	"You can use the `type` parameter to only get the list of tuple changes that affect objects of that type.\n" +
 	"When reading a write tuple change, if it was conditioned, the condition will be returned.\n" +
 	"When reading a delete tuple change, the condition will NOT be returned regardless of whether it was originally conditioned or not.\n" +
-	"*\vReadChanges\x82\xd3\xe4\x93\x02\x1c\x12\x1a/stores/{store_id}/changes\x12\xbb\x02\n" +
-	"\vCreateStore\x12\x1e.fga.v1.CreateStoreRequest\x1a\x1f.fga.v1.CreateStoreResponse\"\xea\x01\x92A\xd4\x01\n" +
-	"\x06Stores\x12\x0eCreate a store\x1agCreate a unique FGA store which will be used to store authorization models and relationship tuples.*\vCreateStoreJD\n" +
-	"\x03201\x12=\n" +
-	"\x16A successful response.\x12#\n" +
-	"!\x1a\x1f.fga.v1.CreateStoreResponse\x82\xd3\xe4\x93\x02\f:\x01*\"\a/stores\x12\x8e\x02\n" +
-	"\vUpdateStore\x12\x1e.fga.v1.UpdateStoreRequest\x1a\x1f.fga.v1.UpdateStoreResponse\"\xbd\x01\x92A\x87\x01\n" +
-	"\x06Stores\x12\x0eUpdate a store\x1a\x1aUpdates an existing store.*\vUpdateStoreJD\n" +
-	"\x03200\x12=\n" +
-	"\x16A successful response.\x12#\n" +
-	"!\x1a\x1f.fga.v1.UpdateStoreResponse\xfa\xd2\xe4\x93\x02\x0f\x12\rUNIMPLEMENTED\x82\xd3\xe4\x93\x02\x17:\x01*2\x12/stores/{store_id}\x12\xd2\x02\n" +
-	"\vDeleteStore\x12\x1e.fga.v1.DeleteStoreRequest\x1a\x1f.fga.v1.DeleteStoreResponse\"\x81\x02\x92A\xe3\x01\n" +
-	"\x06Stores\x12\x0eDelete a store\x1avDelete an FGA store. This does not delete the data associated with the store, like tuples or authorization models.*\vDeleteStoreJD\n" +
-	"\x03204\x12=\n" +
-	"\x16A successful response.\x12#\n" +
-	"!\x1a\x1f.fga.v1.DeleteStoreResponse\x82\xd3\xe4\x93\x02\x14*\x12/stores/{store_id}\x12\xaf\x01\n" +
-	"\bGetStore\x12\x1b.fga.v1.GetStoreRequest\x1a\x1c.fga.v1.GetStoreResponse\"h\x92AK\n" +
-	"\x06Stores\x12\vGet a store\x1a*Returns an FGA store by its identifier*\bGetStore\x82\xd3\xe4\x93\x02\x14\x12\x12/stores/{store_id}\x12\xa9\x02\n" +
+	"*\vReadChanges\x82\xd3\xe4\x93\x02\x1c\x12\x1a/stores/{store_id}/changes\x12\xab\x02\n" +
+	"\vCreateStore\x12\x1a.fga.v1.CreateStoreRequest\x1a\x1b.fga.v1.CreateStoreResponse\"\xe2\x01\x92A\xcc\x01\n" +
+	"\x06Stores\x12\x0eCreate a store\x1acCreate a unique FGA store which will be used to store authorization models and relationship tuples.*\vCreateStoreJ@\n" +
+	"\x03201\x129\n" +
+	"\x16A successful response.\x12\x1f\n" +
+	"\x1d\x1a\x1b.fga.v1.CreateStoreResponse\x82\xd3\xe4\x93\x02\f:\x01*\"\a/stores\x12\x82\x02\n" +
+	"\vUpdateStore\x12\x1a.fga.v1.UpdateStoreRequest\x1a\x1b.fga.v1.UpdateStoreResponse\"\xb9\x01\x92A\x83\x01\n" +
+	"\x06Stores\x12\x0eUpdate a store\x1a\x1aUpdates an existing store.*\vUpdateStoreJ@\n" +
+	"\x03200\x129\n" +
+	"\x16A successful response.\x12\x1f\n" +
+	"\x1d\x1a\x1b.fga.v1.UpdateStoreResponse\xfa\xd2\xe4\x93\x02\x0f\x12\rUNIMPLEMENTED\x82\xd3\xe4\x93\x02\x17:\x01*2\x12/stores/{store_id}\x12\xc2\x02\n" +
+	"\vDeleteStore\x12\x1a.fga.v1.DeleteStoreRequest\x1a\x1b.fga.v1.DeleteStoreResponse\"\xf9\x01\x92A\xdb\x01\n" +
+	"\x06Stores\x12\x0eDelete a store\x1arDelete an FGA store. This does not delete the data associated with the store, like tuples or authorization models.*\vDeleteStoreJ@\n" +
+	"\x03204\x129\n" +
+	"\x16A successful response.\x12\x1f\n" +
+	"\x1d\x1a\x1b.fga.v1.DeleteStoreResponse\x82\xd3\xe4\x93\x02\x14*\x12/stores/{store_id}\x12\xa3\x01\n" +
+	"\bGetStore\x12\x17.fga.v1.GetStoreRequest\x1a\x18.fga.v1.GetStoreResponse\"d\x92AG\n" +
+	"\x06Stores\x12\vGet a store\x1a&Returns an FGA store by its identifier*\bGetStore\x82\xd3\xe4\x93\x02\x14\x12\x12/stores/{store_id}\x12\x9d\x02\n" +
 	"\n" +
-	"ListStores\x12\x1d.fga.v1.ListStoresRequest\x1a\x1e.fga.v1.ListStoresResponse\"\xdb\x01\x92A\xc8\x01\n" +
-	"\x06Stores\x12\x0fList all stores\x1a\xa0\x01Returns a paginated list of FGA stores and a continuation token to get additional stores.\n" +
+	"ListStores\x12\x19.fga.v1.ListStoresRequest\x1a\x1a.fga.v1.ListStoresResponse\"\xd7\x01\x92A\xc4\x01\n" +
+	"\x06Stores\x12\x0fList all stores\x1a\x9c\x01Returns a paginated list of FGA stores and a continuation token to get additional stores.\n" +
 	"The continuation token will be empty if there are no more stores.\n" +
 	"*\n" +
-	"ListStores\x82\xd3\xe4\x93\x02\t\x12\a/stores\x12\xf1\x04\n" +
-	"\x13StreamedListObjects\x12&.fga.v1.StreamedListObjectsRequest\x1a'.fga.v1.StreamedListObjectsResponse\"\x86\x04\x92A\xcf\x03\n" +
-	"\x14Relationship Queries\x12FStream all objects of the given type that the user has a relation with\x1a\xd9\x02The Streamed ListObjects API is very similar to the the ListObjects API, with two differences: \n" +
+	"ListStores\x82\xd3\xe4\x93\x02\t\x12\a/stores\x12\xe5\x04\n" +
+	"\x13StreamedListObjects\x12\".fga.v1.StreamedListObjectsRequest\x1a#.fga.v1.StreamedListObjectsResponse\"\x82\x04\x92A\xcb\x03\n" +
+	"\x14Relationship Queries\x12FStream all objects of the given type that the user has a relation with\x1a\xd5\x02The Streamed ListObjects API is very similar to the the ListObjects API, with two differences: \n" +
 	"1. Instead of collecting all objects before returning a response, it streams them to the client as they are collected. \n" +
 	"2. The number of results returned is only limited by the execution timeout specified in the flag FGA_LIST_OBJECTS_DEADLINE. \n" +
-	"*\x13StreamedListObjects\x82\xd3\xe4\x93\x02-:\x01*\"(/stores/{store_id}/streamed-list-objects0\x01\x12\xdd\x11\n" +
-	"\vListObjects\x12\x1e.fga.v1.ListObjectsRequest\x1a\x1f.fga.v1.ListObjectsResponse\"\x8c\x11\x92A\xde\x10\n" +
-	"\x14Relationship Queries\x12DList all objects of the given type that the user has a relation with\x1a\xf2\x0fThe ListObjects API returns a list of all the objects of the given type that the user has a relation with.\n" +
+	"*\x13StreamedListObjects\x82\xd3\xe4\x93\x02-:\x01*\"(/stores/{store_id}/streamed-list-objects0\x01\x12\xcd\x11\n" +
+	"\vListObjects\x12\x1a.fga.v1.ListObjectsRequest\x1a\x1b.fga.v1.ListObjectsResponse\"\x84\x11\x92A\xd6\x10\n" +
+	"\x14Relationship Queries\x12DList all objects of the given type that the user has a relation with\x1a\xea\x0fThe ListObjects API returns a list of all the objects of the given type that the user has a relation with.\n" +
 	" To arrive at a result, the API uses: an authorization model, explicit tuples written through the Write API, contextual tuples present in the request, and implicit tuples that exist by virtue of applying set theory (such as `document:2021-budget#viewer@document:2021-budget#viewer`; the set of users who are viewers of `document:2021-budget` are the set of users who are the viewers of `document:2021-budget`).\n" +
 	"An `authorization_model_id` may be specified in the body. If it is not specified, the latest authorization model ID will be used. It is strongly recommended to specify authorization model id for better performance.\n" +
 	"You may also specify `contextual_tuples` that will be treated as regular tuples. Each of these tuples may have an associated `condition`.\n" +
@@ -3872,9 +3872,9 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"By default, the Check API caches results for a short time to optimize performance. You may specify a value of `HIGHER_CONSISTENCY` for the optional `consistency` parameter in the body to inform the server that higher conisistency is preferred at the expense of increased latency. Consideration should be given to the increased latency if requesting higher consistency.\n" +
 	"The response will contain the related objects in an array in the \"objects\" field of the response and they will be strings in the object format `<type>:<id>` (e.g. \"document:roadmap\").\n" +
 	"The number of objects in the response array will be limited by the execution timeout specified in the flag FGA_LIST_OBJECTS_DEADLINE and by the upper bound specified in the flag FGA_LIST_OBJECTS_MAX_RESULTS, whichever is hit first.\n" +
-	"The objects given will not be sorted, and therefore two identical calls can give a given different set of objects.*\vListObjects\x82\xd3\xe4\x93\x02$:\x01*\"\x1f/stores/{store_id}/list-objects\x12\xe5\x11\n" +
-	"\tListUsers\x12\x1c.fga.v1.ListUsersRequest\x1a\x1d.fga.v1.ListUsersResponse\"\x9a\x11\x92A\xee\x10\n" +
-	"\x14Relationship Queries\x12]List the users matching the provided filter who have a certain relation to a particular type.\x1a\xeb\x0fThe ListUsers API returns a list of all the users of a specific type that have a relation to a given object.\n" +
+	"The objects given will not be sorted, and therefore two identical calls can give a given different set of objects.*\vListObjects\x82\xd3\xe4\x93\x02$:\x01*\"\x1f/stores/{store_id}/list-objects\x12\xd5\x11\n" +
+	"\tListUsers\x12\x18.fga.v1.ListUsersRequest\x1a\x19.fga.v1.ListUsersResponse\"\x92\x11\x92A\xe6\x10\n" +
+	"\x14Relationship Queries\x12]List the users matching the provided filter who have a certain relation to a particular type.\x1a\xe3\x0fThe ListUsers API returns a list of all the users of a specific type that have a relation to a given object.\n" +
 	" To arrive at a result, the API uses: an authorization model, explicit tuples written through the Write API, contextual tuples present in the request, and implicit tuples that exist by virtue of applying set theory (such as `document:2021-budget#viewer@document:2021-budget#viewer`; the set of users who are viewers of `document:2021-budget` are the set of users who are the viewers of `document:2021-budget`).\n" +
 	"An `authorization_model_id` may be specified in the body. If it is not specified, the latest authorization model ID will be used. It is strongly recommended to specify authorization model id for better performance.\n" +
 	"You may also specify `contextual_tuples` that will be treated as regular tuples. Each of these tuples may have an associated `condition`.\n" +
@@ -3883,10 +3883,9 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"or type-bound public access. Each of these types of results is encoded in its own type and not represented as a string.In cases where a type-bound public access result is returned (e.g. `user:*`), it cannot be inferred that all subjects\n" +
 	"of that type have a relation to the object; it is possible that negations exist and checks should still be queried\n" +
 	"on individual subjects to ensure access to that document.The number of users in the response array will be limited by the execution timeout specified in the flag FGA_LIST_USERS_DEADLINE and by the upper bound specified in the flag FGA_LIST_USERS_MAX_RESULTS, whichever is hit first.\n" +
-	"The returned users will not be sorted, and therefore two identical calls may yield different sets of users.*\tListUsers\x82\xd3\xe4\x93\x02\":\x01*\"\x1d/stores/{store_id}/list-usersB\xa1\x01\n" +
-	"\x0ecom.fga.v1B\x13OpenfgaServiceProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
-	"Openfga.V1\xca\x02\n" +
-	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
+	"The returned users will not be sorted, and therefore two identical calls may yield different sets of users.*\tListUsers\x82\xd3\xe4\x93\x02\":\x01*\"\x1d/stores/{store_id}/list-usersB\x8c\x01\n" +
+	"\n" +
+	"com.fga.v1B\x0fFgaServiceProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_fga_service_proto_rawDescOnce sync.Once

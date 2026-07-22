@@ -7,12 +7,11 @@
 package fgav1
 
 import (
-	reflect "reflect"
-	unsafe "unsafe"
-
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
+	reflect "reflect"
+	unsafe "unsafe"
 )
 
 const (
@@ -26,37 +25,35 @@ var File_fga_v1_openapi_proto protoreflect.FileDescriptor
 
 const file_fga_v1_openapi_proto_rawDesc = "" +
 	"\n" +
-	"\x18fga/v1/openapi.proto\x12\n" +
-	"fga.v1\x1a.protoc-gen-openapiv2/options/annotations.protoB\xc3\b\x92A\xa5\a\x12\x80\x02\n" +
-	"\aFGA\x12uA high performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.\"5\n" +
-	"\aFGA\x12\x13https://fga.dev\x1a\x15community@fga.dev*B\n" +
+	"\x14fga/v1/openapi.proto\x12\x06fga.v1\x1a.protoc-gen-openapiv2/options/annotations.protoB\xfe\a\x92A\xf1\x06\x12\xe8\x01\n" +
+	"\x03FGA\x12uA high performance and flexible authorization/permission engine built for developers and inspired by Google Zanzibar.\")\n" +
+	"\x03FGA\x12\x0fhttps://fga.dev\x1a\x11community@fga.dev*:\n" +
 	"\n" +
-	"Apache-2.0\x124https://github.com/fga/fga/blob/main/LICENSE2\x031.x*\x01\x022\x10application/json:\x10application/jsonR]\n" +
-	"\x03400\x12V\n" +
-	"$Request failed due to invalid input.\x12.\n" +
-	",\x1a*.fga.v1.ValidationErrorMessageResponseRD\n" +
-	"\x03401\x12=\n" +
-	"\x12Not authenticated.\x12'\n" +
-	"%\x1a#.fga.v1.UnauthenticatedResponseR6\n" +
-	"\x03403\x12/\n" +
+	"Apache-2.0\x12,https://github.com/fga/fga/blob/main/LICENSE2\x031.x*\x01\x022\x10application/json:\x10application/jsonRY\n" +
+	"\x03400\x12R\n" +
+	"$Request failed due to invalid input.\x12*\n" +
+	"(\x1a&.fga.v1.ValidationErrorMessageResponseR@\n" +
+	"\x03401\x129\n" +
+	"\x12Not authenticated.\x12#\n" +
+	"!\x1a\x1f.fga.v1.UnauthenticatedResponseR2\n" +
+	"\x03403\x12+\n" +
 	"\n" +
-	"Forbidden.\x12!\n" +
-	"\x1f\x1a\x1d.fga.v1.ForbiddenResponseR_\n" +
-	"\x03404\x12X\n" +
-	"%Request failed due to incorrect path.\x12/\n" +
-	"-\x1a+.fga.v1.PathUnknownErrorMessageResponseR`\n" +
-	"\x03409\x12Y\n" +
-	"/Request was aborted due a transaction conflict.\x12&\n" +
-	"$\x1a\".fga.v1.AbortedMessageResponseRt\n" +
-	"\x03422\x12m\n" +
-	"6Request timed out due to excessive request throttling.\x123\n" +
-	"1\x1a/.fga.v1.UnprocessableContentMessageResponseRc\n" +
-	"\x03500\x12\\\n" +
-	",Request failed due to internal server error.\x12,\n" +
-	"*\x1a(.fga.v1.InternalErrorMessageResponse\n" +
-	"\x0ecom.fga.v1B\fOpenapiProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
-	"Openfga.V1\xca\x02\n" +
-	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
+	"Forbidden.\x12\x1d\n" +
+	"\x1b\x1a\x19.fga.v1.ForbiddenResponseR[\n" +
+	"\x03404\x12T\n" +
+	"%Request failed due to incorrect path.\x12+\n" +
+	")\x1a'.fga.v1.PathUnknownErrorMessageResponseR\\\n" +
+	"\x03409\x12U\n" +
+	"/Request was aborted due a transaction conflict.\x12\"\n" +
+	" \x1a\x1e.fga.v1.AbortedMessageResponseRp\n" +
+	"\x03422\x12i\n" +
+	"6Request timed out due to excessive request throttling.\x12/\n" +
+	"-\x1a+.fga.v1.UnprocessableContentMessageResponseR_\n" +
+	"\x03500\x12X\n" +
+	",Request failed due to internal server error.\x12(\n" +
+	"&\x1a$.fga.v1.InternalErrorMessageResponse\n" +
+	"\n" +
+	"com.fga.v1B\fOpenapiProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var file_fga_v1_openapi_proto_goTypes = []any{}
 var file_fga_v1_openapi_proto_depIdxs = []int32{

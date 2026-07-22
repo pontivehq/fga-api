@@ -8,7 +8,6 @@ package fgav1
 
 import (
 	context "context"
-
 	grpc "google.golang.org/grpc"
 	codes "google.golang.org/grpc/codes"
 	status "google.golang.org/grpc/status"
@@ -66,15 +65,15 @@ type FGAServiceClient interface {
 	ListUsers(ctx context.Context, in *ListUsersRequest, opts ...grpc.CallOption) (*ListUsersResponse, error)
 }
 
-type openFGAServiceClient struct {
+type fGAServiceClient struct {
 	cc grpc.ClientConnInterface
 }
 
 func NewFGAServiceClient(cc grpc.ClientConnInterface) FGAServiceClient {
-	return &openFGAServiceClient{cc}
+	return &fGAServiceClient{cc}
 }
 
-func (c *openFGAServiceClient) Read(ctx context.Context, in *ReadRequest, opts ...grpc.CallOption) (*ReadResponse, error) {
+func (c *fGAServiceClient) Read(ctx context.Context, in *ReadRequest, opts ...grpc.CallOption) (*ReadResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadResponse)
 	err := c.cc.Invoke(ctx, FGAService_Read_FullMethodName, in, out, cOpts...)
@@ -84,7 +83,7 @@ func (c *openFGAServiceClient) Read(ctx context.Context, in *ReadRequest, opts .
 	return out, nil
 }
 
-func (c *openFGAServiceClient) Write(ctx context.Context, in *WriteRequest, opts ...grpc.CallOption) (*WriteResponse, error) {
+func (c *fGAServiceClient) Write(ctx context.Context, in *WriteRequest, opts ...grpc.CallOption) (*WriteResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(WriteResponse)
 	err := c.cc.Invoke(ctx, FGAService_Write_FullMethodName, in, out, cOpts...)
@@ -94,7 +93,7 @@ func (c *openFGAServiceClient) Write(ctx context.Context, in *WriteRequest, opts
 	return out, nil
 }
 
-func (c *openFGAServiceClient) Check(ctx context.Context, in *CheckRequest, opts ...grpc.CallOption) (*CheckResponse, error) {
+func (c *fGAServiceClient) Check(ctx context.Context, in *CheckRequest, opts ...grpc.CallOption) (*CheckResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(CheckResponse)
 	err := c.cc.Invoke(ctx, FGAService_Check_FullMethodName, in, out, cOpts...)
@@ -104,7 +103,7 @@ func (c *openFGAServiceClient) Check(ctx context.Context, in *CheckRequest, opts
 	return out, nil
 }
 
-func (c *openFGAServiceClient) BatchCheck(ctx context.Context, in *BatchCheckRequest, opts ...grpc.CallOption) (*BatchCheckResponse, error) {
+func (c *fGAServiceClient) BatchCheck(ctx context.Context, in *BatchCheckRequest, opts ...grpc.CallOption) (*BatchCheckResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(BatchCheckResponse)
 	err := c.cc.Invoke(ctx, FGAService_BatchCheck_FullMethodName, in, out, cOpts...)
@@ -114,7 +113,7 @@ func (c *openFGAServiceClient) BatchCheck(ctx context.Context, in *BatchCheckReq
 	return out, nil
 }
 
-func (c *openFGAServiceClient) Expand(ctx context.Context, in *ExpandRequest, opts ...grpc.CallOption) (*ExpandResponse, error) {
+func (c *fGAServiceClient) Expand(ctx context.Context, in *ExpandRequest, opts ...grpc.CallOption) (*ExpandResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ExpandResponse)
 	err := c.cc.Invoke(ctx, FGAService_Expand_FullMethodName, in, out, cOpts...)
@@ -124,7 +123,7 @@ func (c *openFGAServiceClient) Expand(ctx context.Context, in *ExpandRequest, op
 	return out, nil
 }
 
-func (c *openFGAServiceClient) ReadAuthorizationModels(ctx context.Context, in *ReadAuthorizationModelsRequest, opts ...grpc.CallOption) (*ReadAuthorizationModelsResponse, error) {
+func (c *fGAServiceClient) ReadAuthorizationModels(ctx context.Context, in *ReadAuthorizationModelsRequest, opts ...grpc.CallOption) (*ReadAuthorizationModelsResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadAuthorizationModelsResponse)
 	err := c.cc.Invoke(ctx, FGAService_ReadAuthorizationModels_FullMethodName, in, out, cOpts...)
@@ -134,7 +133,7 @@ func (c *openFGAServiceClient) ReadAuthorizationModels(ctx context.Context, in *
 	return out, nil
 }
 
-func (c *openFGAServiceClient) ReadAuthorizationModel(ctx context.Context, in *ReadAuthorizationModelRequest, opts ...grpc.CallOption) (*ReadAuthorizationModelResponse, error) {
+func (c *fGAServiceClient) ReadAuthorizationModel(ctx context.Context, in *ReadAuthorizationModelRequest, opts ...grpc.CallOption) (*ReadAuthorizationModelResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadAuthorizationModelResponse)
 	err := c.cc.Invoke(ctx, FGAService_ReadAuthorizationModel_FullMethodName, in, out, cOpts...)
@@ -144,7 +143,7 @@ func (c *openFGAServiceClient) ReadAuthorizationModel(ctx context.Context, in *R
 	return out, nil
 }
 
-func (c *openFGAServiceClient) WriteAuthorizationModel(ctx context.Context, in *WriteAuthorizationModelRequest, opts ...grpc.CallOption) (*WriteAuthorizationModelResponse, error) {
+func (c *fGAServiceClient) WriteAuthorizationModel(ctx context.Context, in *WriteAuthorizationModelRequest, opts ...grpc.CallOption) (*WriteAuthorizationModelResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(WriteAuthorizationModelResponse)
 	err := c.cc.Invoke(ctx, FGAService_WriteAuthorizationModel_FullMethodName, in, out, cOpts...)
@@ -154,7 +153,7 @@ func (c *openFGAServiceClient) WriteAuthorizationModel(ctx context.Context, in *
 	return out, nil
 }
 
-func (c *openFGAServiceClient) WriteAssertions(ctx context.Context, in *WriteAssertionsRequest, opts ...grpc.CallOption) (*WriteAssertionsResponse, error) {
+func (c *fGAServiceClient) WriteAssertions(ctx context.Context, in *WriteAssertionsRequest, opts ...grpc.CallOption) (*WriteAssertionsResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(WriteAssertionsResponse)
 	err := c.cc.Invoke(ctx, FGAService_WriteAssertions_FullMethodName, in, out, cOpts...)
@@ -164,7 +163,7 @@ func (c *openFGAServiceClient) WriteAssertions(ctx context.Context, in *WriteAss
 	return out, nil
 }
 
-func (c *openFGAServiceClient) ReadAssertions(ctx context.Context, in *ReadAssertionsRequest, opts ...grpc.CallOption) (*ReadAssertionsResponse, error) {
+func (c *fGAServiceClient) ReadAssertions(ctx context.Context, in *ReadAssertionsRequest, opts ...grpc.CallOption) (*ReadAssertionsResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadAssertionsResponse)
 	err := c.cc.Invoke(ctx, FGAService_ReadAssertions_FullMethodName, in, out, cOpts...)
@@ -174,7 +173,7 @@ func (c *openFGAServiceClient) ReadAssertions(ctx context.Context, in *ReadAsser
 	return out, nil
 }
 
-func (c *openFGAServiceClient) ReadChanges(ctx context.Context, in *ReadChangesRequest, opts ...grpc.CallOption) (*ReadChangesResponse, error) {
+func (c *fGAServiceClient) ReadChanges(ctx context.Context, in *ReadChangesRequest, opts ...grpc.CallOption) (*ReadChangesResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ReadChangesResponse)
 	err := c.cc.Invoke(ctx, FGAService_ReadChanges_FullMethodName, in, out, cOpts...)
@@ -184,7 +183,7 @@ func (c *openFGAServiceClient) ReadChanges(ctx context.Context, in *ReadChangesR
 	return out, nil
 }
 
-func (c *openFGAServiceClient) CreateStore(ctx context.Context, in *CreateStoreRequest, opts ...grpc.CallOption) (*CreateStoreResponse, error) {
+func (c *fGAServiceClient) CreateStore(ctx context.Context, in *CreateStoreRequest, opts ...grpc.CallOption) (*CreateStoreResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(CreateStoreResponse)
 	err := c.cc.Invoke(ctx, FGAService_CreateStore_FullMethodName, in, out, cOpts...)
@@ -194,7 +193,7 @@ func (c *openFGAServiceClient) CreateStore(ctx context.Context, in *CreateStoreR
 	return out, nil
 }
 
-func (c *openFGAServiceClient) UpdateStore(ctx context.Context, in *UpdateStoreRequest, opts ...grpc.CallOption) (*UpdateStoreResponse, error) {
+func (c *fGAServiceClient) UpdateStore(ctx context.Context, in *UpdateStoreRequest, opts ...grpc.CallOption) (*UpdateStoreResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(UpdateStoreResponse)
 	err := c.cc.Invoke(ctx, FGAService_UpdateStore_FullMethodName, in, out, cOpts...)
@@ -204,7 +203,7 @@ func (c *openFGAServiceClient) UpdateStore(ctx context.Context, in *UpdateStoreR
 	return out, nil
 }
 
-func (c *openFGAServiceClient) DeleteStore(ctx context.Context, in *DeleteStoreRequest, opts ...grpc.CallOption) (*DeleteStoreResponse, error) {
+func (c *fGAServiceClient) DeleteStore(ctx context.Context, in *DeleteStoreRequest, opts ...grpc.CallOption) (*DeleteStoreResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(DeleteStoreResponse)
 	err := c.cc.Invoke(ctx, FGAService_DeleteStore_FullMethodName, in, out, cOpts...)
@@ -214,7 +213,7 @@ func (c *openFGAServiceClient) DeleteStore(ctx context.Context, in *DeleteStoreR
 	return out, nil
 }
 
-func (c *openFGAServiceClient) GetStore(ctx context.Context, in *GetStoreRequest, opts ...grpc.CallOption) (*GetStoreResponse, error) {
+func (c *fGAServiceClient) GetStore(ctx context.Context, in *GetStoreRequest, opts ...grpc.CallOption) (*GetStoreResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(GetStoreResponse)
 	err := c.cc.Invoke(ctx, FGAService_GetStore_FullMethodName, in, out, cOpts...)
@@ -224,7 +223,7 @@ func (c *openFGAServiceClient) GetStore(ctx context.Context, in *GetStoreRequest
 	return out, nil
 }
 
-func (c *openFGAServiceClient) ListStores(ctx context.Context, in *ListStoresRequest, opts ...grpc.CallOption) (*ListStoresResponse, error) {
+func (c *fGAServiceClient) ListStores(ctx context.Context, in *ListStoresRequest, opts ...grpc.CallOption) (*ListStoresResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ListStoresResponse)
 	err := c.cc.Invoke(ctx, FGAService_ListStores_FullMethodName, in, out, cOpts...)
@@ -234,7 +233,7 @@ func (c *openFGAServiceClient) ListStores(ctx context.Context, in *ListStoresReq
 	return out, nil
 }
 
-func (c *openFGAServiceClient) StreamedListObjects(ctx context.Context, in *StreamedListObjectsRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[StreamedListObjectsResponse], error) {
+func (c *fGAServiceClient) StreamedListObjects(ctx context.Context, in *StreamedListObjectsRequest, opts ...grpc.CallOption) (grpc.ServerStreamingClient[StreamedListObjectsResponse], error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	stream, err := c.cc.NewStream(ctx, &FGAService_ServiceDesc.Streams[0], FGAService_StreamedListObjects_FullMethodName, cOpts...)
 	if err != nil {
@@ -253,7 +252,7 @@ func (c *openFGAServiceClient) StreamedListObjects(ctx context.Context, in *Stre
 // This type alias is provided for backwards compatibility with existing code that references the prior non-generic stream type by name.
 type FGAService_StreamedListObjectsClient = grpc.ServerStreamingClient[StreamedListObjectsResponse]
 
-func (c *openFGAServiceClient) ListObjects(ctx context.Context, in *ListObjectsRequest, opts ...grpc.CallOption) (*ListObjectsResponse, error) {
+func (c *fGAServiceClient) ListObjects(ctx context.Context, in *ListObjectsRequest, opts ...grpc.CallOption) (*ListObjectsResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ListObjectsResponse)
 	err := c.cc.Invoke(ctx, FGAService_ListObjects_FullMethodName, in, out, cOpts...)
@@ -263,7 +262,7 @@ func (c *openFGAServiceClient) ListObjects(ctx context.Context, in *ListObjectsR
 	return out, nil
 }
 
-func (c *openFGAServiceClient) ListUsers(ctx context.Context, in *ListUsersRequest, opts ...grpc.CallOption) (*ListUsersResponse, error) {
+func (c *fGAServiceClient) ListUsers(ctx context.Context, in *ListUsersRequest, opts ...grpc.CallOption) (*ListUsersResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(ListUsersResponse)
 	err := c.cc.Invoke(ctx, FGAService_ListUsers_FullMethodName, in, out, cOpts...)

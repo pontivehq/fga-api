@@ -7,13 +7,12 @@
 package fgav1
 
 import (
-	reflect "reflect"
-	sync "sync"
-	unsafe "unsafe"
-
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
+	reflect "reflect"
+	sync "sync"
+	unsafe "unsafe"
 )
 
 const (
@@ -852,29 +851,28 @@ var File_fga_v1_errors_ignore_proto protoreflect.FileDescriptor
 
 const file_fga_v1_errors_ignore_proto_rawDesc = "" +
 	"\n" +
-	"\x1efga/v1/errors_ignore.proto\x12\n" +
-	"fga.v1\x1a.protoc-gen-openapiv2/options/annotations.proto\"\xad\x01\n" +
-	"\x1eValidationErrorMessageResponse\x12)\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x15.fga.v1.ErrorCodeR\x04code\x12\x18\n" +
-	"\amessage\x18\x02 \x01(\tR\amessage:F\x92AC2A{\"code\":\"validation_error\", \"message\":\"Generic validation error\"}\"\x9c\x01\n" +
-	"\x17UnauthenticatedResponse\x12)\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x15.fga.v1.ErrorCodeR\x04code\x12\x18\n" +
-	"\amessage\x18\x02 \x01(\tR\amessage:<\x92A927{\"code\":\"unauthenticated\", \"message\":\"unauthenticated\"}\"\xe1\x01\n" +
-	"#UnprocessableContentMessageResponse\x12=\n" +
-	"\x04code\x18\x01 \x01(\x0e2).fga.v1.UnprocessableContentErrorCodeR\x04code\x12\x18\n" +
-	"\amessage\x18\x02 \x01(\tR\amessage:a\x92A^2\\{\"code\":\"throttled_timeout_error\", \"message\":\"timeout due to throttling on complex request\"}\"\xae\x01\n" +
-	"\x1cInternalErrorMessageResponse\x121\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x1d.fga.v1.InternalErrorCodeR\x04code\x12\x18\n" +
-	"\amessage\x18\x02 \x01(\tR\amessage:A\x92A>2<{\"code\":\"internal_error\", \"message\":\"Internal Server Error\"}\"\xb4\x01\n" +
-	"\x1fPathUnknownErrorMessageResponse\x121\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x1d.fga.v1.NotFoundErrorCodeR\x04code\x12\x18\n" +
+	"\x1afga/v1/errors_ignore.proto\x12\x06fga.v1\x1a.protoc-gen-openapiv2/options/annotations.proto\"\xa9\x01\n" +
+	"\x1eValidationErrorMessageResponse\x12%\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x11.fga.v1.ErrorCodeR\x04code\x12\x18\n" +
+	"\amessage\x18\x02 \x01(\tR\amessage:F\x92AC2A{\"code\":\"validation_error\", \"message\":\"Generic validation error\"}\"\x98\x01\n" +
+	"\x17UnauthenticatedResponse\x12%\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x11.fga.v1.ErrorCodeR\x04code\x12\x18\n" +
+	"\amessage\x18\x02 \x01(\tR\amessage:<\x92A927{\"code\":\"unauthenticated\", \"message\":\"unauthenticated\"}\"\xdd\x01\n" +
+	"#UnprocessableContentMessageResponse\x129\n" +
+	"\x04code\x18\x01 \x01(\x0e2%.fga.v1.UnprocessableContentErrorCodeR\x04code\x12\x18\n" +
+	"\amessage\x18\x02 \x01(\tR\amessage:a\x92A^2\\{\"code\":\"throttled_timeout_error\", \"message\":\"timeout due to throttling on complex request\"}\"\xaa\x01\n" +
+	"\x1cInternalErrorMessageResponse\x12-\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x19.fga.v1.InternalErrorCodeR\x04code\x12\x18\n" +
+	"\amessage\x18\x02 \x01(\tR\amessage:A\x92A>2<{\"code\":\"internal_error\", \"message\":\"Internal Server Error\"}\"\xb0\x01\n" +
+	"\x1fPathUnknownErrorMessageResponse\x12-\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x19.fga.v1.NotFoundErrorCodeR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:D\x92AA2?{\"code\":\"undefined_endpoint\", \"message\":\"Endpoint not enabled\"}\"|\n" +
 	"\x16AbortedMessageResponse\x12\x12\n" +
 	"\x04code\x18\x01 \x01(\tR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:4\x92A12/{\"code\":\"10\", \"message\":\"transaction conflict\"}\"\x15\n" +
-	"\x13ErrorMessageRequest\"\xba\x01\n" +
-	"\x11ForbiddenResponse\x12-\n" +
-	"\x04code\x18\x01 \x01(\x0e2\x19.fga.v1.AuthErrorCodeR\x04code\x12\x18\n" +
+	"\x13ErrorMessageRequest\"\xb6\x01\n" +
+	"\x11ForbiddenResponse\x12)\n" +
+	"\x04code\x18\x01 \x01(\x0e2\x15.fga.v1.AuthErrorCodeR\x04code\x12\x18\n" +
 	"\amessage\x18\x02 \x01(\tR\amessage:\\\x92AY2W{\"code\":\"forbidden\", \"message\":\"the principal is not authorized to perform the action\"}*\x85\x02\n" +
 	"\rAuthErrorCode\x12\x11\n" +
 	"\rno_auth_error\x10\x00\x12 \n" +
@@ -955,10 +953,9 @@ const file_fga_v1_errors_ignore_proto_rawDesc = "" +
 	"\x12no_not_found_error\x10\x00\x12\x17\n" +
 	"\x12undefined_endpoint\x10\x88'\x12\x17\n" +
 	"\x12store_id_not_found\x10\x8a'\x12\x12\n" +
-	"\runimplemented\x10\x8c'B\x9f\x01\n" +
-	"\x0ecom.fga.v1B\x11ErrorsIgnoreProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
-	"Openfga.V1\xca\x02\n" +
-	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
+	"\runimplemented\x10\x8c'B\x8e\x01\n" +
+	"\n" +
+	"com.fga.v1B\x11ErrorsIgnoreProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_errors_ignore_proto_rawDescOnce sync.Once

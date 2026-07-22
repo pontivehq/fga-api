@@ -7,10 +7,6 @@
 package fgav1
 
 import (
-	reflect "reflect"
-	sync "sync"
-	unsafe "unsafe"
-
 	_ "github.com/envoyproxy/protoc-gen-validate/validate"
 	_ "github.com/grpc-ecosystem/grpc-gateway/v2/protoc-gen-openapiv2/options"
 	_ "google.golang.org/genproto/googleapis/api/annotations"
@@ -18,6 +14,9 @@ import (
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	structpb "google.golang.org/protobuf/types/known/structpb"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"
+	reflect "reflect"
+	sync "sync"
+	unsafe "unsafe"
 )
 
 const (
@@ -1379,16 +1378,15 @@ var File_fga_v1_fga_proto protoreflect.FileDescriptor
 
 const file_fga_v1_fga_proto_rawDesc = "" +
 	"\n" +
-	"\x18fga/v1/fga.proto\x12\n" +
-	"fga.v1\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1cgoogle/protobuf/struct.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x9e\x01\n" +
+	"\x10fga/v1/fga.proto\x12\x06fga.v1\x1a\x1fgoogle/api/field_behavior.proto\x1a\x1cgoogle/protobuf/struct.proto\x1a\x1fgoogle/protobuf/timestamp.proto\x1a.protoc-gen-openapiv2/options/annotations.proto\x1a\x17validate/validate.proto\"\x9e\x01\n" +
 	"\x06Object\x12A\n" +
 	"\x04type\x18\x01 \x01(\tB-\x92A\fJ\n" +
 	"\"document\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x12Q\n" +
-	"\x02id\x18\x02 \x01(\tBA\x92A(J&\"0bcdf6fa-a6aa-4730-a8eb-9cf172ff16d9\"\xe0A\x02\xfaB\x10r\x0e2\t[^#:\\s]+$\xd0\x01\x00R\x02id\"\xaa\x01\n" +
-	"\x04User\x12,\n" +
-	"\x06object\x18\x01 \x01(\v2\x12.fga.v1.ObjectH\x00R\x06object\x123\n" +
-	"\auserset\x18\x02 \x01(\v2\x17.fga.v1.UsersetUserH\x00R\auserset\x127\n" +
-	"\bwildcard\x18\x03 \x01(\v2\x19.fga.v1.TypedWildcardH\x00R\bwildcardB\x06\n" +
+	"\x02id\x18\x02 \x01(\tBA\x92A(J&\"0bcdf6fa-a6aa-4730-a8eb-9cf172ff16d9\"\xe0A\x02\xfaB\x10r\x0e2\t[^#:\\s]+$\xd0\x01\x00R\x02id\"\x9e\x01\n" +
+	"\x04User\x12(\n" +
+	"\x06object\x18\x01 \x01(\v2\x0e.fga.v1.ObjectH\x00R\x06object\x12/\n" +
+	"\auserset\x18\x02 \x01(\v2\x13.fga.v1.UsersetUserH\x00R\auserset\x123\n" +
+	"\bwildcard\x18\x03 \x01(\v2\x15.fga.v1.TypedWildcardH\x00R\bwildcardB\x06\n" +
 	"\x04user\"\xc7\x01\n" +
 	"\vUsersetUser\x12>\n" +
 	"\x04type\x18\x01 \x01(\tB*\x92A\tJ\a\"group\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\x120\n" +
@@ -1404,55 +1402,55 @@ const file_fga_v1_fga_proto_rawDesc = "" +
 	"\x06object\x18\x03 \x01(\tB9\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\"R\n" +
 	"\rTypedWildcard\x12A\n" +
 	"\x04type\x18\x01 \x01(\tB-\x92A\fJ\n" +
-	"\"employee\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\"\x9f\x02\n" +
+	"\"employee\"\xe0A\x02\xfaB\x18r\x162\x11^[^:#@\\s]{1,254}$\xd0\x01\x00R\x04type\"\x9b\x02\n" +
 	"\bTupleKey\x125\n" +
 	"\x04user\x18\x01 \x01(\tB!\x92A\x10J\v\"user:anne\"x\x80\x04\xe0A\x02\xfaB\br\x06(\x80\x04\xd0\x01\x00R\x04user\x12H\n" +
 	"\brelation\x18\x02 \x01(\tB,\x92A\fJ\b\"reader\"x2\xe0A\x02\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\brelation\x12Q\n" +
-	"\x06object\x18\x03 \x01(\tB9\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\x12?\n" +
-	"\tcondition\x18\x04 \x01(\v2!.fga.v1.RelationshipConditionR\tcondition\"{\n" +
-	"\x05Tuple\x123\n" +
-	"\x03key\x18\x01 \x01(\v2\x14.fga.v1.TupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x03key\x12=\n" +
-	"\ttimestamp\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampB\x03\xe0A\x02R\ttimestamp\"T\n" +
-	"\tTupleKeys\x12G\n" +
+	"\x06object\x18\x03 \x01(\tB9\x92A\x1bJ\x16\"document:2021-budget\"x\x80\x02\xe0A\x02\xfaB\x15r\x132\x0e^[^\\s]{2,256}$\xd0\x01\x01R\x06object\x12;\n" +
+	"\tcondition\x18\x04 \x01(\v2\x1d.fga.v1.RelationshipConditionR\tcondition\"w\n" +
+	"\x05Tuple\x12/\n" +
+	"\x03key\x18\x01 \x01(\v2\x10.fga.v1.TupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x03key\x12=\n" +
+	"\ttimestamp\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampB\x03\xe0A\x02R\ttimestamp\"P\n" +
+	"\tTupleKeys\x12C\n" +
 	"\n" +
-	"tuple_keys\x18\x01 \x03(\v2\x14.fga.v1.TupleKeyB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
-	"tuple_keys\"^\n" +
-	"\x13ContextualTupleKeys\x12G\n" +
+	"tuple_keys\x18\x01 \x03(\v2\x10.fga.v1.TupleKeyB\x11\x92A\x03\xa8\x01\x01\xe0A\x02\xfaB\x05\x92\x01\x02\b\x01R\n" +
+	"tuple_keys\"Z\n" +
+	"\x13ContextualTupleKeys\x12C\n" +
 	"\n" +
-	"tuple_keys\x18\x01 \x03(\v2\x14.fga.v1.TupleKeyB\x11\x92A\x03\xa0\x01d\xe0A\x02\xfaB\x05\x92\x01\x02\x10dR\n" +
-	"tuple_keys\"\xe9\a\n" +
-	"\vUsersetTree\x120\n" +
-	"\x04root\x18\x01 \x01(\v2\x1c.fga.v1.UsersetTree.NodeR\x04root\x1a\xda\x01\n" +
-	"\x04Leaf\x125\n" +
-	"\x05users\x18\x01 \x01(\v2\x1d.fga.v1.UsersetTree.UsersH\x00R\x05users\x12>\n" +
-	"\bcomputed\x18\x02 \x01(\v2 .fga.v1.UsersetTree.ComputedH\x00R\bcomputed\x12R\n" +
-	"\x10tuple_to_userset\x18\x03 \x01(\v2&.fga.v1.UsersetTree.TupleToUsersetH\x00R\x0etupleToUsersetB\a\n" +
-	"\x05value\x1a@\n" +
-	"\x05Nodes\x127\n" +
-	"\x05nodes\x18\x01 \x03(\v2\x1c.fga.v1.UsersetTree.NodeB\x03\xe0A\x02R\x05nodes\x1a\"\n" +
+	"tuple_keys\x18\x01 \x03(\v2\x10.fga.v1.TupleKeyB\x11\x92A\x03\xa0\x01d\xe0A\x02\xfaB\x05\x92\x01\x02\x10dR\n" +
+	"tuple_keys\"\xb9\a\n" +
+	"\vUsersetTree\x12,\n" +
+	"\x04root\x18\x01 \x01(\v2\x18.fga.v1.UsersetTree.NodeR\x04root\x1a\xce\x01\n" +
+	"\x04Leaf\x121\n" +
+	"\x05users\x18\x01 \x01(\v2\x19.fga.v1.UsersetTree.UsersH\x00R\x05users\x12:\n" +
+	"\bcomputed\x18\x02 \x01(\v2\x1c.fga.v1.UsersetTree.ComputedH\x00R\bcomputed\x12N\n" +
+	"\x10tuple_to_userset\x18\x03 \x01(\v2\".fga.v1.UsersetTree.TupleToUsersetH\x00R\x0etupleToUsersetB\a\n" +
+	"\x05value\x1a<\n" +
+	"\x05Nodes\x123\n" +
+	"\x05nodes\x18\x01 \x03(\v2\x18.fga.v1.UsersetTree.NodeB\x03\xe0A\x02R\x05nodes\x1a\"\n" +
 	"\x05Users\x12\x19\n" +
 	"\x05users\x18\x01 \x03(\tB\x03\xe0A\x02R\x05users\x1a1\n" +
 	"\bComputed\x12%\n" +
-	"\auserset\x18\x01 \x01(\tB\v\xe0A\x02\xfaB\x05r\x03\xd0\x01\x00R\auserset\x1a|\n" +
+	"\auserset\x18\x01 \x01(\tB\v\xe0A\x02\xfaB\x05r\x03\xd0\x01\x00R\auserset\x1ax\n" +
 	"\x0eTupleToUserset\x12'\n" +
-	"\btupleset\x18\x01 \x01(\tB\v\xe0A\x02\xfaB\x05r\x03\xd0\x01\x00R\btupleset\x12A\n" +
-	"\bcomputed\x18\x02 \x03(\v2 .fga.v1.UsersetTree.ComputedB\x03\xe0A\x02R\bcomputed\x1a\x92\x01\n" +
+	"\btupleset\x18\x01 \x01(\tB\v\xe0A\x02\xfaB\x05r\x03\xd0\x01\x00R\btupleset\x12=\n" +
+	"\bcomputed\x18\x02 \x03(\v2\x1c.fga.v1.UsersetTree.ComputedB\x03\xe0A\x02R\bcomputed\x1a\x8a\x01\n" +
 	"\n" +
-	"Difference\x12=\n" +
-	"\x04base\x18\x01 \x01(\v2\x1c.fga.v1.UsersetTree.NodeB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x04base\x12E\n" +
-	"\bsubtract\x18\x02 \x01(\v2\x1c.fga.v1.UsersetTree.NodeB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\bsubtract\x1a\x9e\x02\n" +
+	"Difference\x129\n" +
+	"\x04base\x18\x01 \x01(\v2\x18.fga.v1.UsersetTree.NodeB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\x04base\x12A\n" +
+	"\bsubtract\x18\x02 \x01(\v2\x18.fga.v1.UsersetTree.NodeB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\bsubtract\x1a\x8e\x02\n" +
 	"\x04Node\x12\x17\n" +
-	"\x04name\x18\x01 \x01(\tB\x03\xe0A\x02R\x04name\x122\n" +
-	"\x04leaf\x18\x02 \x01(\v2\x1c.fga.v1.UsersetTree.LeafH\x00R\x04leaf\x12D\n" +
+	"\x04name\x18\x01 \x01(\tB\x03\xe0A\x02R\x04name\x12.\n" +
+	"\x04leaf\x18\x02 \x01(\v2\x18.fga.v1.UsersetTree.LeafH\x00R\x04leaf\x12@\n" +
 	"\n" +
-	"difference\x18\x05 \x01(\v2\".fga.v1.UsersetTree.DifferenceH\x00R\n" +
-	"difference\x125\n" +
-	"\x05union\x18\x06 \x01(\v2\x1d.fga.v1.UsersetTree.NodesH\x00R\x05union\x12C\n" +
-	"\fintersection\x18\a \x01(\v2\x1d.fga.v1.UsersetTree.NodesH\x00R\fintersectionB\a\n" +
-	"\x05value\"\xd4\x01\n" +
-	"\vTupleChange\x12?\n" +
-	"\ttuple_key\x18\x01 \x01(\v2\x14.fga.v1.TupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12E\n" +
-	"\toperation\x18\x02 \x01(\x0e2\x1a.fga.v1.TupleOperationB\v\xe0A\x02\xfaB\x05\x82\x01\x02\x10\x01R\toperation\x12=\n" +
+	"difference\x18\x05 \x01(\v2\x1e.fga.v1.UsersetTree.DifferenceH\x00R\n" +
+	"difference\x121\n" +
+	"\x05union\x18\x06 \x01(\v2\x19.fga.v1.UsersetTree.NodesH\x00R\x05union\x12?\n" +
+	"\fintersection\x18\a \x01(\v2\x19.fga.v1.UsersetTree.NodesH\x00R\fintersectionB\a\n" +
+	"\x05value\"\xcc\x01\n" +
+	"\vTupleChange\x12;\n" +
+	"\ttuple_key\x18\x01 \x01(\v2\x10.fga.v1.TupleKeyB\v\xe0A\x02\xfaB\x05\x8a\x01\x02\x10\x01R\ttuple_key\x12A\n" +
+	"\toperation\x18\x02 \x01(\x0e2\x16.fga.v1.TupleOperationB\v\xe0A\x02\xfaB\x05\x82\x01\x02\x10\x01R\toperation\x12=\n" +
 	"\ttimestamp\x18\x03 \x01(\v2\x1a.google.protobuf.TimestampB\x03\xe0A\x02R\ttimestamp\"\x83\x02\n" +
 	"\x05Store\x12\x1b\n" +
 	"\x02id\x18\x01 \x01(\tB\v\xe0A\x02\xfaB\x05r\x03\xd0\x01\x00R\x02id\x12\x1f\n" +
@@ -1472,10 +1470,9 @@ const file_fga_v1_fga_proto_rawDesc = "" +
 	"J\b\"member\"\xfaB\x17r\x152\x10^[^:#@\\s]{1,50}$\xd0\x01\x01R\brelation*G\n" +
 	"\x0eTupleOperation\x12\x19\n" +
 	"\x15TUPLE_OPERATION_WRITE\x10\x00\x12\x1a\n" +
-	"\x16TUPLE_OPERATION_DELETE\x10\x01B\x9a\x01\n" +
-	"\x0ecom.fga.v1B\fOpenfgaProtoP\x01Z1github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03OXX\xaa\x02\n" +
-	"Openfga.V1\xca\x02\n" +
-	"Openfga\\V1\xe2\x02\x16Openfga\\V1\\GPBMetadata\xea\x02\vOpenfga::V1b\x06proto3"
+	"\x16TUPLE_OPERATION_DELETE\x10\x01B\x85\x01\n" +
+	"\n" +
+	"com.fga.v1B\bFgaProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_fga_proto_rawDescOnce sync.Once
