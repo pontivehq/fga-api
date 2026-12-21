@@ -1,4 +1,4 @@
-module github.com/revotech-group/fga-api/proto
+module github.com/pontivehq/fga-api/proto
 
 go 1.25.0
 

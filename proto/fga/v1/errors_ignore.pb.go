@@ -955,7 +955,7 @@ const file_fga_v1_errors_ignore_proto_rawDesc = "" +
 	"\x12store_id_not_found\x10\x8a'\x12\x12\n" +
 	"\runimplemented\x10\x8c'B\x8e\x01\n" +
 	"\n" +
-	"com.fga.v1B\x11ErrorsIgnoreProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
+	"com.fga.v1B\x11ErrorsIgnoreProtoP\x01Z4github.com/pontivehq/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_errors_ignore_proto_rawDescOnce sync.Once
