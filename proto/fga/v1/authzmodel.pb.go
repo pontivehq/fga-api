@@ -1349,7 +1349,7 @@ const file_fga_v1_authzmodel_proto_rawDesc = "" +
 	"\x12\x17\n" +
 	"\x13TYPE_NAME_IPADDRESS\x10\vB\x8c\x01\n" +
 	"\n" +
-	"com.fga.v1B\x0fAuthzmodelProtoP\x01Z4github.com/pontivehq/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
+	"com.fga.v1B\x0fAuthzmodelProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_authzmodel_proto_rawDescOnce sync.Once

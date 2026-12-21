@@ -1472,7 +1472,7 @@ const file_fga_v1_fga_proto_rawDesc = "" +
 	"\x15TUPLE_OPERATION_WRITE\x10\x00\x12\x1a\n" +
 	"\x16TUPLE_OPERATION_DELETE\x10\x01B\x85\x01\n" +
 	"\n" +
-	"com.fga.v1B\bFgaProtoP\x01Z4github.com/pontivehq/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
+	"com.fga.v1B\bFgaProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_fga_proto_rawDescOnce sync.Once

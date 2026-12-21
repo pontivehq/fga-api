@@ -3885,7 +3885,7 @@ const file_fga_v1_fga_service_proto_rawDesc = "" +
 	"on individual subjects to ensure access to that document.The number of users in the response array will be limited by the execution timeout specified in the flag FGA_LIST_USERS_DEADLINE and by the upper bound specified in the flag FGA_LIST_USERS_MAX_RESULTS, whichever is hit first.\n" +
 	"The returned users will not be sorted, and therefore two identical calls may yield different sets of users.*\tListUsers\x82\xd3\xe4\x93\x02\":\x01*\"\x1d/stores/{store_id}/list-usersB\x8c\x01\n" +
 	"\n" +
-	"com.fga.v1B\x0fFgaServiceProtoP\x01Z4github.com/pontivehq/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
+	"com.fga.v1B\x0fFgaServiceProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var (
 	file_fga_v1_fga_service_proto_rawDescOnce sync.Once

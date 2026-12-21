@@ -53,7 +53,7 @@ const file_fga_v1_openapi_proto_rawDesc = "" +
 	",Request failed due to internal server error.\x12(\n" +
 	"&\x1a$.fga.v1.InternalErrorMessageResponse\n" +
 	"\n" +
-	"com.fga.v1B\fOpenapiProtoP\x01Z4github.com/pontivehq/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
+	"com.fga.v1B\fOpenapiProtoP\x01Z4github.com/revotech-group/fga-api/proto/fga/v1;fgav1\xa2\x02\x03FXX\xaa\x02\x06Fga.V1\xca\x02\x06Fga\\V1\xe2\x02\x12Fga\\V1\\GPBMetadata\xea\x02\aFga::V1b\x06proto3"
 
 var file_fga_v1_openapi_proto_goTypes = []any{}
 var file_fga_v1_openapi_proto_depIdxs = []int32{

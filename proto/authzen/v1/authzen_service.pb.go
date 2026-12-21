@@ -1880,7 +1880,7 @@ const file_authzen_v1_authzen_service_proto_rawDesc = "" +
 	"}\n" +
 	"```\n" +
 	"*\x10GetConfiguration\x82\xd3\xe4\x93\x02/\x12-/.well-known/authzen-configuration/{store_id}B\xac\x01\n" +
-	"\x0ecom.authzen.v1B\x13AuthzenServiceProtoP\x01Z<github.com/pontivehq/fga-api/proto/authzen/v1;authzenv1\xa2\x02\x03AXX\xaa\x02\n" +
+	"\x0ecom.authzen.v1B\x13AuthzenServiceProtoP\x01Z<github.com/revotech-group/fga-api/proto/authzen/v1;authzenv1\xa2\x02\x03AXX\xaa\x02\n" +
 	"Authzen.V1\xca\x02\n" +
 	"Authzen\\V1\xe2\x02\x16Authzen\\V1\\GPBMetadata\xea\x02\vAuthzen::V1b\x06proto3"
 
